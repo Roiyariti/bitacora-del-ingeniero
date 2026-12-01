@@ -1,0 +1,4142 @@
+{
+  "engineeringlogbook.ui.640e9c68": {
+    "es_es": "Índice",
+    "en_us": "Index",
+    "pt_br": "Índice"
+  },
+  "engineeringlogbook.ui.c0119557": {
+    "es_es": "Detalle",
+    "en_us": "Details",
+    "pt_br": "Detalhes"
+  },
+  "engineeringlogbook.ui.7a947aeb": {
+    "es_es": "Útiles",
+    "en_us": "Tools",
+    "pt_br": "Ferramentas"
+  },
+  "engineeringlogbook.ui.94e0b63a": {
+    "es_es": "Taller",
+    "en_us": "Workshop",
+    "pt_br": "Oficina"
+  },
+  "engineeringlogbook.ui.38c07af3": {
+    "es_es": "Productos",
+    "en_us": "Products",
+    "pt_br": "Produtos"
+  },
+  "engineeringlogbook.ui.8ea35eed": {
+    "es_es": "Planos",
+    "en_us": "Plans",
+    "pt_br": "Projetos"
+  },
+  "engineeringlogbook.ui.f9207cfd": {
+    "es_es": "Calcular",
+    "en_us": "Calculate",
+    "pt_br": "Calcular"
+  },
+  "engineeringlogbook.ui.0024adcd": {
+    "es_es": "Modo",
+    "en_us": "Mode",
+    "pt_br": "Modo"
+  },
+  "engineeringlogbook.ui.0363d5d4": {
+    "es_es": "Encajar",
+    "en_us": "Fit",
+    "pt_br": "Enquadrar"
+  },
+  "engineeringlogbook.ui.790dad76": {
+    "es_es": "Guardar",
+    "en_us": "Save",
+    "pt_br": "Salvar"
+  },
+  "engineeringlogbook.ui.efb98e72": {
+    "es_es": "Guardar copia",
+    "en_us": "Save copy",
+    "pt_br": "Salvar cópia"
+  },
+  "engineeringlogbook.ui.0481e297": {
+    "es_es": "Nuevo",
+    "en_us": "New",
+    "pt_br": "Novo"
+  },
+  "engineeringlogbook.ui.48079fd0": {
+    "es_es": "Actualizar",
+    "en_us": "Refresh",
+    "pt_br": "Atualizar"
+  },
+  "engineeringlogbook.ui.2cb74dec": {
+    "es_es": "Copiar guía",
+    "en_us": "Copy guide",
+    "pt_br": "Copiar guia"
+  },
+  "engineeringlogbook.ui.062e950a": {
+    "es_es": "Cargar papel",
+    "en_us": "Load paper",
+    "pt_br": "Carregar papel"
+  },
+  "engineeringlogbook.ui.233dfcfd": {
+    "es_es": "Compartir",
+    "en_us": "Share",
+    "pt_br": "Compartilhar"
+  },
+  "engineeringlogbook.ui.0060f7f1": {
+    "es_es": "Añadir hojas",
+    "en_us": "Add sheets",
+    "pt_br": "Adicionar folhas"
+  },
+  "engineeringlogbook.ui.76f1945e": {
+    "es_es": "Borrar",
+    "en_us": "Delete",
+    "pt_br": "Excluir"
+  },
+  "engineeringlogbook.ui.e6d0b2d8": {
+    "es_es": "Anterior",
+    "en_us": "Previous",
+    "pt_br": "Anterior"
+  },
+  "engineeringlogbook.ui.c3cb755f": {
+    "es_es": "Siguiente",
+    "en_us": "Next",
+    "pt_br": "Próximo"
+  },
+  "engineeringlogbook.ui.04ed5e6d": {
+    "es_es": "Vista",
+    "en_us": "View",
+    "pt_br": "Vista"
+  },
+  "engineeringlogbook.ui.eecb4847": {
+    "es_es": "Técnica",
+    "en_us": "Technical",
+    "pt_br": "Técnica"
+  },
+  "engineeringlogbook.ui.f2a8e34b": {
+    "es_es": "Edición",
+    "en_us": "Edit",
+    "pt_br": "Editar"
+  },
+  "engineeringlogbook.ui.10c329cc": {
+    "es_es": "Rama +/-",
+    "en_us": "Branch +/-",
+    "pt_br": "Ramo +/-"
+  },
+  "engineeringlogbook.ui.88fc42c3": {
+    "es_es": "Ver todo",
+    "en_us": "Show all",
+    "pt_br": "Ver tudo"
+  },
+  "engineeringlogbook.ui.781981f3": {
+    "es_es": "Cerrar",
+    "en_us": "Close",
+    "pt_br": "Fechar"
+  },
+  "engineeringlogbook.ui.03dde5ee": {
+    "es_es": "Campo",
+    "en_us": "Field",
+    "pt_br": "Campo"
+  },
+  "engineeringlogbook.ui.0499ea46": {
+    "es_es": "Plano",
+    "en_us": "Plan",
+    "pt_br": "Projeto"
+  },
+  "engineeringlogbook.ui.90d5439d": {
+    "es_es": "Nuevo plano",
+    "en_us": "New plan",
+    "pt_br": "Novo projeto"
+  },
+  "engineeringlogbook.ui.2932ba20": {
+    "es_es": "Mi mecanismo",
+    "en_us": "My mechanism",
+    "pt_br": "Meu mecanismo"
+  },
+  "engineeringlogbook.ui.513aca53": {
+    "es_es": "Buscar material",
+    "en_us": "Search material",
+    "pt_br": "Buscar material"
+  },
+  "engineeringlogbook.ui.439764ba": {
+    "es_es": "Buscar plano",
+    "en_us": "Search plans",
+    "pt_br": "Buscar projetos"
+  },
+  "engineeringlogbook.ui.9f11cfaa": {
+    "es_es": "Buscar hoja",
+    "en_us": "Search sheets",
+    "pt_br": "Buscar folhas"
+  },
+  "engineeringlogbook.ui.fd742b42": {
+    "es_es": "Cantidad",
+    "en_us": "Quantity",
+    "pt_br": "Quantidade"
+  },
+  "engineeringlogbook.ui.a2b1b5f5": {
+    "es_es": "Minutos",
+    "en_us": "Minutes",
+    "pt_br": "Minutos"
+  },
+  "engineeringlogbook.ui.535b4e9a": {
+    "es_es": "Nombre del plano",
+    "en_us": "Plan name",
+    "pt_br": "Nome do projeto"
+  },
+  "engineeringlogbook.ui.0ae6199e": {
+    "es_es": "COMPACTA",
+    "en_us": "COMPACT",
+    "pt_br": "COMPACTA"
+  },
+  "engineeringlogbook.ui.708bdd3f": {
+    "es_es": "INGENIERÍA",
+    "en_us": "ENGINEERING",
+    "pt_br": "ENGENHARIA"
+  },
+  "engineeringlogbook.ui.a72209ac": {
+    "es_es": "EXPANDIDA",
+    "en_us": "EXPANDED",
+    "pt_br": "EXPANDIDA"
+  },
+  "engineeringlogbook.ui.871ddbc6": {
+    "es_es": "MANUAL",
+    "en_us": "MANUAL",
+    "pt_br": "MANUAL"
+  },
+  "engineeringlogbook.ui.5ec7d139": {
+    "es_es": " nodos ",
+    "en_us": " nodes ",
+    "pt_br": " nós "
+  },
+  "engineeringlogbook.ui.3cc8dbaf": {
+    "es_es": " maq. ",
+    "en_us": " machines ",
+    "pt_br": " máq. "
+  },
+  "engineeringlogbook.ui.b799f3aa": {
+    "es_es": "Equipo · ",
+    "en_us": "Equipment · ",
+    "pt_br": "Equipamento · "
+  },
+  "engineeringlogbook.ui.6160a035": {
+    "es_es": "Materiales",
+    "en_us": "Materials",
+    "pt_br": "Materiais"
+  },
+  "engineeringlogbook.ui.04eb9edd": {
+    "es_es": "Ver ›",
+    "en_us": "View ›",
+    "pt_br": "Ver ›"
+  },
+  "engineeringlogbook.ui.e1bfae7a": {
+    "es_es": " · equipo estimado",
+    "en_us": " · estimated equipment",
+    "pt_br": " · equipamento estimado"
+  },
+  "engineeringlogbook.ui.222ebb3f": {
+    "es_es": " · material externo",
+    "en_us": " · external material",
+    "pt_br": " · material externo"
+  },
+  "engineeringlogbook.ui.c7785a96": {
+    "es_es": "PRODUCTOS · ",
+    "en_us": "PRODUCTS · ",
+    "pt_br": "PRODUTOS · "
+  },
+  "engineeringlogbook.ui.244a987c": {
+    "es_es": "PLANOS · ",
+    "en_us": "PLANS · ",
+    "pt_br": "PROJETOS · "
+  },
+  "engineeringlogbook.ui.0c61c6b4": {
+    "es_es": "HOJAS · ",
+    "en_us": "SHEETS · ",
+    "pt_br": "FOLHAS · "
+  },
+  "engineeringlogbook.ui.60d49e41": {
+    "es_es": "Sin planos guardados",
+    "en_us": "No saved plans",
+    "pt_br": "Sem projetos salvos"
+  },
+  "engineeringlogbook.ui.d00e83b9": {
+    "es_es": "Usa Guardar",
+    "en_us": "Use Save",
+    "pt_br": "Use Salvar"
+  },
+  "engineeringlogbook.ui.6e4d9ca6": {
+    "es_es": "Sin coincidencias",
+    "en_us": "No matches",
+    "pt_br": "Sem resultados"
+  },
+  "engineeringlogbook.ui.ded2dad5": {
+    "es_es": "No hay hojas con planos",
+    "en_us": "No sheets with plans",
+    "pt_br": "Não há folhas com projetos"
+  },
+  "engineeringlogbook.ui.bd624e80": {
+    "es_es": "Usa Compartir",
+    "en_us": "Use Share",
+    "pt_br": "Use Compartilhar"
+  },
+  "engineeringlogbook.ui.8e09ddd9": {
+    "es_es": "Cambia la búsqueda",
+    "en_us": "Change your search",
+    "pt_br": "Altere a busca"
+  },
+  "engineeringlogbook.ui.00915695": {
+    "es_es": "Todas (inventario)",
+    "en_us": "All (inventory)",
+    "pt_br": "Todas (inventário)"
+  },
+  "engineeringlogbook.ui.2c38838d": {
+    "es_es": "Añadir · ",
+    "en_us": "Add · ",
+    "pt_br": "Adicionar · "
+  },
+  "engineeringlogbook.ui.6b04482a": {
+    "es_es": "Importar ",
+    "en_us": "Import ",
+    "pt_br": "Importar "
+  },
+  "engineeringlogbook.ui.22824f52": {
+    "es_es": " (consume esta hoja)",
+    "en_us": " (consumes this sheet)",
+    "pt_br": " (consome esta folha)"
+  },
+  "engineeringlogbook.ui.24b1b861": {
+    "es_es": "Hoja de bitácora · visor de plano",
+    "en_us": "Logbook sheet · plan viewer",
+    "pt_br": "Folha da diário · visualizador"
+  },
+  "engineeringlogbook.ui.8077f2f8": {
+    "es_es": "Hoja en blanco",
+    "en_us": "Blank sheet",
+    "pt_br": "Folha em branco"
+  },
+  "engineeringlogbook.ui.21d5a46e": {
+    "es_es": "Se genera desde Compartir en una bitácora.",
+    "en_us": "Create it using Share in a logbook.",
+    "pt_br": "Crie usando Compartilhar na diário."
+  },
+  "engineeringlogbook.ui.0778b015": {
+    "es_es": "MATERIALES",
+    "en_us": "MATERIALS",
+    "pt_br": "MATERIAIS"
+  },
+  "engineeringlogbook.ui.ae1c6901": {
+    "es_es": "Sin plano almacenado",
+    "en_us": "No stored plan",
+    "pt_br": "Nenhum projeto armazenado"
+  },
+  "engineeringlogbook.ui.4ca41b48": {
+    "es_es": "Comparte un plano desde el libro",
+    "en_us": "Share a plan from the book",
+    "pt_br": "Compartilhe um projeto pelo livro"
+  },
+  "engineeringlogbook.ui.8d96cb96": {
+    "es_es": "Vertical",
+    "en_us": "Vertical",
+    "pt_br": "Vertical"
+  },
+  "engineeringlogbook.ui.c9876844": {
+    "es_es": "Horizontal",
+    "en_us": "Horizontal",
+    "pt_br": "Horizontal"
+  },
+  "engineeringlogbook.ui.90461163": {
+    "es_es": "Expandir",
+    "en_us": "Expand",
+    "pt_br": "Expandir"
+  },
+  "engineeringlogbook.ui.23372a74": {
+    "es_es": "Compactar",
+    "en_us": "Collapse",
+    "pt_br": "Recolher"
+  },
+  "engineeringlogbook.ui.7dbe38c8": {
+    "es_es": "Foco ✓",
+    "en_us": "Focus ✓",
+    "pt_br": "Foco ✓"
+  },
+  "engineeringlogbook.ui.00217f15": {
+    "es_es": "Foco",
+    "en_us": "Focus",
+    "pt_br": "Foco"
+  },
+  "engineeringlogbook.ui.8adf855b": {
+    "es_es": "Centrar",
+    "en_us": "Center",
+    "pt_br": "Centralizar"
+  },
+  "engineeringlogbook.ui.b3904158": {
+    "es_es": "Leyenda −",
+    "en_us": "Legend −",
+    "pt_br": "Legenda −"
+  },
+  "engineeringlogbook.ui.b3901f71": {
+    "es_es": "Leyenda +",
+    "en_us": "Legend +",
+    "pt_br": "Legenda +"
+  },
+  "engineeringlogbook.ui.1b4580db": {
+    "es_es": "Ordenar",
+    "en_us": "Arrange",
+    "pt_br": "Organizar"
+  },
+  "engineeringlogbook.ui.a38feabd": {
+    "es_es": "Cambiar orientación del árbol",
+    "en_us": "Change graph orientation",
+    "pt_br": "Alterar orientação do diagrama"
+  },
+  "engineeringlogbook.ui.7b44704f": {
+    "es_es": "Expandir máquinas y recetas de todas las etapas / compactar",
+    "en_us": "Expand machines and recipes / collapse",
+    "pt_br": "Expandir máquinas e receitas / recolher"
+  },
+  "engineeringlogbook.ui.1f8241e1": {
+    "es_es": "Seguir las entradas y el camino al objetivo del nodo seleccionado",
+    "en_us": "Follow inputs and path to the selected goal",
+    "pt_br": "Seguir entradas e caminho até o objetivo selecionado"
+  },
+  "engineeringlogbook.ui.ee1c078e": {
+    "es_es": "Centrar la ficha seleccionada",
+    "en_us": "Center the selected card",
+    "pt_br": "Centralizar o cartão selecionado"
+  },
+  "engineeringlogbook.ui.d25adcec": {
+    "es_es": "Mostrar u ocultar la leyenda",
+    "en_us": "Show or hide the legend",
+    "pt_br": "Mostrar ou ocultar a legenda"
+  },
+  "engineeringlogbook.ui.d670f908": {
+    "es_es": "Ordenar automáticamente sin borrar posiciones guardadas",
+    "en_us": "Auto-arrange without deleting saved positions",
+    "pt_br": "Organizar sem apagar posições salvas"
+  },
+  "engineeringlogbook.ui.cc004796": {
+    "es_es": " · Amplía el espacio del plano para mostrar la leyenda.",
+    "en_us": " · Expand the graph area to show the legend.",
+    "pt_br": " · Amplie a área do projeto para ver a legenda."
+  },
+  "engineeringlogbook.ui.6bd5d6e5": {
+    "es_es": "Leyenda del flujo",
+    "en_us": "Flow legend",
+    "pt_br": "Legenda do fluxo"
+  },
+  "engineeringlogbook.ui.1f965f1c": {
+    "es_es": "Objetos →",
+    "en_us": "Items →",
+    "pt_br": "Itens →"
+  },
+  "engineeringlogbook.ui.aa8e23fe": {
+    "es_es": "Fluidos (mB)",
+    "en_us": "Fluids (mB)",
+    "pt_br": "Fluidos (mB)"
+  },
+  "engineeringlogbook.ui.47fd6318": {
+    "es_es": "Oro: objetivo · gris: suministro · ! ocupación",
+    "en_us": "Gold: goal · gray: supply · ! utilization",
+    "pt_br": "Ouro: objetivo · cinza: suprimento · ! utilização"
+  },
+  "engineeringlogbook.ui.c436b8c4": {
+    "es_es": "Ocupación = uso de capacidad · ✓ completado",
+    "en_us": "Utilization = capacity usage · ✓ complete",
+    "pt_br": "Utilização = uso da capacidade · ✓ concluído"
+  },
+  "engineeringlogbook.ui.f06e6af1": {
+    "es_es": "Material base: suministro externo. Coproducto: salida adicional. Ocupación: fracción del tiempo disponible de las estaciones. Las flechas apuntan al proceso consumidor.",
+    "en_us": "Base material: external supply. Byproduct: extra output. Utilization: fraction of available station time. Arrows point to the consuming process.",
+    "pt_br": "Material base: suprimento externo. Coproduto: saída adicional. Utilização: fração do tempo disponível das estações. As setas apontam para o processo consumidor."
+  },
+  "engineeringlogbook.ui.30f6f39e": {
+    "es_es": "Elige un producto para trazar el plano",
+    "en_us": "Choose a product to draw a plan",
+    "pt_br": "Escolha um produto para criar o projeto"
+  },
+  "engineeringlogbook.ui.0d34bb66": {
+    "es_es": "Suministro externo",
+    "en_us": "External supply",
+    "pt_br": "Suprimento externo"
+  },
+  "engineeringlogbook.ui.fbbdf98e": {
+    "es_es": "Producto derivado",
+    "en_us": "Byproduct",
+    "pt_br": "Produto derivado"
+  },
+  "engineeringlogbook.ui.9f70ff46": {
+    "es_es": "suministro externo",
+    "en_us": "external supply",
+    "pt_br": "suprimento externo"
+  },
+  "engineeringlogbook.ui.10f9b9ae": {
+    "es_es": "producto derivado",
+    "en_us": "byproduct",
+    "pt_br": "produto derivado"
+  },
+  "engineeringlogbook.ui.d88cdc4f": {
+    "es_es": "Resultado / material: ",
+    "en_us": "Result / material: ",
+    "pt_br": "Resultado / material: "
+  },
+  "engineeringlogbook.ui.047a7726": {
+    "es_es": "SUMINISTRO EXTERNO",
+    "en_us": "EXTERNAL SUPPLY",
+    "pt_br": "SUPRIMENTO EXTERNO"
+  },
+  "engineeringlogbook.ui.a5b069e1": {
+    "es_es": " est. · ",
+    "en_us": " st. · ",
+    "pt_br": " est. · "
+  },
+  "engineeringlogbook.ui.cf8b7403": {
+    "es_es": "+ Expandir proceso",
+    "en_us": "+ Expand process",
+    "pt_br": "+ Expandir processo"
+  },
+  "engineeringlogbook.ui.8704c91c": {
+    "es_es": "Entradas",
+    "en_us": "Inputs",
+    "pt_br": "Entradas"
+  },
+  "engineeringlogbook.ui.932bd228": {
+    "es_es": "Salida",
+    "en_us": "Output",
+    "pt_br": "Saída"
+  },
+  "engineeringlogbook.ui.5994539d": {
+    "es_es": "Entrada: ",
+    "en_us": "Input: ",
+    "pt_br": "Entrada: "
+  },
+  "engineeringlogbook.ui.5888958f": {
+    "es_es": "Salida por operación",
+    "en_us": "Output per operation",
+    "pt_br": "Saída por operação"
+  },
+  "engineeringlogbook.ui.e782b660": {
+    "es_es": "Vista EMI no disponible",
+    "en_us": "EMI preview unavailable",
+    "pt_br": "Prévia do EMI indisponível"
+  },
+  "engineeringlogbook.ui.573e7c5f": {
+    "es_es": "Consulta la guía o la receta externa",
+    "en_us": "See the guide or external recipe",
+    "pt_br": "Consulte o guia ou a receita externa"
+  },
+  "engineeringlogbook.ui.02f0c80d": {
+    "es_es": "Ocupación ",
+    "en_us": "Utilization ",
+    "pt_br": "Utilização "
+  },
+  "engineeringlogbook.ui.1b9f29d8": {
+    "es_es": "Abrir receta en EMI  ›",
+    "en_us": "Open recipe in EMI ›",
+    "pt_br": "Abrir receita no EMI ›"
+  },
+  "engineeringlogbook.ui.8fc1f71c": {
+    "es_es": "Estrés: ",
+    "en_us": "Stress: ",
+    "pt_br": "Estresse: "
+  },
+  "engineeringlogbook.ui.4f2e9f4c": {
+    "es_es": "Operaciones: ",
+    "en_us": "Operations: ",
+    "pt_br": "Operações: "
+  },
+  "engineeringlogbook.ui.31d42034": {
+    "es_es": " · sobra ",
+    "en_us": " · surplus ",
+    "pt_br": " · sobra "
+  },
+  "engineeringlogbook.ui.6975516d": {
+    "es_es": "Coproductos: ",
+    "en_us": "Byproducts: ",
+    "pt_br": "Coprodutos: "
+  },
+  "engineeringlogbook.ui.e92b249a": {
+    "es_es": " · útiles: ",
+    "en_us": " · tools: ",
+    "pt_br": " · ferramentas: "
+  },
+  "engineeringlogbook.ui.7305a22c": {
+    "es_es": " · Rama plegada",
+    "en_us": " · Branch collapsed",
+    "pt_br": " · Ramo recolhido"
+  },
+  "engineeringlogbook.ui.013d56c2": {
+    "es_es": " · Mayor ocupación estimada",
+    "en_us": " · Highest estimated utilization",
+    "pt_br": " · Maior utilização estimada"
+  },
+  "engineeringlogbook.ui.4383ffc9": {
+    "es_es": " · Completado",
+    "en_us": " · Complete",
+    "pt_br": " · Concluído"
+  },
+  "engineeringlogbook.ui.001f7af1": {
+    "es_es": "Base",
+    "en_us": "Base",
+    "pt_br": "Base"
+  },
+  "engineeringlogbook.ui.36ff763f": {
+    "es_es": "Ver receta",
+    "en_us": "View recipe",
+    "pt_br": "Ver receita"
+  },
+  "engineeringlogbook.ui.88efd3e6": {
+    "es_es": "Manual",
+    "en_us": "Manual",
+    "pt_br": "Manual"
+  },
+  "engineeringlogbook.ui.e44af1b2": {
+    "es_es": "DETALLE · ",
+    "en_us": "DETAILS · ",
+    "pt_br": "DETALHES · "
+  },
+  "engineeringlogbook.ui.a6a92629": {
+    "es_es": "1 · Resumen",
+    "en_us": "1 · Summary",
+    "pt_br": "1 · Resumo"
+  },
+  "engineeringlogbook.ui.ff41ae88": {
+    "es_es": "Material seleccionado",
+    "en_us": "Selected material",
+    "pt_br": "Material selecionado"
+  },
+  "engineeringlogbook.ui.80604617": {
+    "es_es": "Necesario: ",
+    "en_us": "Required: ",
+    "pt_br": "Necessário: "
+  },
+  "engineeringlogbook.ui.df1d3c4c": {
+    "es_es": "2 · Equipo del proceso",
+    "en_us": "2 · Process equipment",
+    "pt_br": "2 · Equipamento do processo"
+  },
+  "engineeringlogbook.ui.cb6aac5c": {
+    "es_es": "3 · Producción",
+    "en_us": "3 · Production",
+    "pt_br": "3 · Produção"
+  },
+  "engineeringlogbook.ui.4e2269a6": {
+    "es_es": "Operaciones",
+    "en_us": "Operations",
+    "pt_br": "Operações"
+  },
+  "engineeringlogbook.ui.3eb9abae": {
+    "es_es": "Estaciones",
+    "en_us": "Stations",
+    "pt_br": "Estações"
+  },
+  "engineeringlogbook.ui.e102ec14": {
+    "es_es": "Tiempo/op",
+    "en_us": "Time/op",
+    "pt_br": "Tempo/op"
+  },
+  "engineeringlogbook.ui.da262785": {
+    "es_es": "Capacidad/est.",
+    "en_us": "Capacity/station",
+    "pt_br": "Capacidade/est."
+  },
+  "engineeringlogbook.ui.51d7ad76": {
+    "es_es": "Capacidad total",
+    "en_us": "Total capacity",
+    "pt_br": "Capacidade total"
+  },
+  "engineeringlogbook.ui.25084089": {
+    "es_es": "Sobrantes",
+    "en_us": "Surplus",
+    "pt_br": "Sobras"
+  },
+  "engineeringlogbook.ui.87a05312": {
+    "es_es": "4 · Potencia",
+    "en_us": "4 · Power",
+    "pt_br": "4 · Potência"
+  },
+  "engineeringlogbook.ui.df03400f": {
+    "es_es": "Velocidad",
+    "en_us": "Speed",
+    "pt_br": "Velocidade"
+  },
+  "engineeringlogbook.ui.dfeff267": {
+    "es_es": "Sin RPM",
+    "en_us": "No RPM",
+    "pt_br": "Sem RPM"
+  },
+  "engineeringlogbook.ui.842252ac": {
+    "es_es": "Estrés estimado",
+    "en_us": "Estimated stress",
+    "pt_br": "Estresse estimado"
+  },
+  "engineeringlogbook.ui.df100673": {
+    "es_es": "Ocupación",
+    "en_us": "Utilization",
+    "pt_br": "Utilização"
+  },
+  "engineeringlogbook.ui.9cbf0066": {
+    "es_es": "Usar RPM general",
+    "en_us": "Use global RPM",
+    "pt_br": "Usar RPM geral"
+  },
+  "engineeringlogbook.ui.08fa0a72": {
+    "es_es": "Una máquina: ",
+    "en_us": "One machine: ",
+    "pt_br": "Uma máquina: "
+  },
+  "engineeringlogbook.ui.2227446b": {
+    "es_es": "Ni a 256 RPM basta una máquina",
+    "en_us": "One machine is insufficient even at 256 RPM",
+    "pt_br": "Uma máquina não basta nem a 256 RPM"
+  },
+  "engineeringlogbook.ui.486df4e1": {
+    "es_es": "5 · Métodos de fabricación",
+    "en_us": "5 · Production methods",
+    "pt_br": "5 · Métodos de fabricação"
+  },
+  "engineeringlogbook.ui.edb8e329": {
+    "es_es": "Método siguiente (",
+    "en_us": "Next method (",
+    "pt_br": "Próximo método ("
+  },
+  "engineeringlogbook.ui.c0f99db3": {
+    "es_es": "Método por defecto",
+    "en_us": "Default method",
+    "pt_br": "Método padrão"
+  },
+  "engineeringlogbook.ui.83f32c96": {
+    "es_es": "Método anterior",
+    "en_us": "Previous method",
+    "pt_br": "Método anterior"
+  },
+  "engineeringlogbook.ui.c9805b6d": {
+    "es_es": "Material base predeterminado",
+    "en_us": "Default base material",
+    "pt_br": "Material base padrão"
+  },
+  "engineeringlogbook.ui.208157b6": {
+    "es_es": "Fabricar",
+    "en_us": "Produce",
+    "pt_br": "Fabricar"
+  },
+  "engineeringlogbook.ui.3e4c5e36": {
+    "es_es": "Tratar como material base",
+    "en_us": "Treat as base material",
+    "pt_br": "Tratar como material base"
+  },
+  "engineeringlogbook.ui.fe9865df": {
+    "es_es": "ENTRADAS / ALTERNATIVAS",
+    "en_us": "INPUTS / ALTERNATIVES",
+    "pt_br": "ENTRADAS / ALTERNATIVAS"
+  },
+  "engineeringlogbook.ui.3433dba0": {
+    "es_es": "Entrada por operación · ingrediente alternativo",
+    "en_us": "Input per operation · alternative ingredient",
+    "pt_br": "Entrada por operação · ingrediente alternativo"
+  },
+  "engineeringlogbook.ui.8595fb5e": {
+    "es_es": "Entrada por operación",
+    "en_us": "Input per operation",
+    "pt_br": "Entrada por operação"
+  },
+  "engineeringlogbook.ui.cb5ee87d": {
+    "es_es": "No se gasta: ",
+    "en_us": "Not consumed: ",
+    "pt_br": "Não é consumido: "
+  },
+  "engineeringlogbook.ui.b0428720": {
+    "es_es": "Reutilizable",
+    "en_us": "Reusable",
+    "pt_br": "Reutilizável"
+  },
+  "engineeringlogbook.ui.8c7c1e40": {
+    "es_es": "COPRODUCTOS GARANTIZADOS",
+    "en_us": "GUARANTEED BYPRODUCTS",
+    "pt_br": "COPRODUTOS GARANTIDOS"
+  },
+  "engineeringlogbook.ui.48271ef8": {
+    "es_es": "Coproducto garantizado",
+    "en_us": "Guaranteed byproduct",
+    "pt_br": "Coproduto garantido"
+  },
+  "engineeringlogbook.ui.8e8bef48": {
+    "es_es": "Crédito externo conservador; flujo bruto",
+    "en_us": "Conservative external credit; gross flow",
+    "pt_br": "Crédito externo conservador; fluxo bruto"
+  },
+  "engineeringlogbook.ui.c3960e59": {
+    "es_es": "6 · Acciones del plano",
+    "en_us": "6 · Plan actions",
+    "pt_br": "6 · Ações do projeto"
+  },
+  "engineeringlogbook.ui.2cd73e6a": {
+    "es_es": "Cambiar color de conexiones",
+    "en_us": "Change connection color",
+    "pt_br": "Alterar cor das conexões"
+  },
+  "engineeringlogbook.ui.d3f52886": {
+    "es_es": "Restablecer disposición",
+    "en_us": "Reset layout",
+    "pt_br": "Restaurar disposição"
+  },
+  "engineeringlogbook.ui.1754150b": {
+    "es_es": "Desmarcar etapa",
+    "en_us": "Unmark step",
+    "pt_br": "Desmarcar etapa"
+  },
+  "engineeringlogbook.ui.60ec58fc": {
+    "es_es": "Marcar completada",
+    "en_us": "Mark complete",
+    "pt_br": "Marcar como concluída"
+  },
+  "engineeringlogbook.ui.cc069232": {
+    "es_es": "RESUMEN DEL PLANO",
+    "en_us": "PLAN SUMMARY",
+    "pt_br": "RESUMO DO PROJETO"
+  },
+  "engineeringlogbook.ui.44804ec1": {
+    "es_es": "Pendientes: ",
+    "en_us": "Pending: ",
+    "pt_br": "Pendentes: "
+  },
+  "engineeringlogbook.ui.8b433ad5": {
+    "es_es": "Máquinas: ",
+    "en_us": "Machines: ",
+    "pt_br": "Máquinas: "
+  },
+  "engineeringlogbook.ui.c6490276": {
+    "es_es": "Estrés total*: ",
+    "en_us": "Total stress*: ",
+    "pt_br": "Estresse total*: "
+  },
+  "engineeringlogbook.ui.2d8629b7": {
+    "es_es": "Etapa más ocupada: ",
+    "en_us": "Busiest step: ",
+    "pt_br": "Etapa mais ocupada: "
+  },
+  "engineeringlogbook.ui.8ffa58ae": {
+    "es_es": "Procesos: ",
+    "en_us": "Processes: ",
+    "pt_br": "Processos: "
+  },
+  "engineeringlogbook.ui.b200cd2f": {
+    "es_es": "MATERIALES EXTERNOS",
+    "en_us": "EXTERNAL MATERIALS",
+    "pt_br": "MATERIAIS EXTERNOS"
+  },
+  "engineeringlogbook.ui.f22850f6": {
+    "es_es": "Total del proyecto",
+    "en_us": "Project total",
+    "pt_br": "Total do projeto"
+  },
+  "engineeringlogbook.ui.6bafa101": {
+    "es_es": "Flujo: verde objetos, azul fluidos, oro objetivo, gris suministro (salvo colores personalizados).",
+    "en_us": "Flow: green items, blue fluids, gold goal, gray supply (unless customized).",
+    "pt_br": "Fluxo: verde itens, azul fluidos, ouro objetivo, cinza suprimento (salvo cores personalizadas)."
+  },
+  "engineeringlogbook.ui.2b3878ec": {
+    "es_es": "LIMITACIONES / DIAGNÓSTICO",
+    "en_us": "LIMITATIONS / DIAGNOSTICS",
+    "pt_br": "LIMITAÇÕES / DIAGNÓSTICO"
+  },
+  "engineeringlogbook.ui.337f8d37": {
+    "es_es": "RENDIMIENTO ESPERADO (NO GARANTIZADO)",
+    "en_us": "EXPECTED YIELD (NOT GUARANTEED)",
+    "pt_br": "RENDIMENTO ESPERADO (NÃO GARANTIDO)"
+  },
+  "engineeringlogbook.ui.973821c5": {
+    "es_es": "/op · aprox. ",
+    "en_us": "/op · approx. ",
+    "pt_br": "/op · aprox. "
+  },
+  "engineeringlogbook.ui.a1098771": {
+    "es_es": "* Estimación; no simulación de fábrica.",
+    "en_us": "* Estimate; not a factory simulation.",
+    "pt_br": "* Estimativa; não é simulação de fábrica."
+  },
+  "engineeringlogbook.ui.9f62b8d7": {
+    "es_es": "Recetas leídas: ",
+    "en_us": "Recipes read: ",
+    "pt_br": "Receitas lidas: "
+  },
+  "engineeringlogbook.ui.f62d0318": {
+    "es_es": "EMI sintéticas: ",
+    "en_us": "Synthetic EMI recipes: ",
+    "pt_br": "Receitas sintéticas EMI: "
+  },
+  "engineeringlogbook.ui.4cf1ae64": {
+    "es_es": " · descartadas: ",
+    "en_us": " · skipped: ",
+    "pt_br": " · descartadas: "
+  },
+  "engineeringlogbook.ui.779d3249": {
+    "es_es": "No admitidas: ",
+    "en_us": "Unsupported: ",
+    "pt_br": "Não suportadas: "
+  },
+  "engineeringlogbook.ui.31403225": {
+    "es_es": "Fallos: ",
+    "en_us": "Failures: ",
+    "pt_br": "Falhas: "
+  },
+  "engineeringlogbook.ui.7a4ff17a": {
+    "es_es": "Salidas aleatorias no garantizadas: ",
+    "en_us": "Non-guaranteed random outputs: ",
+    "pt_br": "Saídas aleatórias não garantidas: "
+  },
+  "engineeringlogbook.ui.4a0c5f41": {
+    "es_es": "Estrés de respaldo: ",
+    "en_us": "Fallback stress: ",
+    "pt_br": "Estresse de contingência: "
+  },
+  "engineeringlogbook.ui.d2c7aa16": {
+    "es_es": "Rueda: zoom / listas; arrastra fondo para mover el plano. Las cantidades de conexiones son totales del proyecto.",
+    "en_us": "Wheel: zoom / lists; drag background to pan. Connection quantities are project totals.",
+    "pt_br": "Roda: zoom / listas; arraste o fundo para mover. Quantidades das conexões são totais do projeto."
+  },
+  "engineeringlogbook.ui.40917f38": {
+    "es_es": "Arrastra una ficha para recolocarla.",
+    "en_us": "Drag a card to reposition it.",
+    "pt_br": "Arraste um cartão para reposicioná-lo."
+  },
+  "engineeringlogbook.ui.8401e3ae": {
+    "es_es": "Espera a que termine la operación del libro",
+    "en_us": "Wait for the book operation to finish",
+    "pt_br": "Aguarde a operação do livro terminar"
+  },
+  "engineeringlogbook.ui.b81fc4aa": {
+    "es_es": "No se pudo guardar el borrador del taller anterior",
+    "en_us": "Could not save previous workshop draft",
+    "pt_br": "Não foi possível salvar o rascunho anterior"
+  },
+  "engineeringlogbook.ui.2cd48ac4": {
+    "es_es": "Termina la operación del libro antes de consultar EMI",
+    "en_us": "Finish the book operation before opening EMI",
+    "pt_br": "Conclua a operação do livro antes de abrir EMI"
+  },
+  "engineeringlogbook.ui.ac759733": {
+    "es_es": "EMI no disponible para ",
+    "en_us": "EMI unavailable for ",
+    "pt_br": "EMI indisponível para "
+  },
+  "engineeringlogbook.ui.64b817c0": {
+    "es_es": "Fluido · cantidades en mB",
+    "en_us": "Fluid · amounts in mB",
+    "pt_br": "Fluido · quantidades em mB"
+  },
+  "engineeringlogbook.ui.ff1aff78": {
+    "es_es": "Sin cubeta registrada",
+    "en_us": "No registered bucket",
+    "pt_br": "Sem balde registrado"
+  },
+  "engineeringlogbook.ui.560b1770": {
+    "es_es": "Origen: ",
+    "en_us": "Source: ",
+    "pt_br": "Origem: "
+  },
+  "engineeringlogbook.ui.7d9bec05": {
+    "es_es": "Fluido",
+    "en_us": "Fluid",
+    "pt_br": "Fluido"
+  },
+  "engineeringlogbook.ui.457a7d24": {
+    "es_es": "Objeto / bloque",
+    "en_us": "Item / block",
+    "pt_br": "Item / bloco"
+  },
+  "engineeringlogbook.ui.029d917e": {
+    "es_es": "Clic / Ctrl + clic: recetas en EMI",
+    "en_us": "Click / Ctrl + click: recipes in EMI",
+    "pt_br": "Clique / Ctrl + clique: receitas no EMI"
+  },
+  "engineeringlogbook.ui.3518f5ec": {
+    "es_es": "Ctrl + clic: recetas en EMI",
+    "en_us": "Ctrl + click: recipes in EMI",
+    "pt_br": "Ctrl + clique: receitas no EMI"
+  },
+  "engineeringlogbook.ui.fa8f8f97": {
+    "es_es": "Clic derecho: guía del proceso",
+    "en_us": "Right click: process guide",
+    "pt_br": "Clique direito: guia do processo"
+  },
+  "engineeringlogbook.ui.d8f6f942": {
+    "es_es": "Entradas: ",
+    "en_us": "Inputs: ",
+    "pt_br": "Entradas: "
+  },
+  "engineeringlogbook.ui.e0ed6da6": {
+    "es_es": " operaciones",
+    "en_us": " operations",
+    "pt_br": " operações"
+  },
+  "engineeringlogbook.ui.777fef4e": {
+    "es_es": "Salida: ",
+    "en_us": "Output: ",
+    "pt_br": "Saída: "
+  },
+  "engineeringlogbook.ui.252ba967": {
+    "es_es": " por operación",
+    "en_us": " per operation",
+    "pt_br": " por operação"
+  },
+  "engineeringlogbook.ui.e1c9cf67": {
+    "es_es": "Clic derecho: guía detallada del proceso",
+    "en_us": "Right click: detailed process guide",
+    "pt_br": "Clique direito: guia detalhado do processo"
+  },
+  "engineeringlogbook.ui.74cc1ffb": {
+    "es_es": " estaciones · ",
+    "en_us": " stations · ",
+    "pt_br": " estações · "
+  },
+  "engineeringlogbook.ui.7cb75a87": {
+    "es_es": "sin RPM",
+    "en_us": "no RPM",
+    "pt_br": "sem RPM"
+  },
+  "engineeringlogbook.ui.79134b16": {
+    "es_es": " · ocupación ",
+    "en_us": " · utilization ",
+    "pt_br": " · utilização "
+  },
+  "engineeringlogbook.ui.02f53a30": {
+    "es_es": "desconocido",
+    "en_us": "unknown",
+    "pt_br": "desconhecido"
+  },
+  "engineeringlogbook.ui.1b220102": {
+    "es_es": "Espera el resultado de la operación actual",
+    "en_us": "Wait for the current operation result",
+    "pt_br": "Aguarde o resultado da operação atual"
+  },
+  "engineeringlogbook.ui.3d9afc0b": {
+    "es_es": "Cambios sin guardar. Guarda o repite la selección para descartarlos.",
+    "en_us": "Unsaved changes. Save or select again to discard.",
+    "pt_br": "Alterações não salvas. Salve ou selecione novamente para descartar."
+  },
+  "engineeringlogbook.ui.ced7fb56": {
+    "es_es": "Abierto: ",
+    "en_us": "Opened: ",
+    "pt_br": "Aberto: "
+  },
+  "engineeringlogbook.ui.f875090d": {
+    "es_es": "Borrador nuevo: selecciona un producto y ponle nombre",
+    "en_us": "New draft: choose a product and name it",
+    "pt_br": "Novo rascunho: selecione um produto e dê um nome"
+  },
+  "engineeringlogbook.ui.d314cb94": {
+    "es_es": "No llevas hojas con planos",
+    "en_us": "You have no sheets with plans",
+    "pt_br": "Você não possui folhas com projetos"
+  },
+  "engineeringlogbook.ui.5e3da0d9": {
+    "es_es": "Importar todas consume las hojas. Pulsa otra vez para confirmar.",
+    "en_us": "Importing all consumes the sheets. Press again to confirm.",
+    "pt_br": "Importar todas consome as folhas. Pressione novamente para confirmar."
+  },
+  "engineeringlogbook.ui.462aa5de": {
+    "es_es": "Bitácora del ingeniero",
+    "en_us": "Engineer's Logbook",
+    "pt_br": "Diário do Engenheiro"
+  },
+  "engineeringlogbook.ui.322d5ef7": {
+    "es_es": "Bitácora del ingeniero · Atril",
+    "en_us": "Engineer's Logbook · Lectern",
+    "pt_br": "Diário do Engenheiro · Atril"
+  },
+  "engineeringlogbook.ui.bd9cc5be": {
+    "es_es": "Bitácora del Ingeniero",
+    "en_us": "Engineer's Logbook",
+    "pt_br": "Diário do Engenheiro"
+  },
+  "engineeringlogbook.ui.2b9fcedd": {
+    "es_es": "Sólo lectura",
+    "en_us": "Read-only",
+    "pt_br": "Somente leitura"
+  },
+  "engineeringlogbook.ui.06f94048": {
+    "es_es": "Operación en curso; puedes seguir consultando el plano",
+    "en_us": "Operation in progress; you can keep viewing the plan",
+    "pt_br": "Operação em andamento; continue consultando o projeto"
+  },
+  "engineeringlogbook.ui.dfe8fee2": {
+    "es_es": "Sincronizando libro; repite la acción después",
+    "en_us": "Syncing book; repeat the action afterwards",
+    "pt_br": "Sincronizando livro; repita a ação depois"
+  },
+  "engineeringlogbook.ui.6e89f58a": {
+    "es_es": "Procesando…",
+    "en_us": "Processing…",
+    "pt_br": "Processando…"
+  },
+  "engineeringlogbook.ui.5936f9f4": {
+    "es_es": "No se pudo enviar la operación. Usa Actualizar.",
+    "en_us": "Could not send operation. Use Refresh.",
+    "pt_br": "Não foi possível enviar a operação. Use Atualizar."
+  },
+  "engineeringlogbook.ui.7b15bc8b": {
+    "es_es": "Respuesta no válida. Usa Actualizar.",
+    "en_us": "Invalid response. Use Refresh.",
+    "pt_br": "Resposta inválida. Use Atualizar."
+  },
+  "engineeringlogbook.ui.7cfa80cc": {
+    "es_es": "Sin respuesta. Actualiza antes de repetir; no se reenvía automáticamente.",
+    "en_us": "No response. Refresh before retrying; not resent automatically.",
+    "pt_br": "Sem resposta. Atualize antes de repetir; não é reenviado automaticamente."
+  },
+  "engineeringlogbook.ui.03415fc7": {
+    "es_es": "Elige un producto",
+    "en_us": "Choose a product",
+    "pt_br": "Escolha um produto"
+  },
+  "engineeringlogbook.ui.82eaec04": {
+    "es_es": "Guía copiada al portapapeles",
+    "en_us": "Guide copied to clipboard",
+    "pt_br": "Guia copiado para a área de transferência"
+  },
+  "engineeringlogbook.ui.19d24d7a": {
+    "es_es": "Selecciona una hoja del inventario o importa todas",
+    "en_us": "Choose an inventory sheet or import all",
+    "pt_br": "Selecione uma folha do inventário ou importe todas"
+  },
+  "engineeringlogbook.ui.218a7818": {
+    "es_es": "Modo edición",
+    "en_us": "Edit mode",
+    "pt_br": "Modo de edição"
+  },
+  "engineeringlogbook.ui.214defbc": {
+    "es_es": "Modo lectura del diagrama",
+    "en_us": "Graph reading mode",
+    "pt_br": "Modo de leitura do diagrama"
+  },
+  "engineeringlogbook.ui.3c353993": {
+    "es_es": "Mostrar u ocultar el índice de productos, planos y hojas",
+    "en_us": "Show or hide the product, plan and sheet index",
+    "pt_br": "Mostrar ou ocultar o índice de produtos, projetos e folhas"
+  },
+  "engineeringlogbook.ui.60f08905": {
+    "es_es": "Mostrar u ocultar las anotaciones del proceso",
+    "en_us": "Show or hide process annotations",
+    "pt_br": "Mostrar ou ocultar anotações do processo"
+  },
+  "engineeringlogbook.ui.919fb1c4": {
+    "es_es": "Mostrar u ocultar la barra de herramientas",
+    "en_us": "Show or hide the toolbar",
+    "pt_br": "Mostrar ou ocultar a barra de ferramentas"
+  },
+  "engineeringlogbook.ui.79c56f5f": {
+    "es_es": "Actualizar el plano seleccionado dentro del libro",
+    "en_us": "Update the selected plan in the book",
+    "pt_br": "Atualizar o projeto selecionado no livro"
+  },
+  "engineeringlogbook.ui.c62b1ba1": {
+    "es_es": "Guardar este borrador dentro del libro (máximo 20)",
+    "en_us": "Save this draft in the book (maximum 20)",
+    "pt_br": "Salvar o rascunho no livro (máximo 20)"
+  },
+  "engineeringlogbook.ui.21bcb1f6": {
+    "es_es": "Crear un plano adicional sin sobrescribir el anterior",
+    "en_us": "Create another plan without overwriting the previous one",
+    "pt_br": "Criar outro projeto sem sobrescrever o anterior"
+  },
+  "engineeringlogbook.ui.c8bb8e6e": {
+    "es_es": "Transferir papel normal del inventario a la bitácora (máximo 64)",
+    "en_us": "Transfer paper from inventory to logbook (maximum 64)",
+    "pt_br": "Transferir papel do inventário para a diário (máximo 64)"
+  },
+  "engineeringlogbook.ui.1d57caf7": {
+    "es_es": "Crear una hoja física con el plano actual; consume un papel",
+    "en_us": "Create a sheet with the current plan; consumes one paper",
+    "pt_br": "Criar folha com o projeto atual; consome um papel"
+  },
+  "engineeringlogbook.ui.9d759f38": {
+    "es_es": "Elegir hojas de bitácora del inventario para importar (se consumen)",
+    "en_us": "Choose logbook sheets to import (consumed)",
+    "pt_br": "Escolher folhas da diário para importar (consumidas)"
+  },
+  "engineeringlogbook.ui.80de5809": {
+    "es_es": "Copiar el informe de producción al portapapeles, sin gastar papel",
+    "en_us": "Copy production report without consuming paper",
+    "pt_br": "Copiar relatório de produção sem gastar papel"
+  },
+  "engineeringlogbook.ui.dfec071b": {
+    "es_es": "Límite: 20 planos",
+    "en_us": "Limit: 20 plans",
+    "pt_br": "Limite: 20 projetos"
+  },
+  "engineeringlogbook.ui.e8442a38": {
+    "es_es": "No hay planos guardados",
+    "en_us": "No saved plans",
+    "pt_br": "Não há projetos salvos"
+  },
+  "engineeringlogbook.ui.e39c688c": {
+    "es_es": "Selecciona un plano guardado",
+    "en_us": "Select a saved plan",
+    "pt_br": "Selecione um projeto salvo"
+  },
+  "engineeringlogbook.ui.88a174db": {
+    "es_es": "Pulsa Borrar otra vez para confirmar",
+    "en_us": "Press Delete again to confirm",
+    "pt_br": "Pressione Excluir novamente para confirmar"
+  },
+  "engineeringlogbook.ui.d2203093": {
+    "es_es": "Copia íntegra del libro: ",
+    "en_us": "Full book backup: ",
+    "pt_br": "Cópia integral do livro: "
+  },
+  "engineeringlogbook.ui.fa8bc11a": {
+    "es_es": "No se guardó la copia: ",
+    "en_us": "Backup not saved: ",
+    "pt_br": "Cópia não salva: "
+  },
+  "engineeringlogbook.ui.c9668036": {
+    "es_es": "Ver recetas en EMI",
+    "en_us": "View recipes in EMI",
+    "pt_br": "Ver receitas no EMI"
+  },
+  "engineeringlogbook.ui.11cae6d8": {
+    "es_es": "Guía del proceso",
+    "en_us": "Process guide",
+    "pt_br": "Guia do processo"
+  },
+  "engineeringlogbook.ui.78d9061d": {
+    "es_es": "Equipo estimado · clic en Procesos para ver etapas y máquinas · rueda: más equipo",
+    "en_us": "Estimated equipment · click Processes to see steps and machines · wheel: more",
+    "pt_br": "Equipamento estimado · clique em Processos para ver etapas e máquinas · roda: mais"
+  },
+  "engineeringlogbook.ui.be648032": {
+    "es_es": "Materiales externos · clic en Materiales para ver la lista y sobrantes · rueda: más materiales",
+    "en_us": "External materials · click Materials for list and surplus · wheel: more",
+    "pt_br": "Materiais externos · clique em Materiais para ver lista e sobras · roda: mais"
+  },
+  "engineeringlogbook.ui.78a56276": {
+    "es_es": "Copiar",
+    "en_us": "Copy",
+    "pt_br": "Copiar"
+  },
+  "engineeringlogbook.ui.04952166": {
+    "es_es": "Papel",
+    "en_us": "Paper",
+    "pt_br": "Papel"
+  },
+  "engineeringlogbook.ui.042aab95": {
+    "es_es": "Hojas",
+    "en_us": "Sheets",
+    "pt_br": "Folhas"
+  },
+  "engineeringlogbook.ui.0026c023": {
+    "es_es": "Rama",
+    "en_us": "Branch",
+    "pt_br": "Ramo"
+  },
+  "engineeringlogbook.ui.0027dc66": {
+    "es_es": "Todo",
+    "en_us": "All",
+    "pt_br": "Tudo"
+  },
+  "engineeringlogbook.ui.4cff5f2f": {
+    "es_es": "Bitácora",
+    "en_us": "Logbook",
+    "pt_br": "Diário"
+  },
+  "engineeringlogbook.ui.757b5aa0": {
+    "es_es": "Atajos",
+    "en_us": "Shortcuts",
+    "pt_br": "Atalhos"
+  },
+  "engineeringlogbook.ui.843c88e0": {
+    "es_es": "Carcasa",
+    "en_us": "Casing",
+    "pt_br": "Carcaça"
+  },
+  "engineeringlogbook.ui.89b408c0": {
+    "es_es": "Molino",
+    "en_us": "Windmill",
+    "pt_br": "Moinho"
+  },
+  "engineeringlogbook.ui.06d4a66c": {
+    "es_es": "Planta / 3D",
+    "en_us": "Top / 3D",
+    "pt_br": "Planta / 3D"
+  },
+  "engineeringlogbook.ui.0419f7e1": {
+    "es_es": "Girar",
+    "en_us": "Rotate",
+    "pt_br": "Girar"
+  },
+  "engineeringlogbook.ui.40c9c005": {
+    "es_es": "Deshacer",
+    "en_us": "Undo",
+    "pt_br": "Desfazer"
+  },
+  "engineeringlogbook.ui.a3ff9644": {
+    "es_es": "Rehacer",
+    "en_us": "Redo",
+    "pt_br": "Refazer"
+  },
+  "engineeringlogbook.ui.03ddef64": {
+    "es_es": "Capas",
+    "en_us": "Layers",
+    "pt_br": "Camadas"
+  },
+  "engineeringlogbook.ui.046c7fd5": {
+    "es_es": "Medir",
+    "en_us": "Measure",
+    "pt_br": "Medir"
+  },
+  "engineeringlogbook.ui.03c23d3a": {
+    "es_es": "Abrir",
+    "en_us": "Open",
+    "pt_br": "Abrir"
+  },
+  "engineeringlogbook.ui.ee581585": {
+    "es_es": "Exportar NBT",
+    "en_us": "Export NBT",
+    "pt_br": "Exportar NBT"
+  },
+  "engineeringlogbook.ui.78eeae4b": {
+    "es_es": "Encuadrar/escala",
+    "en_us": "Fit/scale",
+    "pt_br": "Enquadrar/escala"
+  },
+  "engineeringlogbook.ui.1887f384": {
+    "es_es": "Diagnóstico",
+    "en_us": "Diagnostics",
+    "pt_br": "Diagnóstico"
+  },
+  "engineeringlogbook.ui.c926dd25": {
+    "es_es": "Proyecto",
+    "en_us": "Project",
+    "pt_br": "Projeto"
+  },
+  "engineeringlogbook.ui.9bd14e65": {
+    "es_es": "Colocar",
+    "en_us": "Place",
+    "pt_br": "Colocar"
+  },
+  "engineeringlogbook.ui.53c9900e": {
+    "es_es": "Seleccionar",
+    "en_us": "Select",
+    "pt_br": "Selecionar"
+  },
+  "engineeringlogbook.ui.03e18d15": {
+    "es_es": "Cinta",
+    "en_us": "Belt",
+    "pt_br": "Esteira"
+  },
+  "engineeringlogbook.ui.1df8f990": {
+    "es_es": "Activar",
+    "en_us": "Activate",
+    "pt_br": "Ativar"
+  },
+  "engineeringlogbook.ui.33984446": {
+    "es_es": "Palanca",
+    "en_us": "Lever",
+    "pt_br": "Alavanca"
+  },
+  "engineeringlogbook.ui.88f1629e": {
+    "es_es": "Marcha",
+    "en_us": "Run",
+    "pt_br": "Executar"
+  },
+  "engineeringlogbook.ui.8f00dff1": {
+    "es_es": "Prueba",
+    "en_us": "Test",
+    "pt_br": "Teste"
+  },
+  "engineeringlogbook.ui.91b02db6": {
+    "es_es": "Render",
+    "en_us": "Render",
+    "pt_br": "Render"
+  },
+  "engineeringlogbook.ui.7bff0ce0": {
+    "es_es": "Enlace",
+    "en_us": "Link",
+    "pt_br": "Conectar"
+  },
+  "engineeringlogbook.ui.77da9772": {
+    "es_es": "Cadena",
+    "en_us": "Chain",
+    "pt_br": "Corrente"
+  },
+  "engineeringlogbook.ui.910d6705": {
+    "es_es": "Exportar",
+    "en_us": "Export",
+    "pt_br": "Exportar"
+  },
+  "engineeringlogbook.ui.db693305": {
+    "es_es": "Encuadrar",
+    "en_us": "Fit",
+    "pt_br": "Enquadrar"
+  },
+  "engineeringlogbook.ui.001feeef": {
+    "es_es": "Capa",
+    "en_us": "Layer",
+    "pt_br": "Camada"
+  },
+  "engineeringlogbook.ui.210f1983": {
+    "es_es": "Error de autoguardado: ",
+    "en_us": "Autosave error: ",
+    "pt_br": "Erro de salvamento automático: "
+  },
+  "engineeringlogbook.ui.8b47a1c8": {
+    "es_es": "Borrador recuperado · guarda una copia",
+    "en_us": "Draft recovered · save a copy",
+    "pt_br": "Rascunho recuperado · salve uma cópia"
+  },
+  "engineeringlogbook.ui.f402315f": {
+    "es_es": "No se recuperó el borrador; originales conservados: ",
+    "en_us": "Draft not recovered; originals preserved: ",
+    "pt_br": "Rascunho não recuperado; originais preservados: "
+  },
+  "engineeringlogbook.ui.cb3f3b63": {
+    "es_es": "Capas visibles: ",
+    "en_us": "Visible layers: ",
+    "pt_br": "Camadas visíveis: "
+  },
+  "engineeringlogbook.ui.3976d0e1": {
+    "es_es": " · la cinética conserva toda la red",
+    "en_us": " · kinetics retains the entire network",
+    "pt_br": " · a cinética mantém toda a rede"
+  },
+  "engineeringlogbook.ui.3869f3d3": {
+    "es_es": "Clic: colocar · Mayús+clic: editar · B: conectar cinta · R: girar.",
+    "en_us": "Click: place · Shift+click: edit · B: link belt · R: rotate.",
+    "pt_br": "Clique: colocar · Shift+clique: editar · B: conectar esteira · R: girar."
+  },
+  "engineeringlogbook.ui.99bb9b01": {
+    "es_es": "Taller de la Bitácora",
+    "en_us": "Logbook workshop",
+    "pt_br": "Oficina da Diário"
+  },
+  "engineeringlogbook.ui.d780aa0b": {
+    "es_es": "Buscar bloques",
+    "en_us": "Search blocks",
+    "pt_br": "Buscar blocos"
+  },
+  "engineeringlogbook.ui.037233c1": {
+    "es_es": "Nombre del diseño",
+    "en_us": "Design name",
+    "pt_br": "Nome do desenho"
+  },
+  "engineeringlogbook.ui.51106e52": {
+    "es_es": "3D: clic coloca · derecho borra/gira · central copia · F encuadra.",
+    "en_us": "3D: click places · right removes/rotates · middle copies · F fits.",
+    "pt_br": "3D: clique coloca · direito apaga/gira · central copia · F enquadra."
+  },
+  "engineeringlogbook.ui.7d028884": {
+    "es_es": "Planta auxiliar: edita la capa Y del mismo diseño.",
+    "en_us": "Top view: edit the Y layer of the same design.",
+    "pt_br": "Vista em planta: edite a camada Y do mesmo desenho."
+  },
+  "engineeringlogbook.ui.e9abfa0d": {
+    "es_es": "TALLER DE INGENIERÍA  /  LABORATORIO CINÉTICO",
+    "en_us": "ENGINEERING WORKSHOP / KINETIC LAB",
+    "pt_br": "OFICINA DE ENGENHARIA / LABORATÓRIO CINÉTICO"
+  },
+  "engineeringlogbook.ui.5f944272": {
+    "es_es": "BLOQUES · ",
+    "en_us": "BLOCKS · ",
+    "pt_br": "BLOCOS · "
+  },
+  "engineeringlogbook.ui.df403272": {
+    "es_es": " bloques · ",
+    "en_us": " blocks · ",
+    "pt_br": " blocos · "
+  },
+  "engineeringlogbook.ui.4c7cc4ca": {
+    "es_es": "Límite de bloques",
+    "en_us": "Block limit",
+    "pt_br": "Limite de blocos"
+  },
+  "engineeringlogbook.ui.f416e68c": {
+    "es_es": "Revestir",
+    "en_us": "Encase",
+    "pt_br": "Revestir"
+  },
+  "engineeringlogbook.ui.b89c110f": {
+    "es_es": "Enlace inteligente · Tab alterna posiciones · G: manual",
+    "en_us": "Smart link · Tab cycles positions · G: manual",
+    "pt_br": "Conexão inteligente · Tab alterna posições · G: manual"
+  },
+  "engineeringlogbook.ui.165283cc": {
+    "es_es": "Colocación manual · R gira el pincel · G: inteligente",
+    "en_us": "Manual placement · R rotates brush · G: smart",
+    "pt_br": "Colocação manual · R gira pincel · G: inteligente"
+  },
+  "engineeringlogbook.ui.c83ee640": {
+    "es_es": "Revestir · U coloca caja",
+    "en_us": "Encase · U places casing",
+    "pt_br": "Revestir · U coloca carcaça"
+  },
+  "engineeringlogbook.ui.220a547b": {
+    "es_es": "Conexión prevista",
+    "en_us": "Predicted connection",
+    "pt_br": "Conexão prevista"
+  },
+  "engineeringlogbook.ui.ed7c3d4e": {
+    "es_es": " · relación ",
+    "en_us": " · ratio ",
+    "pt_br": " · relação "
+  },
+  "engineeringlogbook.ui.f2ed3ec6": {
+    "es_es": "Colocación libre",
+    "en_us": "Free placement",
+    "pt_br": "Colocação livre"
+  },
+  "engineeringlogbook.ui.0464e2b1": {
+    "es_es": "MUNDO",
+    "en_us": "WORLD",
+    "pt_br": "MUNDO"
+  },
+  "engineeringlogbook.ui.3fe6edf6": {
+    "es_es": " enlaces · ",
+    "en_us": " links · ",
+    "pt_br": " conexões · "
+  },
+  "engineeringlogbook.ui.934732fc": {
+    "es_es": " activos · cintas ",
+    "en_us": " active · belts ",
+    "pt_br": " ativos · esteiras "
+  },
+  "engineeringlogbook.ui.d367e556": {
+    "es_es": " conflictos",
+    "en_us": " conflicts",
+    "pt_br": " conflitos"
+  },
+  "engineeringlogbook.ui.68571940": {
+    "es_es": " · luz plana",
+    "en_us": " · flat light",
+    "pt_br": " · luz plana"
+  },
+  "engineeringlogbook.ui.c298ac19": {
+    "es_es": " · revisar log",
+    "en_us": " · check log",
+    "pt_br": " · verificar log"
+  },
+  "engineeringlogbook.ui.5692edde": {
+    "es_es": " sobrecargas",
+    "en_us": " overloads",
+    "pt_br": " sobrecargas"
+  },
+  "engineeringlogbook.ui.c2ac874f": {
+    "es_es": " · cinética no disponible",
+    "en_us": " · kinetics unavailable",
+    "pt_br": " · cinética indisponível"
+  },
+  "engineeringlogbook.ui.3571df84": {
+    "es_es": "DIAGNÓSTICO",
+    "en_us": "DIAGNOSTICS",
+    "pt_br": "DIAGNÓSTICO"
+  },
+  "engineeringlogbook.ui.d5dd943c": {
+    "es_es": "Ctrl+D: copiar informe",
+    "en_us": "Ctrl+D: copy report",
+    "pt_br": "Ctrl+D: copiar relatório"
+  },
+  "engineeringlogbook.ui.6fe7f692": {
+    "es_es": "PROYECTO VINCULADO",
+    "en_us": "LINKED PROJECT",
+    "pt_br": "PROJETO VINCULADO"
+  },
+  "engineeringlogbook.ui.65f52ee6": {
+    "es_es": "PLANOS LOCALES",
+    "en_us": "LOCAL PLANS",
+    "pt_br": "PROJETOS LOCAIS"
+  },
+  "engineeringlogbook.ui.2a86bd87": {
+    "es_es": "Clic para cargar",
+    "en_us": "Click to load",
+    "pt_br": "Clique para carregar"
+  },
+  "engineeringlogbook.ui.75936a34": {
+    "es_es": "MATERIALES · ",
+    "en_us": "MATERIALS · ",
+    "pt_br": "MATERIAIS · "
+  },
+  "engineeringlogbook.ui.2663a762": {
+    "es_es": "Ctrl+C: copiar lista",
+    "en_us": "Ctrl+C: copy list",
+    "pt_br": "Ctrl+C: copiar lista"
+  },
+  "engineeringlogbook.ui.ef0cb341": {
+    "es_es": "EDITAR BLOQUE",
+    "en_us": "EDIT BLOCK",
+    "pt_br": "EDITAR BLOCO"
+  },
+  "engineeringlogbook.ui.8cacde95": {
+    "es_es": "PINCEL",
+    "en_us": "BRUSH",
+    "pt_br": "PINCEL"
+  },
+  "engineeringlogbook.ui.3e45224e": {
+    "es_es": "%.1f RPM · %d enlaces",
+    "en_us": "%.1f RPM · %d links",
+    "pt_br": "%.1f RPM · %d conexões"
+  },
+  "engineeringlogbook.ui.89bde789": {
+    "es_es": "U: Revestir activo",
+    "en_us": "U: Encasing active",
+    "pt_br": "U: Revestimento ativo"
+  },
+  "engineeringlogbook.ui.f4b4e248": {
+    "es_es": "U: Caja libre",
+    "en_us": "U: Place casing",
+    "pt_br": "U: Colocar carcaça"
+  },
+  "engineeringlogbook.ui.8e0b87d7": {
+    "es_es": "Clic: cambiar pincel",
+    "en_us": "Click: change brush",
+    "pt_br": "Clique: trocar pincel"
+  },
+  "engineeringlogbook.ui.901a2844": {
+    "es_es": "Bearing → bloque de unión → velas · Ctrl+E ensambla",
+    "en_us": "Bearing → hub → sails · Ctrl+E assembles",
+    "pt_br": "Mancal → bloco central → velas · Ctrl+E monta"
+  },
+  "engineeringlogbook.ui.04b2ec34": {
+    "es_es": "Red #",
+    "en_us": "Network #",
+    "pt_br": "Rede #"
+  },
+  "engineeringlogbook.ui.61dd9140": {
+    "es_es": " piezas",
+    "en_us": " parts",
+    "pt_br": " peças"
+  },
+  "engineeringlogbook.ui.f52ac568": {
+    "es_es": "Estrés no disponible",
+    "en_us": "Stress unavailable",
+    "pt_br": "Estresse indisponível"
+  },
+  "engineeringlogbook.ui.7b3a91ec": {
+    "es_es": "Conflicto RPM",
+    "en_us": "RPM conflict",
+    "pt_br": "Conflito de RPM"
+  },
+  "engineeringlogbook.ui.05c44338": {
+    "es_es": "Sobrecarga: parada",
+    "en_us": "Overload: stopped",
+    "pt_br": "Sobrecarga: parada"
+  },
+  "engineeringlogbook.ui.622751bf": {
+    "es_es": "Sobrecarga estimada",
+    "en_us": "Estimated overload",
+    "pt_br": "Sobrecarga estimada"
+  },
+  "engineeringlogbook.ui.dd4b3f4a": {
+    "es_es": " fuentes",
+    "en_us": " sources",
+    "pt_br": " fontes"
+  },
+  "engineeringlogbook.ui.77d117d5": {
+    "es_es": "Velas: ",
+    "en_us": "Sails: ",
+    "pt_br": "Velas: "
+  },
+  "engineeringlogbook.ui.38527657": {
+    "es_es": "RPM por velas: ",
+    "en_us": "RPM from sails: ",
+    "pt_br": "RPM pelas velas: "
+  },
+  "engineeringlogbook.ui.7c869790": {
+    "es_es": "Ctrl+E: activar · O: invertir",
+    "en_us": "Ctrl+E: activate · O: reverse",
+    "pt_br": "Ctrl+E: ativar · O: inverter"
+  },
+  "engineeringlogbook.ui.d2df7382": {
+    "es_es": "Objetivo: ",
+    "en_us": "Goal: ",
+    "pt_br": "Objetivo: "
+  },
+  "engineeringlogbook.ui.257516f4": {
+    "es_es": "Eje perpendicular a 2 bloques",
+    "en_us": "Perpendicular shaft 2 blocks away",
+    "pt_br": "Eixo perpendicular a 2 blocos"
+  },
+  "engineeringlogbook.ui.2b01bb4d": {
+    "es_es": "K: ajuste exacto · O: ciclo",
+    "en_us": "K: exact setting · O: cycle",
+    "pt_br": "K: ajuste exato · O: alternar"
+  },
+  "engineeringlogbook.ui.7cde80ff": {
+    "es_es": "Diseño modificado · Guarda antes de salir de la Bitácora.",
+    "en_us": "Design changed · Save before leaving the logbook.",
+    "pt_br": "Desenho alterado · Salve antes de sair da diário."
+  },
+  "engineeringlogbook.ui.3d0f46a5": {
+    "es_es": "Cadena: selección cancelada",
+    "en_us": "Chain: selection canceled",
+    "pt_br": "Corrente: seleção cancelada"
+  },
+  "engineeringlogbook.ui.fe11d786": {
+    "es_es": "Conexión cancelada · selecciona el primer eje",
+    "en_us": "Connection canceled · select first shaft",
+    "pt_br": "Conexão cancelada · selecione o primeiro eixo"
+  },
+  "engineeringlogbook.ui.aaf33313": {
+    "es_es": "Molino seleccionado · usa el panel de montaje",
+    "en_us": "Windmill selected · use assembly panel",
+    "pt_br": "Moinho selecionado · use o painel de montagem"
+  },
+  "engineeringlogbook.ui.b9b14d15": {
+    "es_es": "Selecciona un transportador de cadena",
+    "en_us": "Select a chain conveyor",
+    "pt_br": "Selecione um transportador de corrente"
+  },
+  "engineeringlogbook.ui.efa93b06": {
+    "es_es": "Selecciona un eje existente",
+    "en_us": "Select an existing shaft",
+    "pt_br": "Selecione um eixo existente"
+  },
+  "engineeringlogbook.ui.38f9cd57": {
+    "es_es": "Vela añadida",
+    "en_us": "Sail added",
+    "pt_br": "Vela adicionada"
+  },
+  "engineeringlogbook.ui.25734cb2": {
+    "es_es": "Revestimiento aplicado · conserva conexiones · Ctrl+Z deshace",
+    "en_us": "Casing applied · connections retained · Ctrl+Z undoes",
+    "pt_br": "Revestimento aplicado · conexões mantidas · Ctrl+Z desfaz"
+  },
+  "engineeringlogbook.ui.f6788b70": {
+    "es_es": "Polea insertada en cinta",
+    "en_us": "Pulley inserted in belt",
+    "pt_br": "Polia inserida na esteira"
+  },
+  "engineeringlogbook.ui.88d0124c": {
+    "es_es": "Pieza conectada · ",
+    "en_us": "Part connected · ",
+    "pt_br": "Peça conectada · "
+  },
+  "engineeringlogbook.ui.59fff0b7": {
+    "es_es": "Pieza colocada",
+    "en_us": "Part placed",
+    "pt_br": "Peça colocada"
+  },
+  "engineeringlogbook.ui.b020aa84": {
+    "es_es": "No se pudo colocar",
+    "en_us": "Could not place",
+    "pt_br": "Não foi possível colocar"
+  },
+  "engineeringlogbook.ui.0f11771f": {
+    "es_es": "Apunta a una casilla azul del rotor; coloca primero el bloque de unión",
+    "en_us": "Point at a blue rotor cell; place hub first",
+    "pt_br": "Aponte para uma célula azul do rotor; coloque o bloco central primeiro"
+  },
+  "engineeringlogbook.ui.ea24049b": {
+    "es_es": "Pincel: ",
+    "en_us": "Brush: ",
+    "pt_br": "Pincel: "
+  },
+  "engineeringlogbook.ui.2ed4ba41": {
+    "es_es": "Reconstruye la cinta para cambiar su trayectoria",
+    "en_us": "Rebuild belt to change its path",
+    "pt_br": "Reconstrua a esteira para alterar seu trajeto"
+  },
+  "engineeringlogbook.ui.85474a61": {
+    "es_es": "Revestimiento aplicado · Ctrl+Z deshace",
+    "en_us": "Casing applied · Ctrl+Z undoes",
+    "pt_br": "Revestimento aplicado · Ctrl+Z desfaz"
+  },
+  "engineeringlogbook.ui.82083f4d": {
+    "es_es": "Límite de ",
+    "en_us": "Limit of ",
+    "pt_br": "Limite de "
+  },
+  "engineeringlogbook.ui.3f221e8b": {
+    "es_es": "Diagnóstico copiado",
+    "en_us": "Diagnostics copied",
+    "pt_br": "Diagnóstico copiado"
+  },
+  "engineeringlogbook.ui.6e8962d1": {
+    "es_es": "Selección visible: ",
+    "en_us": "Visible selection: ",
+    "pt_br": "Seleção visível: "
+  },
+  "engineeringlogbook.ui.5a8657da": {
+    "es_es": "Vista técnica: ",
+    "en_us": "Technical view: ",
+    "pt_br": "Vista técnica: "
+  },
+  "engineeringlogbook.ui.7c497576": {
+    "es_es": "Estrés",
+    "en_us": "Stress",
+    "pt_br": "Estresse"
+  },
+  "engineeringlogbook.ui.0e11bdb7": {
+    "es_es": "Materiales copiados",
+    "en_us": "Materials copied",
+    "pt_br": "Materiais copiados"
+  },
+  "engineeringlogbook.ui.e5bdfa5a": {
+    "es_es": "Iluminación plana de inspección",
+    "en_us": "Flat inspection lighting",
+    "pt_br": "Iluminação plana de inspeção"
+  },
+  "engineeringlogbook.ui.6ab7982f": {
+    "es_es": "Iluminación 3D",
+    "en_us": "3D lighting",
+    "pt_br": "Iluminação 3D"
+  },
+  "engineeringlogbook.ui.f78d88f1": {
+    "es_es": "Estrés aplicado: redes sobrecargadas se detienen",
+    "en_us": "Stress enforced: overloaded networks stop",
+    "pt_br": "Estresse aplicado: redes sobrecarregadas param"
+  },
+  "engineeringlogbook.ui.3a9791d6": {
+    "es_es": "Estrés informativo: prueba sin límites de energía",
+    "en_us": "Informational stress: test without energy limits",
+    "pt_br": "Estresse informativo: teste sem limites de energia"
+  },
+  "engineeringlogbook.ui.c34ee4c9": {
+    "es_es": "Prueba visual: lingote virtual en cada cinta · no fabrica objetos",
+    "en_us": "Visual test: virtual ingot on each belt · no items produced",
+    "pt_br": "Teste visual: lingote virtual em cada esteira · não fabrica itens"
+  },
+  "engineeringlogbook.ui.d2fa40c0": {
+    "es_es": "Prueba visual desactivada",
+    "en_us": "Visual test disabled",
+    "pt_br": "Teste visual desativado"
+  },
+  "engineeringlogbook.ui.b07b027d": {
+    "es_es": "Banco de pruebas en marcha",
+    "en_us": "Test bench running",
+    "pt_br": "Bancada de testes em funcionamento"
+  },
+  "engineeringlogbook.ui.c4412790": {
+    "es_es": "Banco de pruebas detenido",
+    "en_us": "Test bench stopped",
+    "pt_br": "Bancada de testes parada"
+  },
+  "engineeringlogbook.ui.505d78b7": {
+    "es_es": "Sentido del molino invertido",
+    "en_us": "Windmill direction reversed",
+    "pt_br": "Sentido do moinho invertido"
+  },
+  "engineeringlogbook.ui.596b55de": {
+    "es_es": "Fuente seleccionada: ",
+    "en_us": "Selected source: ",
+    "pt_br": "Fonte selecionada: "
+  },
+  "engineeringlogbook.ui.1244018f": {
+    "es_es": "Selecciona la cinta completa",
+    "en_us": "Select the entire belt",
+    "pt_br": "Selecione toda a esteira"
+  },
+  "engineeringlogbook.ui.f633799d": {
+    "es_es": "La transformación rompería una cinta",
+    "en_us": "Transformation would break a belt",
+    "pt_br": "A transformação quebraria uma esteira"
+  },
+  "engineeringlogbook.ui.688a73bd": {
+    "es_es": "Selecciona el motor de vapor y su eje juntos",
+    "en_us": "Select steam engine and shaft together",
+    "pt_br": "Selecione motor a vapor e eixo juntos"
+  },
+  "engineeringlogbook.ui.c0d6eb17": {
+    "es_es": " · Ctrl+Z restaura geometría y RPM",
+    "en_us": " · Ctrl+Z restores geometry and RPM",
+    "pt_br": " · Ctrl+Z restaura geometria e RPM"
+  },
+  "engineeringlogbook.ui.b46808e1": {
+    "es_es": "Volumen seleccionado: ",
+    "en_us": "Selected volume: ",
+    "pt_br": "Volume selecionado: "
+  },
+  "engineeringlogbook.ui.8c8fe479": {
+    "es_es": "Selecciona un mecanismo",
+    "en_us": "Select a mechanism",
+    "pt_br": "Selecione um mecanismo"
+  },
+  "engineeringlogbook.ui.caee0eb6": {
+    "es_es": "Red seleccionada: ",
+    "en_us": "Selected network: ",
+    "pt_br": "Rede selecionada: "
+  },
+  "engineeringlogbook.ui.7b2f2f91": {
+    "es_es": "Selecciona un motor o controlador para ajustar RPM",
+    "en_us": "Select a motor or controller to adjust RPM",
+    "pt_br": "Selecione um motor ou controlador para ajustar RPM"
+  },
+  "engineeringlogbook.ui.1bf66ce9": {
+    "es_es": "Configuración: ",
+    "en_us": "Setting: ",
+    "pt_br": "Configuração: "
+  },
+  "engineeringlogbook.ui.9ce494e1": {
+    "es_es": "Medición X×Y×Z: ",
+    "en_us": "Measurement X×Y×Z: ",
+    "pt_br": "Medição X×Y×Z: "
+  },
+  "engineeringlogbook.ui.41bb4c22": {
+    "es_es": "Selección múltiple: ",
+    "en_us": "Multi-selection: ",
+    "pt_br": "Seleção múltipla: "
+  },
+  "engineeringlogbook.ui.7ac75cc2": {
+    "es_es": " bloques · R gira · Ctrl+J duplica · Supr elimina",
+    "en_us": " blocks · R rotates · Ctrl+J duplicates · Del removes",
+    "pt_br": " blocos · R gira · Ctrl+J duplica · Del exclui"
+  },
+  "engineeringlogbook.ui.3929a61d": {
+    "es_es": "Render de mundo: capas originales",
+    "en_us": "World rendering: original layers",
+    "pt_br": "Renderização do mundo: camadas originais"
+  },
+  "engineeringlogbook.ui.ed73ac9e": {
+    "es_es": "Render compatible: modelos individuales",
+    "en_us": "Compatible rendering: individual models",
+    "pt_br": "Renderização compatível: modelos individuais"
+  },
+  "engineeringlogbook.ui.0af8fae1": {
+    "es_es": "Asistente de molino · selecciona o coloca un soporte · Ctrl+W cierra",
+    "en_us": "Windmill guide · select or place a bearing · Ctrl+W closes",
+    "pt_br": "Assistente de moinho · selecione ou coloque um mancal · Ctrl+W fecha"
+  },
+  "engineeringlogbook.ui.5700f4ce": {
+    "es_es": "Bloque no disponible",
+    "en_us": "Block unavailable",
+    "pt_br": "Bloco indisponível"
+  },
+  "engineeringlogbook.ui.6f802c8e": {
+    "es_es": "1 · Falta soporte",
+    "en_us": "1 · Bearing missing",
+    "pt_br": "1 · Falta mancal"
+  },
+  "engineeringlogbook.ui.06d159f5": {
+    "es_es": "1 · Soporte fijado",
+    "en_us": "1 · Bearing selected",
+    "pt_br": "1 · Mancal selecionado"
+  },
+  "engineeringlogbook.ui.16fdb86d": {
+    "es_es": "Colocar soporte",
+    "en_us": "Place bearing",
+    "pt_br": "Colocar mancal"
+  },
+  "engineeringlogbook.ui.fc259743": {
+    "es_es": "Orientación: ",
+    "en_us": "Orientation: ",
+    "pt_br": "Orientação: "
+  },
+  "engineeringlogbook.ui.f7fb7853": {
+    "es_es": "2 · Unión encontrada",
+    "en_us": "2 · Hub found",
+    "pt_br": "2 · Bloco central encontrado"
+  },
+  "engineeringlogbook.ui.2067d337": {
+    "es_es": "2 · Falta bloque de unión",
+    "en_us": "2 · Hub missing",
+    "pt_br": "2 · Falta bloco central"
+  },
+  "engineeringlogbook.ui.3adbaad7": {
+    "es_es": "Añadir unión de andesita",
+    "en_us": "Add andesite hub",
+    "pt_br": "Adicionar união de andesito"
+  },
+  "engineeringlogbook.ui.3461213b": {
+    "es_es": "Pincel de velas",
+    "en_us": "Sail brush",
+    "pt_br": "Pincel de velas"
+  },
+  "engineeringlogbook.ui.2d98565a": {
+    "es_es": "Plantilla simétrica",
+    "en_us": "Symmetric template",
+    "pt_br": "Modelo simétrico"
+  },
+  "engineeringlogbook.ui.01723cad": {
+    "es_es": "Alinear velas existentes",
+    "en_us": "Align existing sails",
+    "pt_br": "Alinhar velas existentes"
+  },
+  "engineeringlogbook.ui.08fcbbae": {
+    "es_es": "4 · Rotor válido",
+    "en_us": "4 · Valid rotor",
+    "pt_br": "4 · Rotor válido"
+  },
+  "engineeringlogbook.ui.2359bf23": {
+    "es_es": "4 · Rotor incompleto",
+    "en_us": "4 · Incomplete rotor",
+    "pt_br": "4 · Rotor incompleto"
+  },
+  "engineeringlogbook.ui.afd0132a": {
+    "es_es": "Simulación pausada · P",
+    "en_us": "Simulation paused · P",
+    "pt_br": "Simulação pausada · P"
+  },
+  "engineeringlogbook.ui.f782d8c1": {
+    "es_es": "Giro efectivo: %.1f RPM",
+    "en_us": "Effective speed: %.1f RPM",
+    "pt_br": "Rotação efetiva: %.1f RPM"
+  },
+  "engineeringlogbook.ui.81b4b01f": {
+    "es_es": "Rueda · más opciones",
+    "en_us": "Scroll · more options",
+    "pt_br": "Roda · mais opções"
+  },
+  "engineeringlogbook.ui.552eca26": {
+    "es_es": "Falta soporte",
+    "en_us": "Bearing missing",
+    "pt_br": "Falta mancal"
+  },
+  "engineeringlogbook.ui.61559e2f": {
+    "es_es": "Ensamblar molino",
+    "en_us": "Assemble windmill",
+    "pt_br": "Montar moinho"
+  },
+  "engineeringlogbook.ui.174a39df": {
+    "es_es": "Desensamblar",
+    "en_us": "Disassemble",
+    "pt_br": "Desmontar"
+  },
+  "engineeringlogbook.ui.9cc9821c": {
+    "es_es": "Selecciona un soporte de molino",
+    "en_us": "Select a windmill bearing",
+    "pt_br": "Selecione um mancal de moinho"
+  },
+  "engineeringlogbook.ui.4b51389e": {
+    "es_es": "Desensambla el molino antes de editarlo",
+    "en_us": "Disassemble windmill before editing",
+    "pt_br": "Desmonte o moinho antes de editar"
+  },
+  "engineeringlogbook.ui.1855ba95": {
+    "es_es": "Soporte orientado: ",
+    "en_us": "Bearing oriented: ",
+    "pt_br": "Mancal orientado: "
+  },
+  "engineeringlogbook.ui.67bade76": {
+    "es_es": "Unión bloqueada: libera la celda delante del soporte",
+    "en_us": "Hub blocked: clear the cell in front of bearing",
+    "pt_br": "União bloqueada: libere a célula à frente do mancal"
+  },
+  "engineeringlogbook.ui.cbe61da5": {
+    "es_es": "Otro molino usa esta unión",
+    "en_us": "Another windmill uses this hub",
+    "pt_br": "Outro moinho usa esta união"
+  },
+  "engineeringlogbook.ui.a52e1b91": {
+    "es_es": "Bloque de unión añadido",
+    "en_us": "Hub added",
+    "pt_br": "Bloco central adicionado"
+  },
+  "engineeringlogbook.ui.bbd9eda1": {
+    "es_es": "Coloca primero la unión y detén el molino",
+    "en_us": "Place hub first and stop windmill",
+    "pt_br": "Coloque a união primeiro e pare o moinho"
+  },
+  "engineeringlogbook.ui.8ba27ff6": {
+    "es_es": "Vela no disponible",
+    "en_us": "Sail unavailable",
+    "pt_br": "Vela indisponível"
+  },
+  "engineeringlogbook.ui.f297b49c": {
+    "es_es": "Plantilla bloqueada en ",
+    "en_us": "Template blocked at ",
+    "pt_br": "Modelo bloqueado em "
+  },
+  "engineeringlogbook.ui.f89691c4": {
+    "es_es": "Espacio reservado en ",
+    "en_us": "Reserved space at ",
+    "pt_br": "Espaço reservado em "
+  },
+  "engineeringlogbook.ui.50964a02": {
+    "es_es": "Plantilla de molino preparada",
+    "en_us": "Windmill template prepared",
+    "pt_br": "Modelo de moinho preparado"
+  },
+  "engineeringlogbook.ui.b6845679": {
+    "es_es": "Velas alineadas",
+    "en_us": "Sails aligned",
+    "pt_br": "Velas alinhadas"
+  },
+  "engineeringlogbook.ui.75fe6634": {
+    "es_es": "El montaje invade otro molino",
+    "en_us": "Assembly overlaps another windmill",
+    "pt_br": "A montagem invade outro moinho"
+  },
+  "engineeringlogbook.ui.393f8de7": {
+    "es_es": "El montaje compartiría un rotor",
+    "en_us": "Assembly would share a rotor",
+    "pt_br": "A montagem compartilharia um rotor"
+  },
+  "engineeringlogbook.ui.e2a9195d": {
+    "es_es": "Selecciona un soporte",
+    "en_us": "Select a bearing",
+    "pt_br": "Selecione um mancal"
+  },
+  "engineeringlogbook.ui.db4f06ba": {
+    "es_es": "Molino ensamblado · pulsa P para reanudar el banco",
+    "en_us": "Windmill assembled · press P to resume bench",
+    "pt_br": "Moinho montado · pressione P para retomar a bancada"
+  },
+  "engineeringlogbook.ui.231c28a2": {
+    "es_es": "Apunta al soporte del molino o a un mecanismo interactivo",
+    "en_us": "Point at windmill bearing or an interactive mechanism",
+    "pt_br": "Aponte para o mancal do moinho ou um mecanismo interativo"
+  },
+  "engineeringlogbook.ui.9897569f": {
+    "es_es": "Molino detenido · rotor en posición de montaje",
+    "en_us": "Windmill stopped · rotor in assembly position",
+    "pt_br": "Moinho parado · rotor na posição de montagem"
+  },
+  "engineeringlogbook.ui.b6976c3d": {
+    "es_es": "Molino ensamblado · ",
+    "en_us": "Windmill assembled · ",
+    "pt_br": "Moinho montado · "
+  },
+  "engineeringlogbook.ui.b8ef7158": {
+    "es_es": " · P reanuda la simulación",
+    "en_us": " · P resumes simulation",
+    "pt_br": " · P retoma a simulação"
+  },
+  "engineeringlogbook.ui.79024496": {
+    "es_es": "Selecciona palanca, manivela, fuente o molino · Ctrl+E / Mayús+clic",
+    "en_us": "Select lever, crank, source or windmill · Ctrl+E / Shift+click",
+    "pt_br": "Selecione alavanca, manivela, fonte ou moinho · Ctrl+E / Shift+clique"
+  },
+  "engineeringlogbook.ui.d40b4121": {
+    "es_es": "Fuente detenida",
+    "en_us": "Source stopped",
+    "pt_br": "Fonte parada"
+  },
+  "engineeringlogbook.ui.280cc310": {
+    "es_es": "Fuente activa · ",
+    "en_us": "Source active · ",
+    "pt_br": "Fonte ativa · "
+  },
+  "engineeringlogbook.ui.6c12c8ef": {
+    "es_es": "Palanca activada · redstone local",
+    "en_us": "Lever on · local redstone",
+    "pt_br": "Alavanca ativada · redstone local"
+  },
+  "engineeringlogbook.ui.e4271a11": {
+    "es_es": "Palanca desactivada · redstone local",
+    "en_us": "Lever off · local redstone",
+    "pt_br": "Alavanca desativada · redstone local"
+  },
+  "engineeringlogbook.ui.3d1a536a": {
+    "es_es": "Cinta: clic en dos ejes paralelos · Esc cancela",
+    "en_us": "Belt: click two parallel shafts · Esc cancels",
+    "pt_br": "Esteira: clique em dois eixos paralelos · Esc cancela"
+  },
+  "engineeringlogbook.ui.73e7be8c": {
+    "es_es": "Seleccionar: clic sobre un bloque · R gira · Supr borra",
+    "en_us": "Select: click block · R rotates · Del removes",
+    "pt_br": "Selecionar: clique no bloco · R gira · Del exclui"
+  },
+  "engineeringlogbook.ui.54ab1a86": {
+    "es_es": "Colocar: clic · Mayús+clic edita · R gira",
+    "en_us": "Place: click · Shift+click edits · R rotates",
+    "pt_br": "Colocar: clique · Shift+clique edita · R gira"
+  },
+  "engineeringlogbook.ui.e8c79ccc": {
+    "es_es": "Bloque seleccionado · R gira · Supr borra",
+    "en_us": "Block selected · R rotates · Del removes",
+    "pt_br": "Bloco selecionado · R gira · Del exclui"
+  },
+  "engineeringlogbook.ui.ce6ec743": {
+    "es_es": "Interacción preparada · Ctrl+E / E",
+    "en_us": "Interaction ready · Ctrl+E / E",
+    "pt_br": "Interação preparada · Ctrl+E / E"
+  },
+  "engineeringlogbook.ui.f16db7f3": {
+    "es_es": "La cinta se gira reconstruyendo sus dos extremos",
+    "en_us": "Rotate belt by rebuilding both ends",
+    "pt_br": "Gire a esteira reconstruindo as duas pontas"
+  },
+  "engineeringlogbook.ui.d8f82a48": {
+    "es_es": "Sin orientación modificable",
+    "en_us": "No adjustable orientation",
+    "pt_br": "Sem orientação ajustável"
+  },
+  "engineeringlogbook.ui.d7ed8cf4": {
+    "es_es": "No admite giro automático",
+    "en_us": "Automatic rotation unsupported",
+    "pt_br": "Rotação automática não suportada"
+  },
+  "engineeringlogbook.ui.bad59812": {
+    "es_es": "Selecciona transportadores de cadena",
+    "en_us": "Select chain conveyors",
+    "pt_br": "Selecione transportadores de corrente"
+  },
+  "engineeringlogbook.ui.9bf396c0": {
+    "es_es": "Límite de enlaces del transportador",
+    "en_us": "Conveyor link limit",
+    "pt_br": "Limite de conexões do transportador"
+  },
+  "engineeringlogbook.ui.a35b0612": {
+    "es_es": "Cadena: selecciona dos transportadores · Clic repetido elimina enlace",
+    "en_us": "Chain: select two conveyors · click again to remove link",
+    "pt_br": "Corrente: selecione dois transportadores · clique novamente para remover conexão"
+  },
+  "engineeringlogbook.ui.9649e050": {
+    "es_es": "Selecciona un transportador de cadena de Create",
+    "en_us": "Select a Create chain conveyor",
+    "pt_br": "Selecione um transportador de corrente do Create"
+  },
+  "engineeringlogbook.ui.aaec1ca3": {
+    "es_es": "Primer transportador fijado",
+    "en_us": "First conveyor selected",
+    "pt_br": "Primeiro transportador selecionado"
+  },
+  "engineeringlogbook.ui.89264174": {
+    "es_es": "Cadena conectada · Ctrl+Z deshace",
+    "en_us": "Chain connected · Ctrl+Z undoes",
+    "pt_br": "Corrente conectada · Ctrl+Z desfaz"
+  },
+  "engineeringlogbook.ui.4d6bfbc2": {
+    "es_es": "Cadena retirada",
+    "en_us": "Chain removed",
+    "pt_br": "Corrente removida"
+  },
+  "engineeringlogbook.ui.4f7ac16a": {
+    "es_es": "La cinta requiere dos ejes de Create",
+    "en_us": "Belt requires two Create shafts",
+    "pt_br": "A esteira exige dois eixos do Create"
+  },
+  "engineeringlogbook.ui.908d17a5": {
+    "es_es": "Primer eje fijado · selecciona el segundo",
+    "en_us": "First shaft selected · select second",
+    "pt_br": "Primeiro eixo selecionado · selecione o segundo"
+  },
+  "engineeringlogbook.ui.fb5ce6b6": {
+    "es_es": "Hay un bloque en el recorrido",
+    "en_us": "A block obstructs the path",
+    "pt_br": "Há um bloco no trajeto"
+  },
+  "engineeringlogbook.ui.587c0ff0": {
+    "es_es": "Create no proporciona cinta",
+    "en_us": "Create belt unavailable",
+    "pt_br": "Esteira do Create indisponível"
+  },
+  "engineeringlogbook.ui.c9461c2f": {
+    "es_es": "La cinta atraviesa una rueda hidráulica",
+    "en_us": "Belt crosses a water wheel",
+    "pt_br": "A esteira atravessa uma roda d'água"
+  },
+  "engineeringlogbook.ui.6063e60a": {
+    "es_es": "Cinta conectada · ",
+    "en_us": "Belt connected · ",
+    "pt_br": "Esteira conectada · "
+  },
+  "engineeringlogbook.ui.9ed85cb8": {
+    "es_es": "Guardado local: ",
+    "en_us": "Saved locally: ",
+    "pt_br": "Salvo localmente: "
+  },
+  "engineeringlogbook.ui.a3ab74e3": {
+    "es_es": "No se guardó: ",
+    "en_us": "Not saved: ",
+    "pt_br": "Não foi salvo: "
+  },
+  "engineeringlogbook.ui.fc3598b1": {
+    "es_es": " · configura máquinas y cintas al montar.",
+    "en_us": " · configure machines and belts after building.",
+    "pt_br": " · configure máquinas e esteiras ao montar."
+  },
+  "engineeringlogbook.ui.f5cb06b6": {
+    "es_es": "No se exportó: ",
+    "en_us": "Export failed: ",
+    "pt_br": "Falha na exportação: "
+  },
+  "engineeringlogbook.ui.7c60b486": {
+    "es_es": "Guarda el borrador antes de cargar otro plano.",
+    "en_us": "Save draft before loading another plan.",
+    "pt_br": "Salve o rascunho antes de carregar outro projeto."
+  },
+  "engineeringlogbook.ui.6b89c008": {
+    "es_es": "Selecciona un plano local.",
+    "en_us": "Select a local plan.",
+    "pt_br": "Selecione um projeto local."
+  },
+  "engineeringlogbook.ui.307739ff": {
+    "es_es": "No se pudo abrir: ",
+    "en_us": "Could not open: ",
+    "pt_br": "Não foi possível abrir: "
+  },
+  "engineeringlogbook.ui.d28d4dc8": {
+    "es_es": "Guarda el diseño actual antes de cargar otro.",
+    "en_us": "Save current design before loading another.",
+    "pt_br": "Salve o desenho atual antes de carregar outro."
+  },
+  "engineeringlogbook.ui.1b0cec45": {
+    "es_es": "Plano cargado: ",
+    "en_us": "Plan loaded: ",
+    "pt_br": "Projeto carregado: "
+  },
+  "engineeringlogbook.ui.f7b41f37": {
+    "es_es": "No se cargó: ",
+    "en_us": "Not loaded: ",
+    "pt_br": "Não foi carregado: "
+  },
+  "engineeringlogbook.ui.f9796264": {
+    "es_es": "Pulsa Nuevo otra vez para descartar el borrador sin guardar.",
+    "en_us": "Press New again to discard unsaved draft.",
+    "pt_br": "Pressione Novo novamente para descartar o rascunho não salvo."
+  },
+  "engineeringlogbook.ui.7fee8c1b": {
+    "es_es": "No se pudo archivar el diseño anterior: ",
+    "en_us": "Could not archive previous design: ",
+    "pt_br": "Não foi possível arquivar o desenho anterior: "
+  },
+  "engineeringlogbook.ui.202e3476": {
+    "es_es": "Nuevo diseño vacío.",
+    "en_us": "New empty design.",
+    "pt_br": "Novo desenho vazio."
+  },
+  "engineeringlogbook.ui.e514f8b7": {
+    "es_es": "ASISTENTE · MOLINO",
+    "en_us": "GUIDE · WINDMILL",
+    "pt_br": "ASSISTENTE · MOINHO"
+  },
+  "engineeringlogbook.ui.ffbfcfcc": {
+    "es_es": "Ctrl+E · Interactuar",
+    "en_us": "Ctrl+E · Interact",
+    "pt_br": "Ctrl+E · Interagir"
+  },
+  "engineeringlogbook.ui.ef5f9696": {
+    "es_es": " velas conectadas · Ctrl+Z deshace",
+    "en_us": " connected sails · Ctrl+Z undoes",
+    "pt_br": " velas conectadas · Ctrl+Z desfaz"
+  },
+  "engineeringlogbook.ui.8d12b8b9": {
+    "es_es": " segmentos · Ctrl+Z deshace",
+    "en_us": " segments · Ctrl+Z undoes",
+    "pt_br": " segmentos · Ctrl+Z desfaz"
+  },
+  "engineeringlogbook.ui.e6a2c97e": {
+    "es_es": "Exportado: ",
+    "en_us": "Exported: ",
+    "pt_br": "Exportado: "
+  },
+  "engineeringlogbook.ui.14dc81af": {
+    "es_es": "Abrir guía de atajos (F1)",
+    "en_us": "Open shortcuts guide (F1)",
+    "pt_br": "Abrir guia de atalhos (F1)"
+  },
+  "engineeringlogbook.ui.bed90e39": {
+    "es_es": "Asistente de montaje de molinos (Ctrl+W)",
+    "en_us": "Windmill assembly guide (Ctrl+W)",
+    "pt_br": "Assistente de montagem de moinhos (Ctrl+W)"
+  },
+  "engineeringlogbook.ui.cb03f666": {
+    "es_es": "Mostrar todas, inferiores o una capa (H)",
+    "en_us": "Show all, lower or single layer (H)",
+    "pt_br": "Mostrar todas, inferiores ou uma camada (H)"
+  },
+  "engineeringlogbook.ui.72167c82": {
+    "es_es": "Dimensiones del grupo o diseño (M)",
+    "en_us": "Group or design dimensions (M)",
+    "pt_br": "Dimensões do grupo ou desenho (M)"
+  },
+  "engineeringlogbook.ui.5c239ea9": {
+    "es_es": "Centro de diagnóstico · Ctrl+D copia",
+    "en_us": "Diagnostics center · Ctrl+D copies",
+    "pt_br": "Centro de diagnóstico · Ctrl+D copia"
+  },
+  "engineeringlogbook.ui.ed4f5f8e": {
+    "es_es": "Requisitos del plano vinculado",
+    "en_us": "Linked plan requirements",
+    "pt_br": "Requisitos do projeto vinculado"
+  },
+  "engineeringlogbook.ui.ad1bc774": {
+    "es_es": "Vincular dos transportadores de cadena (C)",
+    "en_us": "Link two chain conveyors (C)",
+    "pt_br": "Conectar dois transportadores de corrente (C)"
+  },
+  "engineeringlogbook.ui.7e8612be": {
+    "es_es": "Orientación inteligente (G) · Tab alterna posiciones",
+    "en_us": "Smart orientation (G) · Tab cycles positions",
+    "pt_br": "Orientação inteligente (G) · Tab alterna posições"
+  },
+  "engineeringlogbook.ui.ed0be2b5": {
+    "es_es": "Conectar dos ejes (B)",
+    "en_us": "Connect two shafts (B)",
+    "pt_br": "Conectar dois eixos (B)"
+  },
+  "engineeringlogbook.ui.bef89931": {
+    "es_es": "Girar bloque seleccionado o pincel (R)",
+    "en_us": "Rotate selected block or brush (R)",
+    "pt_br": "Girar bloco selecionado ou pincel (R)"
+  },
+  "engineeringlogbook.ui.918ebfed": {
+    "es_es": "Seleccionar y editar (X)",
+    "en_us": "Select and edit (X)",
+    "pt_br": "Selecionar e editar (X)"
+  },
+  "engineeringlogbook.ui.42c1f431": {
+    "es_es": "Activar palanca, manivela, fuente o molino (Ctrl+E / E)",
+    "en_us": "Activate lever, crank, source or windmill (Ctrl+E / E)",
+    "pt_br": "Ativar alavanca, manivela, fonte ou moinho (Ctrl+E / E)"
+  },
+  "engineeringlogbook.ui.83d9c3b5": {
+    "es_es": "Iniciar o detener banco cinético (P)",
+    "en_us": "Start or stop kinetic bench (P)",
+    "pt_br": "Iniciar ou parar bancada cinética (P)"
+  },
+  "engineeringlogbook.ui.45703206": {
+    "es_es": "Ajustar motor (O) · valor exacto (K)",
+    "en_us": "Adjust motor (O) · exact value (K)",
+    "pt_br": "Ajustar motor (O) · valor exato (K)"
+  },
+  "engineeringlogbook.ui.bd8ed40d": {
+    "es_es": "Lingote virtual sobre cintas (T)",
+    "en_us": "Virtual ingot on belts (T)",
+    "pt_br": "Lingote virtual nas esteiras (T)"
+  },
+  "engineeringlogbook.ui.1081759b": {
+    "es_es": "Cambiar modo de renderizado (V)",
+    "en_us": "Change render mode (V)",
+    "pt_br": "Alterar modo de renderização (V)"
+  },
+  "engineeringlogbook.ui.a721099b": {
+    "es_es": "Encuadrar diseño (F)",
+    "en_us": "Fit design (F)",
+    "pt_br": "Enquadrar desenho (F)"
+  },
+  "engineeringlogbook.ui.e2c7d62b": {
+    "es_es": "Volver a la Bitácora",
+    "en_us": "Return to logbook",
+    "pt_br": "Voltar à diário"
+  },
+  "engineeringlogbook.ui.131f4e7e": {
+    "es_es": "CONSTRUCCIÓN",
+    "en_us": "CONSTRUCTION",
+    "pt_br": "CONSTRUÇÃO"
+  },
+  "engineeringlogbook.ui.fe3a916b": {
+    "es_es": "Clic izq.",
+    "en_us": "Left click",
+    "pt_br": "Clique esq."
+  },
+  "engineeringlogbook.ui.4e9c7345": {
+    "es_es": "Colocar o confirmar",
+    "en_us": "Place or confirm",
+    "pt_br": "Colocar ou confirmar"
+  },
+  "engineeringlogbook.ui.8ee1ddba": {
+    "es_es": "Mayús + clic",
+    "en_us": "Shift + click",
+    "pt_br": "Shift + clique"
+  },
+  "engineeringlogbook.ui.9828ec4f": {
+    "es_es": "Editar / activar fuente",
+    "en_us": "Edit / activate source",
+    "pt_br": "Editar / ativar fonte"
+  },
+  "engineeringlogbook.ui.6ab3c54d": {
+    "es_es": "Ctrl + clic",
+    "en_us": "Ctrl + click",
+    "pt_br": "Ctrl + clique"
+  },
+  "engineeringlogbook.ui.608053fc": {
+    "es_es": "Selección múltiple",
+    "en_us": "Multi-selection",
+    "pt_br": "Seleção múltipla"
+  },
+  "engineeringlogbook.ui.70f69e13": {
+    "es_es": "Seleccionar visibles",
+    "en_us": "Select visible blocks",
+    "pt_br": "Selecionar visíveis"
+  },
+  "engineeringlogbook.ui.1879ed49": {
+    "es_es": "Seleccionar volumen entre esquinas",
+    "en_us": "Select volume between corners",
+    "pt_br": "Selecionar volume entre cantos"
+  },
+  "engineeringlogbook.ui.be697940": {
+    "es_es": "Seleccionar red cinética completa",
+    "en_us": "Select entire kinetic network",
+    "pt_br": "Selecionar toda a rede cinética"
+  },
+  "engineeringlogbook.ui.0df27ca6": {
+    "es_es": "Modo selección",
+    "en_us": "Selection mode",
+    "pt_br": "Modo de seleção"
+  },
+  "engineeringlogbook.ui.d2a7e6b3": {
+    "es_es": "Girar bloque o grupo",
+    "en_us": "Rotate block or group",
+    "pt_br": "Girar bloco ou grupo"
+  },
+  "engineeringlogbook.ui.9059c531": {
+    "es_es": "Enlace / otra posición",
+    "en_us": "Link / next position",
+    "pt_br": "Conexão / outra posição"
+  },
+  "engineeringlogbook.ui.671acb35": {
+    "es_es": "Revestir / colocar caja",
+    "en_us": "Encase / place casing",
+    "pt_br": "Revestir / colocar carcaça"
+  },
+  "engineeringlogbook.ui.00278004": {
+    "es_es": "Supr",
+    "en_us": "Del",
+    "pt_br": "Del"
+  },
+  "engineeringlogbook.ui.4586849a": {
+    "es_es": "Eliminar selección",
+    "en_us": "Remove selection",
+    "pt_br": "Excluir seleção"
+  },
+  "engineeringlogbook.ui.deea2101": {
+    "es_es": "Duplicar grupo",
+    "en_us": "Duplicate group",
+    "pt_br": "Duplicar grupo"
+  },
+  "engineeringlogbook.ui.ea3c7bd8": {
+    "es_es": "Simetría X",
+    "en_us": "Mirror X",
+    "pt_br": "Espelhar X"
+  },
+  "engineeringlogbook.ui.1d29456c": {
+    "es_es": "Ctrl + Mayús + M",
+    "en_us": "Ctrl + Shift + M",
+    "pt_br": "Ctrl + Shift + M"
+  },
+  "engineeringlogbook.ui.ea3c7bda": {
+    "es_es": "Simetría Z",
+    "en_us": "Mirror Z",
+    "pt_br": "Espelhar Z"
+  },
+  "engineeringlogbook.ui.ac9901ec": {
+    "es_es": "Ctrl + flechas",
+    "en_us": "Ctrl + arrows",
+    "pt_br": "Ctrl + setas"
+  },
+  "engineeringlogbook.ui.d306322a": {
+    "es_es": "Mover grupo",
+    "en_us": "Move group",
+    "pt_br": "Mover grupo"
+  },
+  "engineeringlogbook.ui.266b4329": {
+    "es_es": "Ctrl + RePág / AvPág",
+    "en_us": "Ctrl + PgUp / PgDn",
+    "pt_br": "Ctrl + PgUp / PgDn"
+  },
+  "engineeringlogbook.ui.815bc85d": {
+    "es_es": "Elevar / bajar grupo",
+    "en_us": "Raise / lower group",
+    "pt_br": "Elevar / baixar grupo"
+  },
+  "engineeringlogbook.ui.06bc5d18": {
+    "es_es": "Deshacer / rehacer",
+    "en_us": "Undo / redo",
+    "pt_br": "Desfazer / refazer"
+  },
+  "engineeringlogbook.ui.d5e76234": {
+    "es_es": "CINÉTICA",
+    "en_us": "KINETICS",
+    "pt_br": "CINÉTICA"
+  },
+  "engineeringlogbook.ui.62ec2b7a": {
+    "es_es": "Conectar cinta",
+    "en_us": "Connect belt",
+    "pt_br": "Conectar esteira"
+  },
+  "engineeringlogbook.ui.fa23c5ad": {
+    "es_es": "Conectar cadena",
+    "en_us": "Connect chain",
+    "pt_br": "Conectar corrente"
+  },
+  "engineeringlogbook.ui.857292b0": {
+    "es_es": "Interactuar / ensamblar molino",
+    "en_us": "Interact / assemble windmill",
+    "pt_br": "Interagir / montar moinho"
+  },
+  "engineeringlogbook.ui.f00eccb2": {
+    "es_es": "Asistente de montaje del molino",
+    "en_us": "Windmill assembly guide",
+    "pt_br": "Assistente de montagem do moinho"
+  },
+  "engineeringlogbook.ui.202ba7e8": {
+    "es_es": "RPM / invertir fuente",
+    "en_us": "RPM / reverse source",
+    "pt_br": "RPM / inverter fonte"
+  },
+  "engineeringlogbook.ui.63f447f0": {
+    "es_es": "Configurar RPM exactas",
+    "en_us": "Set exact RPM",
+    "pt_br": "Configurar RPM exatas"
+  },
+  "engineeringlogbook.ui.ac099b3f": {
+    "es_es": "Marcha / pausa",
+    "en_us": "Run / pause",
+    "pt_br": "Executar / pausar"
+  },
+  "engineeringlogbook.ui.3ba8da2e": {
+    "es_es": "Aplicar estrés",
+    "en_us": "Enforce stress",
+    "pt_br": "Aplicar estresse"
+  },
+  "engineeringlogbook.ui.12eb9387": {
+    "es_es": "Prueba visual de cinta",
+    "en_us": "Visual belt test",
+    "pt_br": "Teste visual de esteira"
+  },
+  "engineeringlogbook.ui.8ce3d767": {
+    "es_es": "CÁMARA Y VISTA",
+    "en_us": "CAMERA AND VIEW",
+    "pt_br": "CÂMERA E VISTA"
+  },
+  "engineeringlogbook.ui.04ba3e5f": {
+    "es_es": "Rueda",
+    "en_us": "Wheel",
+    "pt_br": "Roda"
+  },
+  "engineeringlogbook.ui.7dcfbf08": {
+    "es_es": "Zoom (3D) / capa (planta)",
+    "en_us": "Zoom (3D) / layer (top)",
+    "pt_br": "Zoom (3D) / camada (planta)"
+  },
+  "engineeringlogbook.ui.64b8b393": {
+    "es_es": "Derecho + arrastre",
+    "en_us": "Right drag",
+    "pt_br": "Direito + arrastar"
+  },
+  "engineeringlogbook.ui.e37b9dd5": {
+    "es_es": "Orbitar (3D)",
+    "en_us": "Orbit (3D)",
+    "pt_br": "Orbitar (3D)"
+  },
+  "engineeringlogbook.ui.b5741df9": {
+    "es_es": "Clic derecho",
+    "en_us": "Right click",
+    "pt_br": "Clique direito"
+  },
+  "engineeringlogbook.ui.13d158c5": {
+    "es_es": "Eliminar / cancelar enlace",
+    "en_us": "Remove / cancel link",
+    "pt_br": "Excluir / cancelar conexão"
+  },
+  "engineeringlogbook.ui.805c8db8": {
+    "es_es": "Clic central",
+    "en_us": "Middle click",
+    "pt_br": "Clique central"
+  },
+  "engineeringlogbook.ui.286d6e03": {
+    "es_es": "Seleccionar / copiar bloque",
+    "en_us": "Select / copy block",
+    "pt_br": "Selecionar / copiar bloco"
+  },
+  "engineeringlogbook.ui.fd0f4674": {
+    "es_es": "Central + arrastre",
+    "en_us": "Middle drag",
+    "pt_br": "Central + arrastar"
+  },
+  "engineeringlogbook.ui.2b978de7": {
+    "es_es": "Desplazar (espacio libre)",
+    "en_us": "Pan (empty space)",
+    "pt_br": "Deslocar (espaço livre)"
+  },
+  "engineeringlogbook.ui.34fd7016": {
+    "es_es": "Flechas",
+    "en_us": "Arrows",
+    "pt_br": "Setas"
+  },
+  "engineeringlogbook.ui.ae6cfd05": {
+    "es_es": "Desplazar vista",
+    "en_us": "Pan view",
+    "pt_br": "Deslocar vista"
+  },
+  "engineeringlogbook.ui.efbcceeb": {
+    "es_es": "Encuadrar (3D)",
+    "en_us": "Fit (3D)",
+    "pt_br": "Enquadrar (3D)"
+  },
+  "engineeringlogbook.ui.373da50b": {
+    "es_es": "Cambiar capas",
+    "en_us": "Change layers",
+    "pt_br": "Alterar camadas"
+  },
+  "engineeringlogbook.ui.2a0857e3": {
+    "es_es": "Vista técnica RPM / estrés / conflictos",
+    "en_us": "Technical view RPM / stress / conflicts",
+    "pt_br": "Vista técnica RPM / estresse / conflitos"
+  },
+  "engineeringlogbook.ui.f6027b22": {
+    "es_es": "Iluminación",
+    "en_us": "Lighting",
+    "pt_br": "Iluminação"
+  },
+  "engineeringlogbook.ui.0f124b49": {
+    "es_es": "Modo render",
+    "en_us": "Render mode",
+    "pt_br": "Modo de renderização"
+  },
+  "engineeringlogbook.ui.86160fda": {
+    "es_es": "ARCHIVOS Y AYUDA",
+    "en_us": "FILES AND HELP",
+    "pt_br": "ARQUIVOS E AJUDA"
+  },
+  "engineeringlogbook.ui.23b39404": {
+    "es_es": "Guardar taller",
+    "en_us": "Save workshop",
+    "pt_br": "Salvar oficina"
+  },
+  "engineeringlogbook.ui.de40f28d": {
+    "es_es": "Copiar lista de materiales",
+    "en_us": "Copy material list",
+    "pt_br": "Copiar lista de materiais"
+  },
+  "engineeringlogbook.ui.6d5a58fa": {
+    "es_es": "Copiar diagnóstico",
+    "en_us": "Copy diagnostics",
+    "pt_br": "Copiar diagnóstico"
+  },
+  "engineeringlogbook.ui.4a3481e0": {
+    "es_es": "Cancelar selección / cerrar",
+    "en_us": "Cancel selection / close",
+    "pt_br": "Cancelar seleção / fechar"
+  },
+  "engineeringlogbook.ui.816cf651": {
+    "es_es": "Abrir / cerrar esta guía",
+    "en_us": "Open / close this guide",
+    "pt_br": "Abrir / fechar este guia"
+  },
+  "engineeringlogbook.ui.fbe17a72": {
+    "es_es": "Resumen del plano",
+    "en_us": "Plan summary",
+    "pt_br": "Resumo do projeto"
+  },
+  "engineeringlogbook.ui.f0624078": {
+    "es_es": "Sin elementos",
+    "en_us": "No items",
+    "pt_br": "Sem itens"
+  },
+  "engineeringlogbook.ui.7ae27c92": {
+    "es_es": "Procesos en orden de dependencias · ",
+    "en_us": "Processes in dependency order · ",
+    "pt_br": "Processos em ordem de dependências · "
+  },
+  "engineeringlogbook.ui.41ce07ec": {
+    "es_es": "No hay procesos calculados",
+    "en_us": "No calculated processes",
+    "pt_br": "Não há processos calculados"
+  },
+  "engineeringlogbook.ui.8b8a437b": {
+    "es_es": "Equipo estimado para los procesos",
+    "en_us": "Estimated process equipment",
+    "pt_br": "Equipamento estimado para os processos"
+  },
+  "engineeringlogbook.ui.44e0cd63": {
+    "es_es": "No incluye toda la instalación ni la transmisión cinética",
+    "en_us": "Does not include the full installation or kinetic transmission",
+    "pt_br": "Não inclui toda a instalação nem a transmissão cinética"
+  },
+  "engineeringlogbook.ui.c74d1af3": {
+    "es_es": "Materiales externos necesarios",
+    "en_us": "External materials required",
+    "pt_br": "Materiais externos necessários"
+  },
+  "engineeringlogbook.ui.9710a0c1": {
+    "es_es": "Sobrantes previstos (sin descontar coproductos)",
+    "en_us": "Expected surplus (without byproduct credit)",
+    "pt_br": "Sobras previstas (sem descontar coprodutos)"
+  },
+  "engineeringlogbook.ui.c324815e": {
+    "es_es": "Procesos y equipo",
+    "en_us": "Processes and equipment",
+    "pt_br": "Processos e equipamento"
+  },
+  "engineeringlogbook.ui.990fd610": {
+    "es_es": "Volver",
+    "en_us": "Back",
+    "pt_br": "Voltar"
+  },
+  "engineeringlogbook.ui.01f29788": {
+    "es_es": " est.",
+    "en_us": " st.",
+    "pt_br": " est."
+  },
+  "engineeringlogbook.ui.52eab2d3": {
+    "es_es": "Clic: abrir proceso o consultar EMI · Rueda: desplazar",
+    "en_us": "Click: open process or EMI · Wheel: scroll",
+    "pt_br": "Clique: abrir processo ou EMI · Roda: rolar"
+  },
+  "engineeringlogbook.ui.063281b0": {
+    "es_es": "Elegir método",
+    "en_us": "Choose method",
+    "pt_br": "Escolher método"
+  },
+  "engineeringlogbook.ui.b9c1bd46": {
+    "es_es": "Selecciona un método en el panel de detalles de la bitácora para desarrollar esta rama.",
+    "en_us": "Select a method in the logbook details panel to develop this branch.",
+    "pt_br": "Selecione um método no painel de detalhes da diário para desenvolver este ramo."
+  },
+  "engineeringlogbook.ui.8a05fb0c": {
+    "es_es": "Consigue este material fuera de esta etapa y suminístralo al proceso que lo necesita.",
+    "en_us": "Obtain this material externally and supply it to the consuming process.",
+    "pt_br": "Obtenha este material externamente e forneça ao processo que precisa dele."
+  },
+  "engineeringlogbook.ui.0946d35c": {
+    "es_es": "Objetivo",
+    "en_us": "Goal",
+    "pt_br": "Objetivo"
+  },
+  "engineeringlogbook.ui.a61791b7": {
+    "es_es": "Suministro",
+    "en_us": "Supply",
+    "pt_br": "Suprimento"
+  },
+  "engineeringlogbook.ui.272e3199": {
+    "es_es": "Equipo necesario · ",
+    "en_us": "Required equipment · ",
+    "pt_br": "Equipamento necessário · "
+  },
+  "engineeringlogbook.ui.e93e08d4": {
+    "es_es": "Proceso manual / sin estación cinética.",
+    "en_us": "Manual process / no kinetic station.",
+    "pt_br": "Processo manual / sem estação cinética."
+  },
+  "engineeringlogbook.ui.556d47b0": {
+    "es_es": "Preparación y ejecución",
+    "en_us": "Setup and operation",
+    "pt_br": "Preparação e execução"
+  },
+  "engineeringlogbook.ui.58ac9e5a": {
+    "es_es": "Entradas por operación y total del proyecto",
+    "en_us": "Inputs per operation and project total",
+    "pt_br": "Entradas por operação e total do projeto"
+  },
+  "engineeringlogbook.ui.76407ba5": {
+    "es_es": " unidades",
+    "en_us": " units",
+    "pt_br": " unidades"
+  },
+  "engineeringlogbook.ui.a2e44a1f": {
+    "es_es": " (estimado)",
+    "en_us": " (estimated)",
+    "pt_br": " (estimado)"
+  },
+  "engineeringlogbook.ui.cdad4dcd": {
+    "es_es": " estaciones estimadas",
+    "en_us": " estimated stations",
+    "pt_br": " estações estimadas"
+  },
+  "engineeringlogbook.ui.7c83f92d": {
+    "es_es": " en total",
+    "en_us": " total",
+    "pt_br": " no total"
+  },
+  "engineeringlogbook.ui.b78062c1": {
+    "es_es": " · alternativa seleccionada",
+    "en_us": " · selected alternative",
+    "pt_br": " · alternativa selecionada"
+  },
+  "engineeringlogbook.ui.e071872b": {
+    "es_es": "Sin ingredientes consumidos por operación en el modelo de planificación.",
+    "en_us": "No consumed ingredients per operation in the planning model.",
+    "pt_br": "Sem ingredientes consumidos por operação no modelo de planejamento."
+  },
+  "engineeringlogbook.ui.067d66b3": {
+    "es_es": "Preparación / reutilizable: ",
+    "en_us": "Setup / reusable: ",
+    "pt_br": "Preparação / reutilizável: "
+  },
+  "engineeringlogbook.ui.54c1eb04": {
+    "es_es": "Resultados",
+    "en_us": "Results",
+    "pt_br": "Resultados"
+  },
+  "engineeringlogbook.ui.71b6811b": {
+    "es_es": " producidas en total",
+    "en_us": " produced in total",
+    "pt_br": " produzidas no total"
+  },
+  "engineeringlogbook.ui.0e3eafb4": {
+    "es_es": "Sobrante previsto: ",
+    "en_us": "Expected surplus: ",
+    "pt_br": "Sobra prevista: "
+  },
+  "engineeringlogbook.ui.dadb481e": {
+    "es_es": "Coproducto garantizado: ",
+    "en_us": "Guaranteed byproduct: ",
+    "pt_br": "Coproduto garantido: "
+  },
+  "engineeringlogbook.ui.e520c137": {
+    "es_es": " en total (crédito externo si procede)",
+    "en_us": " total (external credit if applicable)",
+    "pt_br": " no total (crédito externo se aplicável)"
+  },
+  "engineeringlogbook.ui.d77ccbc2": {
+    "es_es": "Capacidad estimada",
+    "en_us": "Estimated capacity",
+    "pt_br": "Capacidade estimada"
+  },
+  "engineeringlogbook.ui.5d8fc431": {
+    "es_es": " · Tiempo/op: ",
+    "en_us": " · Time/op: ",
+    "pt_br": " · Tempo/op: "
+  },
+  "engineeringlogbook.ui.5f9154fd": {
+    "es_es": "Capacidad por estación: ",
+    "en_us": "Capacity per station: ",
+    "pt_br": "Capacidade por estação: "
+  },
+  "engineeringlogbook.ui.c9683ec4": {
+    "es_es": "/min · Total: ",
+    "en_us": "/min · Total: ",
+    "pt_br": "/min · Total: "
+  },
+  "engineeringlogbook.ui.5b283cd9": {
+    "es_es": "Ocupación: ",
+    "en_us": "Utilization: ",
+    "pt_br": "Utilização: "
+  },
+  "engineeringlogbook.ui.7212f340": {
+    "es_es": "% · Estrés: ",
+    "en_us": "% · Stress: ",
+    "pt_br": "% · Estresse: "
+  },
+  "engineeringlogbook.ui.457060be": {
+    "es_es": "Receta y limitaciones",
+    "en_us": "Recipe and limitations",
+    "pt_br": "Receita e limitações"
+  },
+  "engineeringlogbook.ui.53c1d76a": {
+    "es_es": "Guía general de montaje y operación. Verifica la receta, condiciones y orientación en EMI/Ponder. No simula físicamente el mecanismo.",
+    "en_us": "General setup and operation guide. Verify recipe, conditions and orientation in EMI/Ponder. Does not physically simulate the mechanism.",
+    "pt_br": "Guia geral de montagem e operação. Verifique receita, condições e orientação no EMI/Ponder. Não simula fisicamente o mecanismo."
+  },
+  "engineeringlogbook.ui.3f0bf368": {
+    "es_es": "Receta en EMI",
+    "en_us": "Recipe in EMI",
+    "pt_br": "Receita no EMI"
+  },
+  "engineeringlogbook.ui.b9aa479b": {
+    "es_es": "Guía copiada",
+    "en_us": "Guide copied",
+    "pt_br": "Guia copiado"
+  },
+  "engineeringlogbook.ui.8cf4054c": {
+    "es_es": "Rueda: desplazar · Clic en una entrada: EMI",
+    "en_us": "Wheel: scroll · Click an input: EMI",
+    "pt_br": "Roda: rolar · Clique numa entrada: EMI"
+  },
+  "engineeringlogbook.ui.d72f68d6": {
+    "es_es": "Clic: consultar en EMI",
+    "en_us": "Click: view in EMI",
+    "pt_br": "Clique: consultar no EMI"
+  },
+  "engineeringlogbook.ui.d5a4ac0a": {
+    "es_es": "Ajuste cinético",
+    "en_us": "Kinetic settings",
+    "pt_br": "Ajuste cinético"
+  },
+  "engineeringlogbook.ui.33b6f648": {
+    "es_es": "Aplicar",
+    "en_us": "Apply",
+    "pt_br": "Aplicar"
+  },
+  "engineeringlogbook.ui.fc82e84b": {
+    "es_es": "Cancelar",
+    "en_us": "Cancel",
+    "pt_br": "Cancelar"
+  },
+  "engineeringlogbook.ui.ab313564": {
+    "es_es": "0 detiene · negativo invierte",
+    "en_us": "0 stops · negative reverses",
+    "pt_br": "0 para · negativo inverte"
+  },
+  "engineeringlogbook.ui.8eb1b5e8": {
+    "es_es": "Introduce un entero entre -",
+    "en_us": "Enter an integer between -",
+    "pt_br": "Digite um inteiro entre -"
+  },
+  "engineeringlogbook.ui.000086e7": {
+    "es_es": " y ",
+    "en_us": " and ",
+    "pt_br": " e "
+  },
+  "engineeringlogbook.ui.dc37702a": {
+    "es_es": "AJUSTE CINÉTICO",
+    "en_us": "KINETIC SETTINGS",
+    "pt_br": "AJUSTE CINÉTICO"
+  },
+  "engineeringlogbook.ui.d9126738": {
+    "es_es": "RPM objetivo / sentido",
+    "en_us": "Target RPM / direction",
+    "pt_br": "RPM alvo / sentido"
+  },
+  "engineeringlogbook.ui.e8eee41e": {
+    "es_es": "Trituradoras",
+    "en_us": "Crushing wheels",
+    "pt_br": "Rodas trituradoras"
+  },
+  "engineeringlogbook.ui.8ef9bdd9": {
+    "es_es": "Prensa",
+    "en_us": "Press",
+    "pt_br": "Prensa"
+  },
+  "engineeringlogbook.ui.cba3ae43": {
+    "es_es": "Prensa + cuenco",
+    "en_us": "Press + basin",
+    "pt_br": "Prensa + bacia"
+  },
+  "engineeringlogbook.ui.7c7455ab": {
+    "es_es": "Mezclador + cuenco",
+    "en_us": "Mixer + basin",
+    "pt_br": "Misturador + bacia"
+  },
+  "engineeringlogbook.ui.93998312": {
+    "es_es": "Sierra",
+    "en_us": "Saw",
+    "pt_br": "Serra"
+  },
+  "engineeringlogbook.ui.21d25d9d": {
+    "es_es": "Aplicador",
+    "en_us": "Deployer",
+    "pt_br": "Aplicador"
+  },
+  "engineeringlogbook.ui.a456fe82": {
+    "es_es": "Surtidor",
+    "en_us": "Spout",
+    "pt_br": "Bico de enchimento"
+  },
+  "engineeringlogbook.ui.c0037c81": {
+    "es_es": "Desagüe",
+    "en_us": "Item drain",
+    "pt_br": "Dreno de itens"
+  },
+  "engineeringlogbook.ui.acfa6a0f": {
+    "es_es": "Ventilador: lavado",
+    "en_us": "Fan: washing",
+    "pt_br": "Ventilador: lavagem"
+  },
+  "engineeringlogbook.ui.baabbe30": {
+    "es_es": "Ventilador: almas",
+    "en_us": "Fan: haunting",
+    "pt_br": "Ventilador: assombração"
+  },
+  "engineeringlogbook.ui.c455af19": {
+    "es_es": "Cortapiedras",
+    "en_us": "Stonecutter",
+    "pt_br": "Cortador de pedras"
+  },
+  "engineeringlogbook.ui.4c14363e": {
+    "es_es": "Taladro mecánico",
+    "en_us": "Mechanical drill",
+    "pt_br": "Broca mecânica"
+  },
+  "engineeringlogbook.ui.042acb2c": {
+    "es_es": "Horno",
+    "en_us": "Furnace",
+    "pt_br": "Fornalha"
+  },
+  "engineeringlogbook.ui.d1e962b2": {
+    "es_es": "Alto horno",
+    "en_us": "Blast furnace",
+    "pt_br": "Alto-forno"
+  },
+  "engineeringlogbook.ui.ab8916e5": {
+    "es_es": "Ahumador",
+    "en_us": "Smoker",
+    "pt_br": "Defumador"
+  },
+  "engineeringlogbook.ui.a40cc4df": {
+    "es_es": "Hoguera",
+    "en_us": "Campfire",
+    "pt_br": "Fogueira"
+  },
+  "engineeringlogbook.ui.463a80e1": {
+    "es_es": "Receta sintética EMI, tiempo orientativo; semántica de ítems simples.",
+    "en_us": "Synthetic EMI recipe; approximate time; simple item semantics.",
+    "pt_br": "Receita sintética EMI; tempo aproximado; semântica de itens simples."
+  },
+  "engineeringlogbook.ui.188fd11f": {
+    "es_es": "Generador de adoquín. Duración orientativa; no simula el flujo de líquidos.",
+    "en_us": "Cobblestone generator. Approximate duration; does not simulate fluid flow.",
+    "pt_br": "Gerador de pedregulho. Duração aproximada; não simula fluxo de líquidos."
+  },
+  "engineeringlogbook.ui.5d8e6707": {
+    "es_es": "Generador de basalto. Duración orientativa.",
+    "en_us": "Basalt generator. Approximate duration.",
+    "pt_br": "Gerador de basalto. Duração aproximada."
+  },
+  "engineeringlogbook.ui.0b035c57": {
+    "es_es": "Tiempo aproximado; depende de la máquina y transporte.",
+    "en_us": "Approximate time; depends on machine and transport.",
+    "pt_br": "Tempo aproximado; depende da máquina e transporte."
+  },
+  "engineeringlogbook.ui.a7246656": {
+    "es_es": " Salida aleatoria: ",
+    "en_us": " Random output: ",
+    "pt_br": " Saída aleatória: "
+  },
+  "engineeringlogbook.ui.3b61b6e8": {
+    "es_es": " esperadas/op; no garantizadas).",
+    "en_us": " expected/op; not guaranteed).",
+    "pt_br": " esperadas/op; não garantidas)."
+  },
+  "engineeringlogbook.ui.801344d7": {
+    "es_es": " Calor: ",
+    "en_us": " Heat: ",
+    "pt_br": " Calor: "
+  },
+  "engineeringlogbook.ui.69fb7977": {
+    "es_es": "No incluye combustible ni tiempo de transporte.",
+    "en_us": "Excludes fuel and transport time.",
+    "pt_br": "Não inclui combustível nem tempo de transporte."
+  },
+  "engineeringlogbook.ui.ea7a8340": {
+    "es_es": "No descuenta recipientes devueltos o herramientas reutilizables.",
+    "en_us": "Does not credit returned containers or reusable tools.",
+    "pt_br": "Não desconta recipientes devolvidos ou ferramentas reutilizáveis."
+  },
+  "engineeringlogbook.ui.63dc6e15": {
+    "es_es": " Una estación incluye dos ruedas trituradoras.",
+    "en_us": " One station includes two crushing wheels.",
+    "pt_br": " Uma estação inclui duas rodas trituradoras."
+  },
+  "engineeringlogbook.ui.e276d56b": {
+    "es_es": " Coproductos: crédito conservador solo en suministro externo independiente.",
+    "en_us": " Byproducts: conservative credit only for independent external supply.",
+    "pt_br": " Coprodutos: crédito conservador apenas em suprimento externo independente."
+  },
+  "engineeringlogbook.ui.b028f553": {
+    "es_es": "EMI no disponible",
+    "en_us": "EMI unavailable",
+    "pt_br": "EMI indisponível"
+  },
+  "engineeringlogbook.ui.0fd19148": {
+    "es_es": "Receta exacta no encontrada: se mostraron alternativas del producto",
+    "en_us": "Exact recipe not found: product alternatives shown",
+    "pt_br": "Receita exata não encontrada: alternativas do produto exibidas"
+  },
+  "engineeringlogbook.ui.f0dc082d": {
+    "es_es": "Receta exacta no encontrada y EMI no abrió recetas",
+    "en_us": "Exact recipe not found and EMI did not open recipes",
+    "pt_br": "Receita exata não encontrada e EMI não abriu receitas"
+  },
+  "engineeringlogbook.ui.7075bbc5": {
+    "es_es": "Coloca un cuenco y un mezclador mecánico centrado encima. Conecta el mezclador a una red de rotación.",
+    "en_us": "Place a basin with a mechanical mixer centered above it. Connect the mixer to a rotational network.",
+    "pt_br": "Coloque uma bacia com misturador mecânico centralizado acima. Conecte o misturador a uma rede de rotação."
+  },
+  "engineeringlogbook.ui.873c4904": {
+    "es_es": "Introduce los ingredientes y fluidos de la receta en el cuenco. Comprueba en EMI si requiere calentamiento o supercalentamiento.",
+    "en_us": "Add recipe ingredients and fluids to the basin. Check EMI for heating or superheating requirements.",
+    "pt_br": "Adicione ingredientes e fluidos à bacia. Verifique no EMI se precisa de aquecimento ou superaquecimento."
+  },
+  "engineeringlogbook.ui.bb83f22e": {
+    "es_es": "Mantén la velocidad requerida por el mezclador y retira los productos por una salida adecuada.",
+    "en_us": "Maintain the required mixer speed and remove products through a suitable outlet.",
+    "pt_br": "Mantenha a velocidade exigida pelo misturador e retire produtos por uma saída adequada."
+  },
+  "engineeringlogbook.ui.67e456ad": {
+    "es_es": "Coloca la prensa sobre el cuenco y conecta su eje a la red cinética.",
+    "en_us": "Place the press above the basin and connect its shaft to the kinetic network.",
+    "pt_br": "Coloque a prensa sobre a bacia e conecte seu eixo à rede cinética."
+  },
+  "engineeringlogbook.ui.fddc77d3": {
+    "es_es": "Introduce los ingredientes indicados; comprueba los requisitos de calor en EMI.",
+    "en_us": "Add the listed ingredients; check heat requirements in EMI.",
+    "pt_br": "Adicione os ingredientes indicados; verifique os requisitos de calor no EMI."
+  },
+  "engineeringlogbook.ui.e351a612": {
+    "es_es": "Recoge el resultado del cuenco y vuelve a suministrar ingredientes.",
+    "en_us": "Collect the basin output and replenish ingredients.",
+    "pt_br": "Recolha o resultado da bacia e reabasteça os ingredientes."
+  },
+  "engineeringlogbook.ui.a61f6c6e": {
+    "es_es": "Monta una prensa mecánica sobre un depósito o cinta a la altura correcta.",
+    "en_us": "Mount a mechanical press above a depot or belt at the correct height.",
+    "pt_br": "Monte uma prensa mecânica sobre um depósito ou esteira na altura correta."
+  },
+  "engineeringlogbook.ui.56ee5790": {
+    "es_es": "Conecta la rotación y coloca el ingrediente bajo la prensa.",
+    "en_us": "Connect rotation and place the ingredient under the press.",
+    "pt_br": "Conecte a rotação e coloque o ingrediente sob a prensa."
+  },
+  "engineeringlogbook.ui.322dccfa": {
+    "es_es": "Retira el resultado o envíalo a la siguiente etapa mediante una cinta.",
+    "en_us": "Remove the output or send it to the next step via a belt.",
+    "pt_br": "Retire o resultado ou envie à próxima etapa por uma esteira."
+  },
+  "engineeringlogbook.ui.223fbf1a": {
+    "es_es": "Conecta el molino a una red cinética.",
+    "en_us": "Connect the millstone to a kinetic network.",
+    "pt_br": "Conecte a mó a uma rede cinética."
+  },
+  "engineeringlogbook.ui.871c389e": {
+    "es_es": "Introduce el material en el molino mediante su entrada superior.",
+    "en_us": "Feed the material into the millstone from above.",
+    "pt_br": "Insira o material na mó pela entrada superior."
+  },
+  "engineeringlogbook.ui.a09873f9": {
+    "es_es": "Extrae los resultados del inventario del molino; comprueba en EMI si existen salidas aleatorias.",
+    "en_us": "Extract the millstone outputs; check EMI for random outputs.",
+    "pt_br": "Extraia os resultados da mó; verifique no EMI se há saídas aleatórias."
+  },
+  "engineeringlogbook.ui.fb67a0da": {
+    "es_es": "Coloca dos ruedas trituradoras enfrentadas, con un espacio de procesamiento entre ellas.",
+    "en_us": "Place two crushing wheels facing each other with a processing gap.",
+    "pt_br": "Coloque duas rodas trituradoras frente a frente com espaço de processamento entre elas."
+  },
+  "engineeringlogbook.ui.0288ede9": {
+    "es_es": "Conecta ambas a una transmisión que haga girar las ruedas en sentidos opuestos, hacia el interior.",
+    "en_us": "Connect both to a drive so the wheels rotate in opposite directions, inward.",
+    "pt_br": "Conecte ambas a uma transmissão que gire as rodas em sentidos opostos, para dentro."
+  },
+  "engineeringlogbook.ui.5b2c8032": {
+    "es_es": "Introduce el material en el hueco y recoge las salidas debajo. Comprueba las probabilidades de la receta en EMI.",
+    "en_us": "Feed material into the gap and collect outputs below. Check recipe probabilities in EMI.",
+    "pt_br": "Insira material no vão e recolha as saídas abaixo. Verifique as probabilidades no EMI."
+  },
+  "engineeringlogbook.ui.6bbf7294": {
+    "es_es": "Conecta un ventilador revestido a una red cinética y orienta el flujo hacia la zona de procesamiento.",
+    "en_us": "Connect an encased fan to a kinetic network and direct airflow toward the processing area.",
+    "pt_br": "Conecte um ventilador revestido à rede cinética e direcione o fluxo à área de processamento."
+  },
+  "engineeringlogbook.ui.0edec6dc": {
+    "es_es": "Haz pasar la corriente de aire a través de agua. Coloca los ingredientes en el aire de lavado.",
+    "en_us": "Pass airflow through water. Place ingredients in the washing airflow.",
+    "pt_br": "Faça o ar passar pela água. Coloque ingredientes no fluxo de lavagem."
+  },
+  "engineeringlogbook.ui.68a89bbc": {
+    "es_es": "Espera la transformación y recoge los productos antes de alimentar la siguiente etapa.",
+    "en_us": "Wait for processing and collect products before feeding the next step.",
+    "pt_br": "Aguarde o processamento e recolha produtos antes de alimentar a próxima etapa."
+  },
+  "engineeringlogbook.ui.8b8f9a1e": {
+    "es_es": "Conecta y orienta el ventilador hacia la zona de procesamiento.",
+    "en_us": "Connect the fan and aim it toward the processing area.",
+    "pt_br": "Conecte e oriente o ventilador para a área de processamento."
+  },
+  "engineeringlogbook.ui.12dc2ac6": {
+    "es_es": "Haz pasar el aire por fuego de almas compatible. Introduce el ingrediente de la receta.",
+    "en_us": "Pass air through compatible soul fire. Add the recipe ingredient.",
+    "pt_br": "Passe o ar por fogo das almas compatível. Insira o ingrediente da receita."
+  },
+  "engineeringlogbook.ui.18c9c8c4": {
+    "es_es": "Recoge el producto transformado; comprueba los requisitos exactos en EMI.",
+    "en_us": "Collect the transformed product; check exact requirements in EMI.",
+    "pt_br": "Recolha o produto transformado; verifique os requisitos exatos no EMI."
+  },
+  "engineeringlogbook.ui.5b596a70": {
+    "es_es": "Instala la sierra mecánica y conecta su eje a una red de rotación.",
+    "en_us": "Install the mechanical saw and connect its shaft to a rotational network.",
+    "pt_br": "Instale a serra mecânica e conecte seu eixo a uma rede de rotação."
+  },
+  "engineeringlogbook.ui.d011fb71": {
+    "es_es": "Suministra los objetos; configura el filtro si la receta tiene varias salidas posibles.",
+    "en_us": "Supply items; configure the filter if the recipe has multiple possible outputs.",
+    "pt_br": "Forneça os itens; configure o filtro se a receita tiver várias saídas possíveis."
+  },
+  "engineeringlogbook.ui.94ae134c": {
+    "es_es": "Retira los productos y comprueba que el transporte no bloquee la salida.",
+    "en_us": "Remove products and ensure transport does not block the outlet.",
+    "pt_br": "Retire os produtos e verifique se o transporte não bloqueia a saída."
+  },
+  "engineeringlogbook.ui.e4936079": {
+    "es_es": "Coloca un surtidor sobre un depósito o cinta y conecta el suministro del fluido.",
+    "en_us": "Place a spout above a depot or belt and connect the fluid supply.",
+    "pt_br": "Coloque um bico sobre um depósito ou esteira e conecte o suprimento de fluido."
+  },
+  "engineeringlogbook.ui.4d99c71e": {
+    "es_es": "Introduce el objeto y mantén disponible la cantidad de líquido indicada.",
+    "en_us": "Feed the item and maintain the required amount of fluid.",
+    "pt_br": "Insira o item e mantenha disponível a quantidade indicada de líquido."
+  },
+  "engineeringlogbook.ui.d85252e9": {
+    "es_es": "Recoge el objeto llenado cuando finalice el proceso.",
+    "en_us": "Collect the filled item after processing.",
+    "pt_br": "Recolha o item preenchido após o processo."
+  },
+  "engineeringlogbook.ui.b611d048": {
+    "es_es": "Coloca el desagüe y conecta una salida de fluido a un almacenamiento apropiado.",
+    "en_us": "Place the item drain and connect a fluid outlet to suitable storage.",
+    "pt_br": "Coloque o dreno e conecte uma saída de fluido a um armazenamento adequado."
+  },
+  "engineeringlogbook.ui.ec393053": {
+    "es_es": "Introduce el recipiente o material que se debe vaciar.",
+    "en_us": "Feed the container or material to be drained.",
+    "pt_br": "Insira o recipiente ou material a esvaziar."
+  },
+  "engineeringlogbook.ui.89364217": {
+    "es_es": "Recoge los objetos resultantes y el fluido separado.",
+    "en_us": "Collect the resulting items and separated fluid.",
+    "pt_br": "Recolha os itens resultantes e o fluido separado."
+  },
+  "engineeringlogbook.ui.cd85f748": {
+    "es_es": "Prepara el generador del material indicado y orienta el taladro hacia el bloque renovable.",
+    "en_us": "Prepare the indicated material generator and aim the drill at the renewable block.",
+    "pt_br": "Prepare o gerador do material indicado e aponte a broca para o bloco renovável."
+  },
+  "engineeringlogbook.ui.5264d10b": {
+    "es_es": "Conecta la rotación y mantén los materiales de preparación disponibles.",
+    "en_us": "Connect rotation and keep setup materials available.",
+    "pt_br": "Conecte a rotação e mantenha disponíveis os materiais de preparação."
+  },
+  "engineeringlogbook.ui.65f92b28": {
+    "es_es": "Recoge los bloques extraídos. La regeneración puede limitar el rendimiento real.",
+    "en_us": "Collect the mined blocks. Regeneration may limit actual throughput.",
+    "pt_br": "Recolha os blocos extraídos. A regeneração pode limitar a produção real."
+  },
+  "engineeringlogbook.ui.43ed24c6": {
+    "es_es": "Orienta el aplicador hacia el objeto y conecta la rotación.",
+    "en_us": "Aim the deployer at the item and connect rotation.",
+    "pt_br": "Oriente o aplicador para o item e conecte a rotação."
+  },
+  "engineeringlogbook.ui.93732a8a": {
+    "es_es": "Suministra el ingrediente de aplicación y el objeto base según EMI.",
+    "en_us": "Supply the applied ingredient and base item according to EMI.",
+    "pt_br": "Forneça o ingrediente de aplicação e o item base conforme o EMI."
+  },
+  "engineeringlogbook.ui.0c6addc4": {
+    "es_es": "Comprueba si el útil se consume o se reutiliza.",
+    "en_us": "Check whether the tool is consumed or reusable.",
+    "pt_br": "Verifique se a ferramenta é consumida ou reutilizada."
+  },
+  "engineeringlogbook.ui.27da21b2": {
+    "es_es": "Prepara el equipo de cocción indicado y el combustible cuando corresponda.",
+    "en_us": "Prepare the specified cooking equipment and fuel if required.",
+    "pt_br": "Prepare o equipamento de cozimento indicado e combustível quando necessário."
+  },
+  "engineeringlogbook.ui.b968c79d": {
+    "es_es": "Introduce el ingrediente y espera a que termine el procesamiento.",
+    "en_us": "Insert the ingredient and wait for processing to finish.",
+    "pt_br": "Insira o ingrediente e aguarde o fim do processamento."
+  },
+  "engineeringlogbook.ui.fb326aa3": {
+    "es_es": "Retira el resultado; el plan no contabiliza todo el combustible ni el transporte.",
+    "en_us": "Remove the result; the plan does not account for all fuel or transport.",
+    "pt_br": "Retire o resultado; o projeto não contabiliza todo combustível nem transporte."
+  },
+  "engineeringlogbook.ui.3aab0fab": {
+    "es_es": "Abre la receta exacta en EMI para consultar la disposición de ingredientes.",
+    "en_us": "Open the exact EMI recipe to see ingredient placement.",
+    "pt_br": "Abra a receita exata no EMI para consultar a disposição dos ingredientes."
+  },
+  "engineeringlogbook.ui.3a8a9f33": {
+    "es_es": "Reúne las entradas y fabrica los lotes indicados. Comprueba recipientes devueltos o útiles reutilizables.",
+    "en_us": "Gather inputs and craft the indicated batches. Check returned containers or reusable tools.",
+    "pt_br": "Reúna as entradas e fabrique os lotes indicados. Verifique recipientes devolvidos ou ferramentas reutilizáveis."
+  },
+  "engineeringlogbook.ui.71d60872": {
+    "es_es": "Introduce el material en el cortapiedras.",
+    "en_us": "Place the material in the stonecutter.",
+    "pt_br": "Insira o material no cortador de pedras."
+  },
+  "engineeringlogbook.ui.1ee7e11b": {
+    "es_es": "Selecciona el resultado indicado y recoge la cantidad necesaria.",
+    "en_us": "Select the indicated result and collect the required quantity.",
+    "pt_br": "Selecione o resultado indicado e recolha a quantidade necessária."
+  },
+  "engineeringlogbook.ui.98d777cb": {
+    "es_es": "Consulta la receta exacta en EMI y comprueba los requisitos de la máquina.",
+    "en_us": "View the exact recipe in EMI and check machine requirements.",
+    "pt_br": "Consulte a receita exata no EMI e verifique os requisitos da máquina."
+  },
+  "engineeringlogbook.ui.e6d9586b": {
+    "es_es": "Suministra los ingredientes indicados y recoge el resultado antes de continuar.",
+    "en_us": "Supply the listed ingredients and collect the result before continuing.",
+    "pt_br": "Forneça os ingredientes indicados e recolha o resultado antes de continuar."
+  },
+  "engineeringlogbook.ui.1691c36a": {
+    "es_es": "Hoja en blanco: comparte un plano desde una bitácora.",
+    "en_us": "Blank sheet: share a plan from a logbook.",
+    "pt_br": "Folha em branco: compartilhe um projeto pela diário."
+  },
+  "engineeringlogbook.ui.a4b91ce4": {
+    "es_es": "Clic derecho: consultar plano",
+    "en_us": "Right click: view plan",
+    "pt_br": "Clique direito: consultar projeto"
+  },
+  "engineeringlogbook.ui.65bcc0cb": {
+    "es_es": "En una bitácora: Añadir hojas para importar",
+    "en_us": "In a logbook: Add sheets to import",
+    "pt_br": "Na diário: Adicionar folhas para importar"
+  },
+  "engineeringlogbook.ui.2483204d": {
+    "es_es": "Planos dañados conservados: ",
+    "en_us": "Damaged plans preserved: ",
+    "pt_br": "Projetos danificados preservados: "
+  },
+  "engineeringlogbook.ui.4412e1c2": {
+    "es_es": "Clic derecho: abrir biblioteca y planificador",
+    "en_us": "Right click: open library and planner",
+    "pt_br": "Clique direito: abrir biblioteca e planejador"
+  },
+  "engineeringlogbook.ui.51d9a2e4": {
+    "es_es": "Atril: colocar / consultar · Agacharse + clic derecho: recoger",
+    "en_us": "Lectern: place / view · Sneak + right click: retrieve",
+    "pt_br": "Atril: colocar / consultar · Agachar + clique direito: recolher"
+  },
+  "engineeringlogbook.ui.73475ed3": {
+    "es_es": "Planos: ",
+    "en_us": "Plans: ",
+    "pt_br": "Projetos: "
+  },
+  "engineeringlogbook.ui.ebb382f0": {
+    "es_es": "/20 · Papel: ",
+    "en_us": "/20 · Paper: ",
+    "pt_br": "/20 · Papel: "
+  },
+  "engineeringlogbook.ui.a641d66e": {
+    "es_es": "Origen inválido",
+    "en_us": "Invalid source",
+    "pt_br": "Origem inválida"
+  },
+  "engineeringlogbook.ui.543b8134": {
+    "es_es": "El atril ya no está disponible.",
+    "en_us": "The lectern is no longer available.",
+    "pt_br": "O atril não está mais disponível."
+  },
+  "engineeringlogbook.ui.00b68f77": {
+    "es_es": "No puedes editar este atril.",
+    "en_us": "You cannot edit this lectern.",
+    "pt_br": "Você não pode editar este atril."
+  },
+  "engineeringlogbook.ui.96af6a17": {
+    "es_es": "Ranura de bitácora inválida",
+    "en_us": "Invalid logbook slot",
+    "pt_br": "Slot da diário inválido"
+  },
+  "engineeringlogbook.ui.d5b3f7fa": {
+    "es_es": "Sostén la bitácora original en la mano.",
+    "en_us": "Hold the original logbook in your hand.",
+    "pt_br": "Segure a diário original na mão."
+  },
+  "engineeringlogbook.ui.e9842def": {
+    "es_es": "Bitácora sincronizada · dañados conservados: ",
+    "en_us": "Logbook synced · damaged plans preserved: ",
+    "pt_br": "Diário sincronizada · danificados preservados: "
+  },
+  "engineeringlogbook.ui.43459d36": {
+    "es_es": "El libro cambió. Datos sincronizados; repite la operación si corresponde.",
+    "en_us": "Book changed. Data synced; repeat operation if appropriate.",
+    "pt_br": "O livro mudou. Dados sincronizados; repita a operação se necessário."
+  },
+  "engineeringlogbook.ui.d6f69641": {
+    "es_es": "Sin espacio o índice inválido",
+    "en_us": "No space or invalid index",
+    "pt_br": "Sem espaço ou índice inválido"
+  },
+  "engineeringlogbook.ui.325dc081": {
+    "es_es": "Plano guardado",
+    "en_us": "Plan saved",
+    "pt_br": "Projeto salvo"
+  },
+  "engineeringlogbook.ui.9039f5f2": {
+    "es_es": "Plano inexistente",
+    "en_us": "Plan does not exist",
+    "pt_br": "Projeto inexistente"
+  },
+  "engineeringlogbook.ui.e8dccee2": {
+    "es_es": "Plano eliminado",
+    "en_us": "Plan deleted",
+    "pt_br": "Projeto excluído"
+  },
+  "engineeringlogbook.ui.cfb19e93": {
+    "es_es": "No hay papel disponible o el libro está lleno",
+    "en_us": "No paper available or book is full",
+    "pt_br": "Sem papel disponível ou livro cheio"
+  },
+  "engineeringlogbook.ui.1a6e5dad": {
+    "es_es": "Papel añadido: ",
+    "en_us": "Paper added: ",
+    "pt_br": "Papel adicionado: "
+  },
+  "engineeringlogbook.ui.1c822575": {
+    "es_es": "Guarda primero el plano",
+    "en_us": "Save the plan first",
+    "pt_br": "Salve o projeto primeiro"
+  },
+  "engineeringlogbook.ui.69847e28": {
+    "es_es": "Necesitas una hoja de papel",
+    "en_us": "You need a sheet of paper",
+    "pt_br": "Você precisa de uma folha de papel"
+  },
+  "engineeringlogbook.ui.c03132cb": {
+    "es_es": "Hoja creada en tu inventario (o junto a ti)",
+    "en_us": "Sheet created in inventory (or beside you)",
+    "pt_br": "Folha criada no inventário (ou ao seu lado)"
+  },
+  "engineeringlogbook.ui.cd43255b": {
+    "es_es": "La bitácora está llena (20 planos)",
+    "en_us": "Logbook is full (20 plans)",
+    "pt_br": "Diário cheia (20 projetos)"
+  },
+  "engineeringlogbook.ui.f0423285": {
+    "es_es": "Ranura inválida",
+    "en_us": "Invalid slot",
+    "pt_br": "Slot inválido"
+  },
+  "engineeringlogbook.ui.279f0a82": {
+    "es_es": "La hoja ya no está en esa ranura",
+    "en_us": "Sheet is no longer in that slot",
+    "pt_br": "A folha não está mais nesse slot"
+  },
+  "engineeringlogbook.ui.9fd62812": {
+    "es_es": "La hoja cambió; vuelve a seleccionarla",
+    "en_us": "Sheet changed; select it again",
+    "pt_br": "A folha mudou; selecione novamente"
+  },
+  "engineeringlogbook.ui.c955ca57": {
+    "es_es": "Hoja añadida: ",
+    "en_us": "Sheet added: ",
+    "pt_br": "Folha adicionada: "
+  },
+  "engineeringlogbook.ui.3c9b5816": {
+    "es_es": "No hay hojas válidas o espacio disponible",
+    "en_us": "No valid sheets or available space",
+    "pt_br": "Sem folhas válidas ou espaço disponível"
+  },
+  "engineeringlogbook.ui.9912d40b": {
+    "es_es": "Hojas importadas: ",
+    "en_us": "Sheets imported: ",
+    "pt_br": "Folhas importadas: "
+  },
+  "engineeringlogbook.ui.9ae73b84": {
+    "es_es": "Operación no admitida",
+    "en_us": "Unsupported operation",
+    "pt_br": "Operação não suportada"
+  },
+  "engineeringlogbook.ui.6113b56d": {
+    "es_es": "Error de operación",
+    "en_us": "Operation error",
+    "pt_br": "Erro de operação"
+  },
+  "engineeringlogbook.ui.48c1e292": {
+    "es_es": "Plano demasiado grande",
+    "en_us": "Plan too large",
+    "pt_br": "Projeto muito grande"
+  },
+  "engineeringlogbook.ui.550df299": {
+    "es_es": "Tamaño inválido",
+    "en_us": "Invalid size",
+    "pt_br": "Tamanho inválido"
+  },
+  "engineeringlogbook.ui.b9ca3272": {
+    "es_es": "Plano inválido",
+    "en_us": "Invalid plan",
+    "pt_br": "Projeto inválido"
+  },
+  "engineeringlogbook.ui.5cc81706": {
+    "es_es": "Datos incompletos",
+    "en_us": "Incomplete data",
+    "pt_br": "Dados incompletos"
+  },
+  "engineeringlogbook.ui.10629cf3": {
+    "es_es": "Mapa inválido",
+    "en_us": "Invalid map",
+    "pt_br": "Mapa inválido"
+  },
+  "engineeringlogbook.ui.129f99e7": {
+    "es_es": "Lista inválida",
+    "en_us": "Invalid list",
+    "pt_br": "Lista inválida"
+  },
+  "engineeringlogbook.ui.2d3dc8fb": {
+    "es_es": "RPM inválida",
+    "en_us": "Invalid RPM",
+    "pt_br": "RPM inválida"
+  },
+  "engineeringlogbook.ui.6ad18fb4": {
+    "es_es": "Posición inválida",
+    "en_us": "Invalid position",
+    "pt_br": "Posição inválida"
+  },
+  "engineeringlogbook.ui.97104128": {
+    "es_es": "Libro lleno",
+    "en_us": "Book full",
+    "pt_br": "Livro cheio"
+  },
+  "engineeringlogbook.ui.6d013035": {
+    "es_es": "Libro lleno; contiene planos dañados conservados",
+    "en_us": "Book full; contains preserved damaged plans",
+    "pt_br": "Livro cheio; contém projetos danificados preservados"
+  },
+  "engineeringlogbook.ui.679d9b7f": {
+    "es_es": "Límite del grafo; hay ramas externas",
+    "en_us": "Graph limit; external branches remain",
+    "pt_br": "Limite do diagrama; há ramos externos"
+  },
+  "engineeringlogbook.ui.5eb23cd8": {
+    "es_es": "Límite del grafo",
+    "en_us": "Graph limit",
+    "pt_br": "Limite do diagrama"
+  },
+  "engineeringlogbook.ui.a4691b61": {
+    "es_es": "Material externo elegido",
+    "en_us": "External material selected",
+    "pt_br": "Material externo selecionado"
+  },
+  "engineeringlogbook.ui.ae84f7b3": {
+    "es_es": "Solo rendimiento probabilístico; no garantizado",
+    "en_us": "Probabilistic yield only; not guaranteed",
+    "pt_br": "Apenas rendimento probabilístico; não garantido"
+  },
+  "engineeringlogbook.ui.cbf60dd5": {
+    "es_es": "Sin método admitido",
+    "en_us": "No supported method",
+    "pt_br": "Sem método suportado"
+  },
+  "engineeringlogbook.ui.4a4f0598": {
+    "es_es": "Hay salidas aleatorias; consulta su rendimiento esperado, no se usan como suministro garantizado",
+    "en_us": "Random outputs exist; see expected yield, not used as guaranteed supply",
+    "pt_br": "Há saídas aleatórias; consulte rendimento esperado, não usado como suprimento garantido"
+  },
+  "engineeringlogbook.ui.7b431feb": {
+    "es_es": "Hay trabajo manual; no se incluye en máquinas/SU",
+    "en_us": "Manual work exists; excluded from machines/SU",
+    "pt_br": "Há trabalho manual; não incluído em máquinas/SU"
+  },
+  "engineeringlogbook.ui.665c70f6": {
+    "es_es": "Ciclo no resuelto",
+    "en_us": "Unresolved cycle",
+    "pt_br": "Ciclo não resolvido"
+  },
+  "engineeringlogbook.ui.647ad17b": {
+    "es_es": "Cantidad truncada por límite numérico",
+    "en_us": "Quantity truncated by numeric limit",
+    "pt_br": "Quantidade truncada pelo limite numérico"
+  },
+  "engineeringlogbook.ui.6ccfe9a7": {
+    "es_es": "Los ciclos se tratan como suministro externo",
+    "en_us": "Cycles are treated as external supply",
+    "pt_br": "Ciclos tratados como suprimento externo"
+  },
+  "engineeringlogbook.ui.c6adcb73": {
+    "es_es": "Coproductos garantizados descontados del suministro externo; conexiones muestran demanda bruta",
+    "en_us": "Guaranteed byproducts credited against external supply; links show gross demand",
+    "pt_br": "Coprodutos garantidos descontados do suprimento externo; conexões mostram demanda bruta"
+  },
+  "engineeringlogbook.ui.bfdbc8ca": {
+    "es_es": "Fuera del taller",
+    "en_us": "Outside workshop",
+    "pt_br": "Fora da oficina"
+  },
+  "engineeringlogbook.ui.bbdeb057": {
+    "es_es": "Rueda sin eje",
+    "en_us": "Wheel without shaft",
+    "pt_br": "Roda sem eixo"
+  },
+  "engineeringlogbook.ui.9b540d13": {
+    "es_es": "Espacio de rueda ocupado",
+    "en_us": "Wheel space occupied",
+    "pt_br": "Espaço da roda ocupado"
+  },
+  "engineeringlogbook.ui.7e4e1f3f": {
+    "es_es": "Espacio reservado por rueda hidráulica",
+    "en_us": "Space reserved by water wheel",
+    "pt_br": "Espaço reservado por roda d'água"
+  },
+  "engineeringlogbook.ui.9e3291e7": {
+    "es_es": "Espacio ocupado",
+    "en_us": "Space occupied",
+    "pt_br": "Espaço ocupado"
+  },
+  "engineeringlogbook.ui.2ee5b592": {
+    "es_es": "Engranajes superpuestos",
+    "en_us": "Overlapping gears",
+    "pt_br": "Engrenagens sobrepostas"
+  },
+  "engineeringlogbook.ui.1778004e": {
+    "es_es": "Separación de engranajes no válida",
+    "en_us": "Invalid gear spacing",
+    "pt_br": "Espaçamento inválido de engrenagens"
+  },
+  "engineeringlogbook.ui.fbd2a4c6": {
+    "es_es": "Primero coloca el bloque de unión delante del molino",
+    "en_us": "First place the hub in front of the windmill",
+    "pt_br": "Primeiro coloque o bloco central à frente do moinho"
+  },
+  "engineeringlogbook.ui.190d2e7e": {
+    "es_es": "Falta bloque de unión delante del molino",
+    "en_us": "Hub missing in front of windmill",
+    "pt_br": "Falta bloco central à frente do moinho"
+  },
+  "engineeringlogbook.ui.f573d4de": {
+    "es_es": "Velas insuficientes: ",
+    "en_us": "Not enough sails: ",
+    "pt_br": "Velas insuficientes: "
+  },
+  "engineeringlogbook.ui.c3dea926": {
+    "es_es": "Rotor compartido con otro molino",
+    "en_us": "Rotor shared with another windmill",
+    "pt_br": "Rotor compartilhado com outro moinho"
+  },
+  "engineeringlogbook.ui.16dceb6c": {
+    "es_es": "Cantidad de velas fuera del asistente (1–128)",
+    "en_us": "Sail count outside guide range (1–128)",
+    "pt_br": "Quantidade de velas fora do intervalo (1–128)"
+  },
+  "engineeringlogbook.ui.7b67617d": {
+    "es_es": "No hay espacio para la plantilla; mueve el molino",
+    "en_us": "No room for template; move windmill",
+    "pt_br": "Sem espaço para o modelo; mova o moinho"
+  },
+  "engineeringlogbook.ui.5ac86104": {
+    "es_es": "Molino: 1) coloca el soporte, 2) bloque de unión delante, 3) velas alrededor del bloque, 4) Ctrl+E sobre el soporte o una vela para ensamblar.",
+    "en_us": "Windmill: 1) place bearing, 2) hub in front, 3) sails around hub, 4) Ctrl+E on bearing or sail to assemble.",
+    "pt_br": "Moinho: 1) coloque mancal, 2) bloco central à frente, 3) velas ao redor, 4) Ctrl+E no mancal ou vela para montar."
+  },
+  "engineeringlogbook.ui.d884a00d": {
+    "es_es": "Ejes horizontales paralelos requeridos",
+    "en_us": "Parallel horizontal shafts required",
+    "pt_br": "Eixos horizontais paralelos necessários"
+  },
+  "engineeringlogbook.ui.b1e20c4f": {
+    "es_es": "Cinta recta, vertical o inclinada 45°; máximo ",
+    "en_us": "Straight, vertical or 45° belt; maximum ",
+    "pt_br": "Esteira reta, vertical ou a 45°; máximo "
+  },
+  "engineeringlogbook.ui.faed5262": {
+    "es_es": "Selecciona dos transportadores diferentes",
+    "en_us": "Select two different conveyors",
+    "pt_br": "Selecione dois transportadores diferentes"
+  },
+  "engineeringlogbook.ui.854a738a": {
+    "es_es": "Cadena demasiado larga",
+    "en_us": "Chain too long",
+    "pt_br": "Corrente muito longa"
+  },
+  "engineeringlogbook.ui.97a8404c": {
+    "es_es": "Transportadores demasiado cerca",
+    "en_us": "Conveyors too close",
+    "pt_br": "Transportadores muito próximos"
+  },
+  "engineeringlogbook.ui.b0df53d9": {
+    "es_es": "Pendiente de cadena no admitida",
+    "en_us": "Unsupported chain slope",
+    "pt_br": "Inclinação da corrente não suportada"
+  },
+  "engineeringlogbook.ui.7a32f70c": {
+    "es_es": "Diseño fuera de límites",
+    "en_us": "Design outside bounds",
+    "pt_br": "Desenho fora dos limites"
+  },
+  "engineeringlogbook.ui.45ebc4f2": {
+    "es_es": "Enlaces fuera del diseño",
+    "en_us": "Links outside design",
+    "pt_br": "Conexões fora do desenho"
+  },
+  "engineeringlogbook.ui.b9dc2207": {
+    "es_es": "Selecciona bloques existentes",
+    "en_us": "Select existing blocks",
+    "pt_br": "Selecione blocos existentes"
+  },
+  "engineeringlogbook.ui.1eee7c9b": {
+    "es_es": "No hay espacio para el grupo",
+    "en_us": "No space for group",
+    "pt_br": "Sem espaço para o grupo"
+  },
+  "engineeringlogbook.ui.646d04e7": {
+    "es_es": "Selecciona ambos extremos del enlace de cadena",
+    "en_us": "Select both ends of chain link",
+    "pt_br": "Selecione as duas pontas da conexão de corrente"
+  },
+  "engineeringlogbook.ui.ee6757c6": {
+    "es_es": "Límite de enlaces",
+    "en_us": "Link limit",
+    "pt_br": "Limite de conexões"
+  },
+  "engineeringlogbook.ui.d76a1a28": {
+    "es_es": "El plano está vacío",
+    "en_us": "Plan is empty",
+    "pt_br": "Projeto vazio"
+  },
+  "engineeringlogbook.ui.e45bc5db": {
+    "es_es": "Rueda grande sin estructura disponible",
+    "en_us": "Large wheel structure unavailable",
+    "pt_br": "Estrutura da roda grande indisponível"
+  },
+  "engineeringlogbook.ui.81ae9fa0": {
+    "es_es": "Rueda grande obstruida en ",
+    "en_us": "Large wheel obstructed at ",
+    "pt_br": "Roda grande obstruída em "
+  },
+  "engineeringlogbook.ui.c3282cec": {
+    "es_es": "Archivo demasiado grande",
+    "en_us": "File too large",
+    "pt_br": "Arquivo muito grande"
+  },
+  "engineeringlogbook.ui.c789f85f": {
+    "es_es": "Paleta o tamaño inválido",
+    "en_us": "Invalid palette or size",
+    "pt_br": "Paleta ou tamanho inválido"
+  },
+  "engineeringlogbook.ui.66a3861c": {
+    "es_es": "Bloque inválido",
+    "en_us": "Invalid block",
+    "pt_br": "Bloco inválido"
+  },
+  "engineeringlogbook.ui.aac8fab4": {
+    "es_es": "Bloque fuera de 32³",
+    "en_us": "Block outside 32³",
+    "pt_br": "Bloco fora de 32³"
+  },
+  "engineeringlogbook.ui.dbf9066d": {
+    "es_es": "Posición duplicada",
+    "en_us": "Duplicate position",
+    "pt_br": "Posição duplicada"
+  },
+  "engineeringlogbook.ui.a26d9865": {
+    "es_es": "Demasiados enlaces",
+    "en_us": "Too many links",
+    "pt_br": "Conexões demais"
+  },
+  "engineeringlogbook.ui.79395d18": {
+    "es_es": "Enlace inválido",
+    "en_us": "Invalid link",
+    "pt_br": "Conexão inválida"
+  },
+  "engineeringlogbook.ui.4bcb9c95": {
+    "es_es": "Demasiados motores",
+    "en_us": "Too many motors",
+    "pt_br": "Motores demais"
+  },
+  "engineeringlogbook.ui.ac2b7c94": {
+    "es_es": "Posición fuera del taller",
+    "en_us": "Position outside workshop",
+    "pt_br": "Posição fora da oficina"
+  },
+  "engineeringlogbook.ui.8699662d": {
+    "es_es": "Falta el bloque ",
+    "en_us": "Missing block ",
+    "pt_br": "Falta o bloco "
+  },
+  "engineeringlogbook.ui.41f7fb92": {
+    "es_es": "Estado de aire no válido",
+    "en_us": "Invalid air state",
+    "pt_br": "Estado de ar inválido"
+  },
+  "engineeringlogbook.ui.5510da27": {
+    "es_es": "Propiedad ausente: ",
+    "en_us": "Missing property: ",
+    "pt_br": "Propriedade ausente: "
+  },
+  "engineeringlogbook.ui.9724a7fa": {
+    "es_es": "Valor inválido: ",
+    "en_us": "Invalid value: ",
+    "pt_br": "Valor inválido: "
+  },
+  "engineeringlogbook.ui.00b4a387": {
+    "es_es": "Demasiados planos con este nombre",
+    "en_us": "Too many plans with this name",
+    "pt_br": "Muitos projetos com este nome"
+  },
+  "engineeringlogbook.ui.aca989ea": {
+    "es_es": "Carcasa: revestir engranaje/eje · U coloca caja libre",
+    "en_us": "Casing: encase gear/shaft · U places free casing",
+    "pt_br": "Carcaça: revestir engrenagem/eixo · U coloca carcaça livre"
+  },
+  "engineeringlogbook.ui.ec9e9ed8": {
+    "es_es": "Carcasa: colocar caja libre · U reviste",
+    "en_us": "Casing: place free casing · U encases",
+    "pt_br": "Carcaça: colocar carcaça livre · U reveste"
+  },
+  "engineeringlogbook.ui.177c411b": {
+    "es_es": "Cinta: selecciona el segundo eje paralelo",
+    "en_us": "Belt: select second parallel shaft",
+    "pt_br": "Esteira: selecione o segundo eixo paralelo"
+  },
+  "engineeringlogbook.ui.fae50097": {
+    "es_es": " bloques",
+    "en_us": " blocks",
+    "pt_br": " blocos"
+  },
+  "engineeringlogbook.ui.3011d58f": {
+    "es_es": "ATAJOS DEL TALLER",
+    "en_us": "WORKSHOP SHORTCUTS",
+    "pt_br": "ATALHOS DA OFICINA"
+  },
+  "engineeringlogbook.ui.d77bd692": {
+    "es_es": "F1 / Esc: cerrar · Rueda: navegar",
+    "en_us": "F1 / Esc: close · Wheel: scroll",
+    "pt_br": "F1 / Esc: fechar · Roda: navegar"
+  },
+  "engineeringlogbook.ui.82deb8a5": {
+    "es_es": "Ctrl+E para ensamblar el molino",
+    "en_us": "Ctrl+E to assemble windmill",
+    "pt_br": "Ctrl+E para montar o moinho"
+  },
+  "engineeringlogbook.ui.c96682a6": {
+    "es_es": "RPM por defecto: ",
+    "en_us": "Default RPM: ",
+    "pt_br": "RPM padrão: "
+  },
+  "engineeringlogbook.ui.15cee562": {
+    "es_es": " · selecciona fuente para ajustar",
+    "en_us": " · select source to adjust",
+    "pt_br": " · selecione fonte para ajustar"
+  },
+  "engineeringlogbook.ui.1020a8b5": {
+    "es_es": "Ctrl+clic: selecciona un grupo",
+    "en_us": "Ctrl+click: select a group",
+    "pt_br": "Ctrl+clique: selecione um grupo"
+  },
+  "engineeringlogbook.ui.7508352f": {
+    "es_es": "Grupo: ",
+    "en_us": "Group: ",
+    "pt_br": "Grupo: "
+  },
+  "engineeringlogbook.ui.5aa24088": {
+    "es_es": "Ctrl+clic en dos esquinas · Ctrl+B selecciona volumen",
+    "en_us": "Ctrl+click two corners · Ctrl+B selects volume",
+    "pt_br": "Ctrl+clique em dois cantos · Ctrl+B seleciona volume"
+  },
+  "engineeringlogbook.ui.7506b7aa": {
+    "es_es": " bloques visibles",
+    "en_us": " visible blocks",
+    "pt_br": " blocos visíveis"
+  },
+  "engineeringlogbook.ui.937c6260": {
+    "es_es": " bloques · incluye capas ocultas",
+    "en_us": " blocks · includes hidden layers",
+    "pt_br": " blocos · inclui camadas ocultas"
+  },
+  "engineeringlogbook.ui.b15fe6a2": {
+    "es_es": "Molino: RPM calculadas por velas · Ctrl+E activa · O invierte",
+    "en_us": "Windmill: RPM from sails · Ctrl+E activates · O reverses",
+    "pt_br": "Moinho: RPM pelas velas · Ctrl+E ativa · O inverte"
+  },
+  "engineeringlogbook.ui.dcf0fa3d": {
+    "es_es": "O haz clic en un molino",
+    "en_us": "Or click a windmill",
+    "pt_br": "Ou clique em um moinho"
+  },
+  "engineeringlogbook.ui.a39fcdbf": {
+    "es_es": "3 · Velas: ",
+    "en_us": "3 · Sails: ",
+    "pt_br": "3 · Velas: "
+  },
+  "engineeringlogbook.ui.07fb7d15": {
+    "es_es": "Potencial: ",
+    "en_us": "Potential: ",
+    "pt_br": "Potencial: "
+  },
+  "engineeringlogbook.ui.07050f9a": {
+    "es_es": " velas · ",
+    "en_us": " sails · ",
+    "pt_br": " velas · "
+  },
+  "engineeringlogbook.ui.a92a73c8": {
+    "es_es": " RPM virtuales",
+    "en_us": " virtual RPM",
+    "pt_br": " RPM virtuais"
+  },
+  "engineeringlogbook.ui.bf9cbf1b": {
+    "es_es": " · Manual (G activa enlace)",
+    "en_us": " · Manual (G enables smart link)",
+    "pt_br": " · Manual (G ativa conexão)"
+  },
+  "engineeringlogbook.ui.6a95c045": {
+    "es_es": "solo informativo",
+    "en_us": "informational only",
+    "pt_br": "apenas informativo"
+  },
+  "engineeringlogbook.ui.3f4d6d55": {
+    "es_es": "aplicado",
+    "en_us": "enforced",
+    "pt_br": "aplicado"
+  },
+  "engineeringlogbook.ui.cf4c0ad3": {
+    "es_es": "disponible",
+    "en_us": "available",
+    "pt_br": "disponível"
+  },
+  "engineeringlogbook.ui.3e35e292": {
+    "es_es": "no disponible",
+    "en_us": "unavailable",
+    "pt_br": "indisponível"
+  },
+  "engineeringlogbook.ui.c3eb39fd": {
+    "es_es": "Bloques: ",
+    "en_us": "Blocks: ",
+    "pt_br": "Blocos: "
+  },
+  "engineeringlogbook.ui.a3ce6f0c": {
+    "es_es": "\nObjetivo: ",
+    "en_us": "\nGoal: ",
+    "pt_br": "\nObjetivo: "
+  },
+  "engineeringlogbook.ui.0dcb6fde": {
+    "es_es": " operaciones | ",
+    "en_us": " operations | ",
+    "pt_br": " operações | "
+  },
+  "engineeringlogbook.ui.74cc18d6": {
+    "es_es": " estaciones | ",
+    "en_us": " stations | ",
+    "pt_br": " estações | "
+  },
+  "engineeringlogbook.ui.22eb2fa1": {
+    "es_es": " SU estimadas",
+    "en_us": " estimated SU",
+    "pt_br": " SU estimadas"
+  },
+  "engineeringlogbook.ui.0038571f": {
+    "es_es": "\n\nMateriales externos:\n",
+    "en_us": "\n\nExternal materials:\n",
+    "pt_br": "\n\nMateriais externos:\n"
+  },
+  "engineeringlogbook.ui.c65e79fd": {
+    "es_es": "\nEstimaciones; no simulación física.\n",
+    "en_us": "\nEstimates; not a physical simulation.\n",
+    "pt_br": "\nEstimativas; não é simulação física.\n"
+  },
+  "engineeringlogbook.ui.cc18761d": {
+    "es_es": " nodos | ",
+    "en_us": " nodes | ",
+    "pt_br": " nós | "
+  },
+  "engineeringlogbook.ui.2e00bb13": {
+    "es_es": " maq. | ",
+    "en_us": " machines | ",
+    "pt_br": " máq. | "
+  },
+  "engineeringlogbook.ui.2e00c238": {
+    "es_es": " maq. · ",
+    "en_us": " machines · ",
+    "pt_br": " máq. · "
+  },
+  "engineeringlogbook.ui.f1fd7709": {
+    "es_es": " | Por operación: ",
+    "en_us": " | Per operation: ",
+    "pt_br": " | Por operação: "
+  },
+  "engineeringlogbook.ui.42ab91a0": {
+    "es_es": " | total ",
+    "en_us": " | total ",
+    "pt_br": " | total "
+  },
+  "engineeringlogbook.ui.d82cbbbd": {
+    "es_es": " | por operación ",
+    "en_us": " | per operation ",
+    "pt_br": " | por operação "
+  },
+  "engineeringlogbook.ui.93f717a2": {
+    "es_es": " por operación · ",
+    "en_us": " per operation · ",
+    "pt_br": " por operação · "
+  },
+  "engineeringlogbook.ui.a263de3c": {
+    "es_es": "\nRedes sobrecargadas: ",
+    "en_us": "\nOverloaded networks: ",
+    "pt_br": "\nRedes sobrecarregadas: "
+  },
+  "engineeringlogbook.ui.264cd1db": {
+    "es_es": "\nReguladores: ",
+    "en_us": "\nControllers: ",
+    "pt_br": "\nControladores: "
+  },
+  "engineeringlogbook.ui.af405676": {
+    "es_es": "\nMolinos ensamblables: ",
+    "en_us": "\nAssemblable windmills: ",
+    "pt_br": "\nMoinhos montáveis: "
+  },
+  "engineeringlogbook.ui.eaaeb7d9": {
+    "es_es": "\nFuentes: agua/viento/vapor virtuales\nMotores de vapor enlazados: ",
+    "en_us": "\nSources: virtual water/wind/steam\nLinked steam engines: ",
+    "pt_br": "\nFontes: água/vento/vapor virtuais\nMotores a vapor conectados: "
+  },
+  "engineeringlogbook.ui.4f00ca12": {
+    "es_es": "\nGeneradores de expansión (perfil manual): ",
+    "en_us": "\nAddon generators (manual profile): ",
+    "pt_br": "\nGeradores de expansão (perfil manual): "
+  },
+  "engineeringlogbook.ui.c0c9f76d": {
+    "es_es": "\nGeneradores sin adaptador: ",
+    "en_us": "\nGenerators without adapter: ",
+    "pt_br": "\nGeradores sem adaptador: "
+  },
+  "engineeringlogbook.ui.85a6fb53": {
+    "es_es": "\nEntidades: ",
+    "en_us": "\nEntities: ",
+    "pt_br": "\nEntidades: "
+  },
+  "engineeringlogbook.ui.b29500fb": {
+    "es_es": "\nRedes: ",
+    "en_us": "\nNetworks: ",
+    "pt_br": "\nRedes: "
+  },
+  "engineeringlogbook.ui.205b692f": {
+    "es_es": "\nEnlaces: ",
+    "en_us": "\nLinks: ",
+    "pt_br": "\nConexões: "
+  },
+  "engineeringlogbook.ui.238cb406": {
+    "es_es": "\nConflictos: ",
+    "en_us": "\nConflicts: ",
+    "pt_br": "\nConflitos: "
+  },
+  "engineeringlogbook.ui.8de2c0ff": {
+    "es_es": "\nCintas activas: ",
+    "en_us": "\nActive belts: ",
+    "pt_br": "\nEsteiras ativas: "
+  },
+  "engineeringlogbook.ui.5d61528a": {
+    "es_es": "\nEscenas completas: ",
+    "en_us": "\nFull scene rebuilds: ",
+    "pt_br": "\nReconstruções completas: "
+  },
+  "engineeringlogbook.ui.ac7adf59": {
+    "es_es": "\nActualizaciones incrementales: ",
+    "en_us": "\nIncremental updates: ",
+    "pt_br": "\nAtualizações incrementais: "
+  },
+  "engineeringlogbook.ui.aa05700c": {
+    "es_es": "\nÚltimo cambio: ",
+    "en_us": "\nLast change: ",
+    "pt_br": "\nÚltima alteração: "
+  },
+  "engineeringlogbook.ui.eb4458c4": {
+    "es_es": " bloques\nSincronización: ",
+    "en_us": " blocks\nSync: ",
+    "pt_br": " blocos\nSincronização: "
+  },
+  "engineeringlogbook.ui.820d9548": {
+    "es_es": "\nErrores gráficos: ",
+    "en_us": "\nRendering errors: ",
+    "pt_br": "\nErros gráficos: "
+  },
+  "engineeringlogbook.ui.246e9404": {
+    "es_es": "\nCinética: ",
+    "en_us": "\nKinetics: ",
+    "pt_br": "\nCinética: "
+  },
+  "engineeringlogbook.ui.6aeb2353": {
+    "es_es": "Molino",
+    "en_us": "Millstone",
+    "pt_br": "Mó"
+  },
+  "engineeringlogbook.ui.9ccf9393": {
+    "es_es": " enlaces",
+    "en_us": " links",
+    "pt_br": " conexões"
+  },
+  "engineeringlogbook.ui.69d6ad54": {
+    "es_es": "Giro efectivo: ",
+    "en_us": "Effective speed: ",
+    "pt_br": "Rotação efetiva: "
+  },
+  "engineeringlogbook.ui.3d49746f": {
+    "es_es": " velas",
+    "en_us": " sails",
+    "pt_br": " velas"
+  },
+  "engineeringlogbook.ui.ada36956": {
+    "es_es": "Conflictos",
+    "en_us": "Conflicts",
+    "pt_br": "Conflitos"
+  },
+  "engineeringlogbook.ui.8b6ba907": {
+    "es_es": "Normal",
+    "en_us": "Normal",
+    "pt_br": "Normal"
+  },
+  "engineeringlogbook.ui.04d3af1b": {
+    "es_es": "Todas",
+    "en_us": "All",
+    "pt_br": "Todas"
+  },
+  "engineeringlogbook.ui.696a7e4c": {
+    "es_es": "Inferiores",
+    "en_us": "Lower",
+    "pt_br": "Inferiores"
+  },
+  "engineeringlogbook.ui.740f7eb9": {
+    "es_es": "Individual",
+    "en_us": "Single",
+    "pt_br": "Individual"
+  }
+}

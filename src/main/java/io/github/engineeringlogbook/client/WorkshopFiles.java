@@ -1,0 +1,78 @@
+package io.github.engineeringlogbook.client;
+
+import io.github.engineeringlogbook.core.WorkshopDesign;
+import io.github.engineeringlogbook.core.WorkshopDesign.Cell;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.nbt.*;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.Property;
+import java.io.IOException;
+import java.nio.file.*;
+import java.util.*;
+
+final class WorkshopFiles {
+    private static ListTag vec(int x,int y,int z){ListTag list=new ListTag();list.add(IntTag.valueOf(x));list.add(IntTag.valueOf(y));list.add(IntTag.valueOf(z));return list;}
+    static CompoundTag encode(WorkshopDesign<BlockState> design,boolean crop){
+        if(crop&&design.cells().isEmpty())throw new IllegalArgumentException("El plano está vacío");
+        Map<Cell,BlockState> exportStates=WorkshopTopology.normalize(design.cells());
+        if(crop)appendWheelStructures(exportStates);
+        WorkshopDesign.Bounds b=bounds(exportStates.keySet());
+        int x=crop?b.minX():0,y=crop?b.minY():0,z=crop?b.minZ():0;
+        CompoundTag out=new CompoundTag();out.putInt("DataVersion",3955);
+        out.put("size",crop?vec(b.maxX()-x+1,b.maxY()-y+1,b.maxZ()-z+1):vec(32,32,32));
+        ListTag palette=new ListTag(),blocks=new ListTag();Map<BlockState,Integer> ids=new LinkedHashMap<>();
+        var entries=new ArrayList<>(exportStates.entrySet());entries.sort(Comparator.comparingInt((Map.Entry<Cell,BlockState> e)->e.getKey().y()).thenComparingInt(e->e.getKey().z()).thenComparingInt(e->e.getKey().x()));
+        for(var e:entries){int id=ids.computeIfAbsent(e.getValue(),s->{palette.add(NbtUtils.writeBlockState(s));return palette.size()-1;});var p=e.getKey();CompoundTag block=new CompoundTag();block.put("pos",vec(p.x()-x,p.y()-y,p.z()-z));block.putInt("state",id);blocks.add(block);}
+        out.put("palette",palette);out.put("blocks",blocks);out.put("entities",new ListTag());
+        if(!crop){ListTag links=new ListTag();for(var link:design.links()){CompoundTag l=new CompoundTag();l.put("a",vec(link.a().x(),link.a().y(),link.a().z()));l.put("b",vec(link.b().x(),link.b().y(),link.b().z()));links.add(l);}out.put("LogbookChainLinks",links);}
+        // Native Create uses relative BlockPos lists for chain conveyor connections.
+        if(crop)for(int i=0;i<entries.size();i++){Cell p=entries.get(i).getKey();if(!WorkshopMechanics.conveyor(entries.get(i).getValue()))continue;ListTag offsets=new ListTag();for(var link:design.links())if(link.touches(p)){Cell q=link.other(p);if(WorkshopMechanics.conveyor(design.get(q)))offsets.add(new IntArrayTag(new int[]{q.x()-p.x(),q.y()-p.y(),q.z()-p.z()}));}if(!offsets.isEmpty()){CompoundTag data=new CompoundTag();data.putString("id","create:chain_conveyor");data.put("Connections",offsets);blocks.getCompound(i).put("nbt",data);}}
+        return out;
+    }
+    private static WorkshopDesign.Bounds bounds(Set<Cell> cells){if(cells.isEmpty())return new WorkshopDesign.Bounds(0,0,0,0,0,0);return new WorkshopDesign.Bounds(cells.stream().mapToInt(Cell::x).min().orElseThrow(),cells.stream().mapToInt(Cell::y).min().orElseThrow(),cells.stream().mapToInt(Cell::z).min().orElseThrow(),cells.stream().mapToInt(Cell::x).max().orElseThrow(),cells.stream().mapToInt(Cell::y).max().orElseThrow(),cells.stream().mapToInt(Cell::z).max().orElseThrow());}
+    private static void appendWheelStructures(Map<Cell,BlockState> states){
+        var structure=BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath("create","water_wheel_structure"));
+        for(var e:List.copyOf(states.entrySet())){if(WorkshopMechanics.sourceKind(e.getValue())!=io.github.engineeringlogbook.core.PowerSources.Kind.LARGE_WATER)continue;
+            var a=WorkshopPlacement.axis(e.getValue());if(a==null||structure.defaultBlockState().isAir())throw new IllegalArgumentException("Rueda grande sin estructura disponible");
+            for(var d:net.minecraft.core.Direction.values()){if(d.getAxis().name().equals(a.name()))continue;for(boolean diagonal:new boolean[]{false,true}){
+                var side=diagonal?d.getClockWise(net.minecraft.core.Direction.Axis.valueOf(a.name())):d;
+                Cell c=e.getKey();if(diagonal)c=WorkshopMechanics.offset(c,d.getStepX(),d.getStepY(),d.getStepZ());c=WorkshopMechanics.offset(c,side.getStepX(),side.getStepY(),side.getStepZ());
+                var state=WorkshopMechanics.with(structure.defaultBlockState(),"facing",side.getOpposite().getName());
+                if(!c.valid()||states.containsKey(c)&&!states.get(c).equals(state))throw new IllegalArgumentException("Rueda grande obstruida en "+c);
+                states.put(c,state);
+            }}
+        }
+    }
+    static CompoundTag schematic(WorkshopDesign<BlockState> design,Map<Cell,Integer> motors){CompoundTag t=encode(design,true);var expanded=WorkshopTopology.normalize(design.cells());appendWheelStructures(expanded);var b=bounds(expanded.keySet());ListTag blocks=t.getList("blocks",Tag.TAG_COMPOUND);for(int i=0;i<blocks.size();i++){CompoundTag v=blocks.getCompound(i);ListTag pos=v.getList("pos",Tag.TAG_INT);Cell c=new Cell(pos.getInt(0)+b.minX(),pos.getInt(1)+b.minY(),pos.getInt(2)+b.minZ());if(motors.containsKey(c)&&design.get(c)!=null&&Set.of("create:creative_motor","create:rotation_speed_controller").contains(WorkshopMechanics.id(design.get(c)))){CompoundTag nbt=v.getCompound("nbt");nbt.putString("id",WorkshopMechanics.controller(design.get(c))?"create:rotation_speed_controller":"create:motor");nbt.putInt("ScrollValue",motors.get(c));v.put("nbt",nbt);}}return t;}
+    static CompoundTag local(WorkshopDesign<BlockState> design,Map<Cell,Integer> motors,String name,double[] camera){CompoundTag tag=encode(design,false);tag.putString("LogbookName",name);ListTag entries=new ListTag();for(var e:motors.entrySet()){if(design.get(e.getKey())==null||!WorkshopMechanics.configurable(design.get(e.getKey())))continue;CompoundTag m=new CompoundTag();Cell c=e.getKey();m.put("pos",vec(c.x(),c.y(),c.z()));m.putInt("rpm",e.getValue());entries.add(m);}tag.put("LogbookMotors",entries);ListTag cam=new ListTag();for(double v:camera)cam.add(DoubleTag.valueOf(v));tag.put("LogbookCamera",cam);return tag;}
+    static void draft(Path target,CompoundTag data)throws IOException{io.github.engineeringlogbook.core.AtomicDraft.write(target,p->NbtIo.writeCompressed(data,p));}
+    record Saved(Map<Cell,BlockState> cells,Set<WorkshopDesign.Link> links,Map<Cell,Integer> motors,String name,double[] camera){}
+    static Saved read(Path path)throws IOException{
+        if(Files.size(path)>8*1024*1024)throw new IOException("Archivo demasiado grande");
+        CompoundTag t=NbtIo.readCompressed(path,NbtAccounter.create(16L*1024*1024));
+        ListTag pal=t.getList("palette",Tag.TAG_COMPOUND), blocks=t.getList("blocks",Tag.TAG_COMPOUND);
+        if((pal.isEmpty()&&!blocks.isEmpty())||pal.size()>WorkshopDesign.LIMIT||blocks.size()>WorkshopDesign.LIMIT)throw new IOException("Paleta o tamaño inválido");
+        List<BlockState> states=new ArrayList<>();for(int i=0;i<pal.size();i++)states.add(decodeState(pal.getCompound(i)));
+        Map<Cell,BlockState> result=new LinkedHashMap<>();for(int i=0;i<blocks.size();i++){CompoundTag v=blocks.getCompound(i);ListTag p=v.getList("pos",Tag.TAG_INT);int id=v.getInt("state");if(p.size()!=3||id<0||id>=states.size())throw new IOException("Bloque inválido");Cell cell=new Cell(p.getInt(0),p.getInt(1),p.getInt(2));if(!cell.valid())throw new IOException("Bloque fuera de 32³");if(result.putIfAbsent(cell,states.get(id))!=null)throw new IOException("Posición duplicada");}
+        Set<WorkshopDesign.Link> links=new LinkedHashSet<>();ListTag savedLinks=t.getList("LogbookChainLinks",Tag.TAG_COMPOUND);if(savedLinks.size()>WorkshopDesign.LIMIT*2)throw new IOException("Demasiados enlaces");
+        for(int i=0;i<savedLinks.size();i++){CompoundTag link=savedLinks.getCompound(i);Cell a=readCell(link.getList("a",Tag.TAG_INT)),b=readCell(link.getList("b",Tag.TAG_INT));if(!WorkshopMechanics.conveyor(result.get(a))||!WorkshopMechanics.conveyor(result.get(b))||a.equals(b))throw new IOException("Enlace inválido");links.add(new WorkshopDesign.Link(a,b));}
+        Map<Cell,Integer> motors=new HashMap<>();ListTag ms=t.getList("LogbookMotors",Tag.TAG_COMPOUND);if(ms.size()>WorkshopDesign.LIMIT)throw new IOException("Demasiados motores");for(int i=0;i<ms.size();i++){CompoundTag m=ms.getCompound(i);Cell pos=readCell(m.getList("pos",Tag.TAG_INT));int rpm=m.getInt("rpm");if(result.containsKey(pos)&&WorkshopMechanics.configurable(result.get(pos))&&rpm>=-256&&rpm<=256)motors.put(pos,rpm);}
+        ListTag cam=t.getList("LogbookCamera",Tag.TAG_DOUBLE);double[] camera=new double[cam.size()==6?6:0];for(int i=0;i<camera.length;i++)camera[i]=cam.getDouble(i);
+        return new Saved(result,links,motors,t.getString("LogbookName"),camera);
+    }
+    private static Cell readCell(ListTag tag)throws IOException{if(tag.size()!=3)throw new IOException("Posición inválida");Cell p=new Cell(tag.getInt(0),tag.getInt(1),tag.getInt(2));if(!p.valid())throw new IOException("Posición fuera del taller");return p;}
+    private static BlockState decodeState(CompoundTag t)throws IOException{
+        ResourceLocation id=ResourceLocation.tryParse(t.getString("Name"));if(id==null||!BuiltInRegistries.BLOCK.containsKey(id))throw new IOException("Falta el bloque "+t.getString("Name"));
+        Block b=BuiltInRegistries.BLOCK.get(id);BlockState state=b.defaultBlockState();if(state.isAir())throw new IOException("Estado de aire no válido");CompoundTag props=t.getCompound("Properties");
+        for(String key:props.getAllKeys()){Property<?> p=b.getStateDefinition().getProperty(key);if(p==null)throw new IOException("Propiedad ausente: "+key);state=apply(state,p,props.getString(key));}return state;
+    }
+    private static <T extends Comparable<T>> BlockState apply(BlockState s,Property<T> p,String v)throws IOException{return s.setValue(p,p.getValue(v).orElseThrow(()->new IOException("Valor inválido: "+v)));}
+    static String safeName(String name){String n=name.replaceAll("[^\\p{L}\\p{N}_-]+","_").replaceAll("^_+|_+$","");return n.isBlank()?"taller":n.substring(0,Math.min(48,n.length()));}
+    static Path write(Path dir,String name,CompoundTag data)throws IOException{
+        Files.createDirectories(dir);String base=safeName(name);Path target=dir.resolve(base+".nbt");for(int i=2;Files.exists(target);i++){if(i>9999)throw new IOException("Demasiados planos con este nombre");target=dir.resolve(base+"_"+i+".nbt");}
+        Path tmp=Files.createTempFile(dir,".taller-",".tmp");try{NbtIo.writeCompressed(data,tmp);Files.move(tmp,target);return target;}finally{Files.deleteIfExists(tmp);}
+    }
+    private WorkshopFiles(){}
+}

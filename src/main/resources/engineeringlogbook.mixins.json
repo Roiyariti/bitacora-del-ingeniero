@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.engineeringlogbook.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LecternDataMixin"
+  ],
+  "client": [
+    "client.ItemRendererMixin",
+    "client.LecternRendererMixin",
+    "client.FontAccessor",
+    "client.WorkshopAnimationMixin",
+    "client.WorkshopSpeedMixin",
+    "client.WorkshopFlywheelMixin",
+    "client.WorkshopPhaseMixin",
+    "client.WorkshopBearingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
