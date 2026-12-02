@@ -19,7 +19,7 @@ public final class BookData {
  public static List<Project> plans(ItemStack s){return new ArrayList<>(scan(s).valid());}
  private static List<net.minecraft.nbt.Tag> brokenTags(ItemStack s){CompoundTag t=tag(s);List<net.minecraft.nbt.Tag> out=new ArrayList<>();for(int i=0;i<MAX;i++){String key="plan"+i;var raw=t.get(key);if(raw==null)continue;if(!(raw instanceof net.minecraft.nbt.StringTag)){out.add(raw.copy());continue;}String json=t.getString(key);if(json.isEmpty())continue;try{decode(json);}catch(RuntimeException e){out.add(raw.copy());}}return out;}
  public static int damaged(ItemStack s){return brokenTags(s).size();}
- public static String encode(Project p){JsonObject obj=GSON.toJsonTree(p).getAsJsonObject();if(p.projectId==null||p.projectId.isBlank())obj.remove("projectId");String json=GSON.toJson(obj);if(json.length()>MAX_PLAN)throw new IllegalArgumentException("Plano demasiado grande");return json;}
+ public static String encode(Project p){JsonObject obj=GSON.toJsonTree(p).getAsJsonObject();if(p.projectId==null||p.projectId.isBlank())obj.remove("projectId");if(p.goal==null||p.goal==io.github.engineeringlogbook.core.Planner.Goal.BALANCED)obj.remove("goal");String json=GSON.toJson(obj);if(json.length()>MAX_PLAN)throw new IllegalArgumentException("Plano demasiado grande");return json;}
  public static Project decode(String json){
   if(json==null||json.length()>MAX_PLAN)throw new IllegalArgumentException("Tamaño inválido");
   Project p=GSON.fromJson(json,Project.class);if(p==null||p.target==null||p.target.isBlank()||p.target.length()>256||p.name==null||p.name.length()>64||p.amount<1||p.amount>1_000_000_000L||p.minutes<1||p.minutes>1440||p.rpm<1||p.rpm>256)throw new IllegalArgumentException("Plano inválido");
@@ -28,6 +28,7 @@ public final class BookData {
   if(p.external.size()>512||p.done.size()>512||p.external.contains(null)||p.done.contains(null))throw new IllegalArgumentException("Lista inválida");
   for(int rpm:p.speeds.values())if(rpm<1||rpm>256)throw new IllegalArgumentException("RPM inválida");
   for(int[] xy:p.positions.values())if(xy.length!=2||Math.abs((long)xy[0])>100000||Math.abs((long)xy[1])>100000)throw new IllegalArgumentException("Posición inválida");
+  if(p.goal==null)p.goal=io.github.engineeringlogbook.core.Planner.Goal.BALANCED;
   if(p.projectId==null)p.projectId="";if(!p.projectId.isBlank())UUID.fromString(p.projectId);
   encode(p); // validate normalized representation before exposing it through network
   return p;

@@ -1,12 +1,14 @@
 modLoader="javafml"
 loaderVersion="[4,)"
 license="All Rights Reserved"
+issueTrackerURL="https://github.com/Roiyariti/bitacora-del-ingeniero/issues"
 [[mods]]
 modId="engineeringlogbook"
-version="0.6.0"
+version="0.7.0"
 displayName="Bitácora del Ingeniero"
 logoFile="logo.png"
-description='''Plan, design and test Create machinery in a virtual engineering workshop. Interactive production trees, material requirements, kinetic network and stress estimates, assisted windmill assembly, blueprint export, and optional EMI integration. Includes English, Spanish and Portuguese localization. Experimental alpha.'''
+displayURL="https://github.com/Roiyariti/bitacora-del-ingeniero"
+description='''Plan, design and test Create machinery in a virtual engineering workshop. Interactive production trees, material requirements, kinetic network and stress estimates, assisted windmill assembly, blueprint import and export, intelligent recipe selection, alternative process comparison, and optional EMI integration with local preview fallback. Includes a searchable schematic library with recoverable trash, inventory-aware planning, material comparisons and an experimental sequential batch laboratory. Includes English, Spanish and Portuguese localization. Experimental alpha; no physical item transport simulation.'''
 [[dependencies.engineeringlogbook]]
 modId="neoforge"
 type="required"

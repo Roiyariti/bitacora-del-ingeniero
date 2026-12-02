@@ -1,6 +1,7 @@
 package io.github.engineeringlogbook.client;
 
 import io.github.engineeringlogbook.core.WorkshopDesign;
+import io.github.engineeringlogbook.UiText;
 import io.github.engineeringlogbook.core.WorkshopDesign.Cell;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.nbt.*;
@@ -61,6 +62,53 @@ final class WorkshopFiles {
         Map<Cell,Integer> motors=new HashMap<>();ListTag ms=t.getList("LogbookMotors",Tag.TAG_COMPOUND);if(ms.size()>WorkshopDesign.LIMIT)throw new IOException("Demasiados motores");for(int i=0;i<ms.size();i++){CompoundTag m=ms.getCompound(i);Cell pos=readCell(m.getList("pos",Tag.TAG_INT));int rpm=m.getInt("rpm");if(result.containsKey(pos)&&WorkshopMechanics.configurable(result.get(pos))&&rpm>=-256&&rpm<=256)motors.put(pos,rpm);}
         ListTag cam=t.getList("LogbookCamera",Tag.TAG_DOUBLE);double[] camera=new double[cam.size()==6?6:0];for(int i=0;i<camera.length;i++)camera[i]=cam.getDouble(i);
         return new Saved(result,links,motors,t.getString("LogbookName"),camera);
+    }
+    record NativeImport(Saved saved,io.github.engineeringlogbook.core.SchematicImport.Dimensions dimensions,int blockData,int entities,int skippedLinks,int palettes,int version){}
+    /** Reads a native Create/vanilla structure without writing it or instantiating its entities. */
+    static NativeImport readNative(Path path)throws IOException{
+        if(!Files.isRegularFile(path,LinkOption.NOFOLLOW_LINKS)||Files.size(path)>8*1024*1024)throw new IOException(UiText.t("Archivo NBT no válido o demasiado grande"));
+        CompoundTag t=NbtIo.readCompressed(path,NbtAccounter.create(32L*1024*1024));
+        ListTag size=t.getList("size",Tag.TAG_INT);
+        if(size.size()!=3)throw new IOException(UiText.t("Dimensiones NBT inválidas"));
+        io.github.engineeringlogbook.core.SchematicImport.Dimensions dims;
+        try{dims=new io.github.engineeringlogbook.core.SchematicImport.Dimensions(size.getInt(0),size.getInt(1),size.getInt(2));}catch(IllegalArgumentException e){throw new IOException(UiText.t("El esquema supera el espacio del taller: 32³"));}
+        int version=t.getInt("DataVersion");if(version>3955)throw new IOException(UiText.t("Esquema de una versión posterior de Minecraft"));
+        ListTag pal=t.getList("palette",Tag.TAG_COMPOUND), blocks=t.getList("blocks",Tag.TAG_COMPOUND);
+        ListTag variants=t.getList("palettes",Tag.TAG_LIST);if(pal.isEmpty()&&!variants.isEmpty())pal=variants.getList(0);
+        if(pal.isEmpty()||pal.size()>32768||!t.contains("blocks",Tag.TAG_LIST)||blocks.isEmpty()||blocks.size()>dims.volume())throw new IOException(UiText.t("Paleta o tamaño inválido"));
+        List<BlockState> states=new ArrayList<>();for(int i=0;i<pal.size();i++){CompoundTag entry=pal.getCompound(i);states.add(io.github.engineeringlogbook.core.SchematicImport.empty(entry.getString("Name"))?null:decodeState(entry));}
+        Map<Cell,BlockState> result=new LinkedHashMap<>();Map<Cell,CompoundTag> data=new LinkedHashMap<>();Set<Cell> visited=new HashSet<>();
+        for(int i=0;i<blocks.size();i++){
+            CompoundTag v=blocks.getCompound(i);if(!v.contains("state",Tag.TAG_INT))throw new IOException(UiText.t("Bloque inválido"));
+            ListTag pos=v.getList("pos",Tag.TAG_INT);Cell cell=readCell(pos);int id=v.getInt("state");
+            if(!dims.contains(cell)||id<0||id>=states.size()||!visited.add(cell))throw new IOException(UiText.t("Bloque inválido"));
+            BlockState state=states.get(id);if(state==null)continue;result.put(cell,state);
+            if(v.contains("nbt",Tag.TAG_COMPOUND))data.put(cell,v.getCompound("nbt"));
+        }
+        // A large wheel occupies eight auxiliary blocks in native structures; the editor stores its center only.
+        Map<Cell,BlockState> expected=new LinkedHashMap<>();for(var e:result.entrySet())if(WorkshopMechanics.id(e.getValue()).equals("create:large_water_wheel"))expected.put(e.getKey(),e.getValue());
+        appendWheelStructures(expected);
+        for(var e:List.copyOf(result.entrySet()))if(WorkshopMechanics.id(e.getValue()).equals("create:water_wheel_structure")){
+            if(!expected.containsKey(e.getKey()))throw new IOException(UiText.t("Estructura de rueda hidráulica incompleta"));result.remove(e.getKey());
+        }
+        for(var e:expected.entrySet())if(WorkshopMechanics.id(e.getValue()).equals("create:water_wheel_structure")&&result.containsKey(e.getKey()))throw new IOException(UiText.t("Estructura de rueda hidráulica incompleta"));
+        if(result.isEmpty()||result.size()>WorkshopDesign.LIMIT)throw new IOException(UiText.t("Esquema vacío o supera el límite de bloques"));
+        Map<Cell,Integer> motors=new HashMap<>();Set<WorkshopDesign.Link> links=new LinkedHashSet<>();int skipped=0;
+        for(var e:data.entrySet()){
+            Cell p=e.getKey();BlockState state=result.get(p);if(state==null)continue;CompoundTag nbt=e.getValue();
+            if(Set.of("create:creative_motor","create:rotation_speed_controller").contains(WorkshopMechanics.id(state))&&nbt.contains("ScrollValue",Tag.TAG_INT)){
+                int rpm=nbt.getInt("ScrollValue");if(rpm>=-256&&rpm<=256)motors.put(p,rpm);
+            }
+            if(WorkshopMechanics.conveyor(state)&&nbt.contains("Connections",Tag.TAG_LIST)){
+                ListTag offsets=(ListTag)nbt.get("Connections");for(Tag offset:offsets){int[] a=null;if(offset instanceof IntArrayTag array)a=array.getAsIntArray();else if(offset instanceof ListTag list&&list.size()==3&&list.getElementType()==Tag.TAG_INT)a=new int[]{list.getInt(0),list.getInt(1),list.getInt(2)};
+                    Cell q=a!=null&&a.length==3?io.github.engineeringlogbook.core.SchematicImport.relative(p,a[0],a[1],a[2]):null;
+                    if(q==null||q.equals(p)||!WorkshopMechanics.conveyor(result.get(q))){skipped++;continue;}
+                    links.add(new WorkshopDesign.Link(p,q));if(links.size()>WorkshopDesign.LIMIT*2)throw new IOException(UiText.t("Demasiados enlaces"));
+                }
+            }
+        }
+        String name=path.getFileName().toString();name=name.substring(0,name.length()-4);name=name.substring(0,Math.min(64,name.length()));
+        return new NativeImport(new Saved(result,links,motors,name,new double[0]),dims,data.size(),t.getList("entities",Tag.TAG_COMPOUND).size(),skipped,Math.max(1,variants.size()),version);
     }
     private static Cell readCell(ListTag tag)throws IOException{if(tag.size()!=3)throw new IOException("Posición inválida");Cell p=new Cell(tag.getInt(0),tag.getInt(1),tag.getInt(2));if(!p.valid())throw new IOException("Posición fuera del taller");return p;}
     private static BlockState decodeState(CompoundTag t)throws IOException{

@@ -24,6 +24,8 @@ final class RecipeCatalog {
     final Map<String,ItemStack> icons=new HashMap<>();
     final Map<String,Fluid> fluids=new HashMap<>();
     final Map<String,String> labels=new HashMap<>();
+    final Map<String,String> viewCategories=new HashMap<>();
+    final Set<String> deterministicViews=new HashSet<>();
     int scanned, skipped, stochastic, unsupported, stressFallbacks,syntheticAdded,syntheticRejected;
     private static final Map<String,Profile> PROFILES=Map.ofEntries(
         Map.entry("crushing",new Profile("Trituradoras","crushing_wheel",160,8,true,1)),
@@ -100,6 +102,7 @@ final class RecipeCatalog {
         ResourceLocation type=BuiltInRegistries.RECIPE_TYPE.getKey(recipe.getType());
         if(type==null){unsupported++;return;}
         String path=type.getPath();boolean create=type.getNamespace().equals("create");
+        if(create)viewCategories.put(holder.id().toString(),"create:"+switch(path){case "compacting"->"packing";case "cutting"->"sawing";case "filling"->"spout_filling";case "emptying"->"draining";case "splashing"->"fan_washing";case "haunting"->"fan_haunting";default->path;});
         if(!create && recipe.isSpecial()){unsupported++;return;}
         Profile profile;
         if(create){profile=PROFILES.get(path);if(profile==null){unsupported++;return;}}
@@ -117,14 +120,14 @@ final class RecipeCatalog {
             inputs.add(new Planner.Input(options,1));
         }
         double ticks=profile.ticks;String note=create?UiText.t("Tiempo aproximado; depende de la máquina y transporte."):"";
-        List<Output> outputs=new ArrayList<>();
+        List<Output> outputs=new ArrayList<>();boolean random=false;
         if(create){
             for(Object f:iter(call(recipe,"getFluidIngredients"))){if(!(f instanceof SizedFluidIngredient fluid)){skipped++;return;}
                 List<String> options=Arrays.stream(fluid.getFluids()).filter(s->!s.isEmpty()).map(this::fluidKey).distinct().sorted().toList();
                 if(options.isEmpty()){skipped++;return;}inputs.add(new Planner.Input(options,fluid.amount()));}
             for(Object result:iter(call(recipe,"getRollableResults"))){
                 ItemStack stack=(ItemStack)call(result,"getStack");double chance=((Number)call(result,"getChance")).doubleValue();
-                if(stack.isEmpty())continue;if(chance<0.999999){stochastic++;catalog.addExpected(itemKey(stack),holder.id().toString(),profile.label,stack.getCount()*chance);note+=UiText.t(" Salida aleatoria: ")+itemKey(stack)+" ("+String.format(Locale.ROOT,"%.2f",stack.getCount()*chance)+UiText.t(" esperadas/op; no garantizadas).");continue;}outputs.add(new Output(itemKey(stack),stack.getCount()));
+                if(stack.isEmpty())continue;if(chance<0.999999){random=true;stochastic++;catalog.addExpected(itemKey(stack),holder.id().toString(),profile.label,stack.getCount()*chance);note+=UiText.t(" Salida aleatoria: ")+itemKey(stack)+" ("+String.format(Locale.ROOT,"%.2f",stack.getCount()*chance)+UiText.t(" esperadas/op; no garantizadas).");continue;}outputs.add(new Output(itemKey(stack),stack.getCount()));
             }
             for(Object f:iter(call(recipe,"getFluidResults")))if(f instanceof FluidStack fluid&&!fluid.isEmpty())outputs.add(new Output(fluidKey(fluid),fluid.getAmount()));
             int duration=((Number)call(recipe,"getProcessingDuration")).intValue();
@@ -136,6 +139,7 @@ final class RecipeCatalog {
             if(recipe instanceof CraftingRecipe)note=UiText.t("No descuenta recipientes devueltos o herramientas reutilizables.");
         }
         if(inputs.isEmpty()||outputs.isEmpty()){unsupported++;return;}
+        if(!random&&create&&!CONSUMPTION_UNCERTAIN.contains(path)&&outputs.size()==1)deterministicViews.add(holder.id().toString());
         Map<String,Long> yields=new LinkedHashMap<>();for(Output out:outputs)yields.merge(out.key,out.amount,Long::sum);
         double su=profile.kinetic?stress(profile):0;
         if(path.equals("crushing") && create){su*=2;note+=UiText.t(" Una estación incluye dos ruedas trituradoras.");}
@@ -163,6 +167,7 @@ final class RecipeCatalog {
     private static Iterable<?> iter(Object obj){if(obj instanceof Iterable<?> it)return it;throw new IllegalArgumentException("Not a list");}
     /** Open the exact selected recipe when its public EMI ID or backing recipe matches. */
     String emiMethod(Planner.Node node){
+        if(node==null)return UiText.t("EMI no disponible");
         if(node.method==null)return emi(node.material)?"":UiText.t("EMI no disponible");
         try{
             Class<?> api=Class.forName("dev.emi.emi.api.EmiApi");

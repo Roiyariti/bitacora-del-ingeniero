@@ -6,6 +6,20 @@
 
 An independent engineering toolkit for Create, combining industrial production planning with a virtual 3D workshop.
 
+## What's new in 0.7.0
+
+- Professional schematic library with search, sorting and duplication.
+- Recoverable trash for schematic management.
+- Inventory-aware production planning.
+- Guaranteed byproducts and expected-yield reports.
+- Experimental sequential batch production simulator.
+- Workshop material and equipment comparison.
+- Create schematic import and export.
+- Improved EMI recipe previews and alternative processes.
+
+[Full changelog](CHANGELOG-0.7.0-en.md) |
+[Documentation](docs/Manual-0.7.0.md)
+
 ## Features
 - Interactive production trees, material and equipment requirements, and estimated production rates.
 - Optional EMI recipe integration.
@@ -33,7 +47,7 @@ python3 tools/test-models.py
 python3 tools/test-localization.py
 ```
 
-Output: `build/libs/bitacora-del-ingeniero-neoforge-1.21.1-0.6.0.jar`.
+Output: `build/libs/bitacora-del-ingeniero-neoforge-1.21.1-0.7.0.jar`.
 
 ## Status and support
 Experimental alpha. Mechanical simulation is an approximation, not a full Create world simulation. Some add-ons, rendering paths and multiplayer interactions require additional testing. Report bugs through the project issue tracker with game/mod versions and a redacted log.

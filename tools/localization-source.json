@@ -4138,5 +4138,410 @@
     "es_es": "Individual",
     "en_us": "Single",
     "pt_br": "Individual"
+  },
+  "engineeringlogbook.ui.1bb06710": {
+    "es_es": "Planificación inteligente",
+    "en_us": "Intelligent planning",
+    "pt_br": "Planejamento inteligente"
+  },
+  "engineeringlogbook.ui.5e99629f": {
+    "es_es": "Equilibrado",
+    "en_us": "Balanced",
+    "pt_br": "Equilibrado"
+  },
+  "engineeringlogbook.ui.c07f81db": {
+    "es_es": "Menos materiales",
+    "en_us": "Fewer materials",
+    "pt_br": "Menos materiais"
+  },
+  "engineeringlogbook.ui.03dfc5e1": {
+    "es_es": "Menos trabajo",
+    "en_us": "Less processing time",
+    "pt_br": "Menos tempo de processamento"
+  },
+  "engineeringlogbook.ui.49b71a1c": {
+    "es_es": "Menos estrés",
+    "en_us": "Less stress",
+    "pt_br": "Menos estresse"
+  },
+  "engineeringlogbook.ui.ad216695": {
+    "es_es": "Menos máquinas",
+    "en_us": "Fewer machines",
+    "pt_br": "Menos máquinas"
+  },
+  "engineeringlogbook.ui.8f2e9862": {
+    "es_es": "Comparar recetas",
+    "en_us": "Compare recipes",
+    "pt_br": "Comparar receitas"
+  },
+  "engineeringlogbook.ui.5f42fec8": {
+    "es_es": "Estimaciones del plano completo",
+    "en_us": "Whole-plan estimates",
+    "pt_br": "Estimativas do projeto completo"
+  },
+  "engineeringlogbook.ui.9261b044": {
+    "es_es": "Automático",
+    "en_us": "Automatic",
+    "pt_br": "Automático"
+  },
+  "engineeringlogbook.ui.7bdfc692": {
+    "es_es": "Elegir",
+    "en_us": "Choose",
+    "pt_br": "Escolher"
+  },
+  "engineeringlogbook.ui.9d14044a": {
+    "es_es": "objetos",
+    "en_us": "items",
+    "pt_br": "itens"
+  },
+  "engineeringlogbook.ui.80afef4f": {
+    "es_es": "máquinas",
+    "en_us": "machines",
+    "pt_br": "máquinas"
+  },
+  "engineeringlogbook.ui.9e2b220a": {
+    "es_es": "Alternativas",
+    "en_us": "Alternatives",
+    "pt_br": "Alternativas"
+  },
+  "engineeringlogbook.ui.40398934": {
+    "es_es": "Procesos alternativos",
+    "en_us": "Alternative processes",
+    "pt_br": "Processos alternativos"
+  },
+  "engineeringlogbook.ui.94018ffb": {
+    "es_es": "Usar este proceso",
+    "en_us": "Use this process",
+    "pt_br": "Usar este processo"
+  },
+  "engineeringlogbook.ui.0470c103": {
+    "es_es": "Proceso actual",
+    "en_us": "Current process",
+    "pt_br": "Processo atual"
+  },
+  "engineeringlogbook.ui.69d555dd": {
+    "es_es": "Plano completo",
+    "en_us": "Entire plan",
+    "pt_br": "Projeto completo"
+  },
+  "engineeringlogbook.ui.ec0aa5af": {
+    "es_es": "Requiere bloques infestados",
+    "en_us": "Requires infested blocks",
+    "pt_br": "Requer blocos infestados"
+  },
+  "engineeringlogbook.ui.eacf07af": {
+    "es_es": "Revisar dependencias",
+    "en_us": "Review dependencies",
+    "pt_br": "Revisar dependências"
+  },
+  "engineeringlogbook.ui.3f41afd2": {
+    "es_es": "Fresado",
+    "en_us": "Milling",
+    "pt_br": "Moagem"
+  },
+  "engineeringlogbook.ui.91ab3322": {
+    "es_es": "Receta",
+    "en_us": "Recipe",
+    "pt_br": "Receita"
+  },
+  "engineeringlogbook.ui.03ec179b": {
+    "es_es": "Datos",
+    "en_us": "Stats",
+    "pt_br": "Dados"
+  },
+  "engineeringlogbook.ui.26c2aeab": {
+    "es_es": "Archivo NBT no válido o demasiado grande",
+    "en_us": "Invalid or oversized NBT file",
+    "pt_br": "Arquivo NBT inválido ou grande demais"
+  },
+  "engineeringlogbook.ui.d8b5ce3d": {
+    "es_es": "Dimensiones NBT inválidas",
+    "en_us": "Invalid NBT dimensions",
+    "pt_br": "Dimensões NBT inválidas"
+  },
+  "engineeringlogbook.ui.015011d8": {
+    "es_es": "El esquema supera el espacio del taller: 32³",
+    "en_us": "Schematic exceeds workshop space: 32³",
+    "pt_br": "O esquema excede o espaço da oficina: 32³"
+  },
+  "engineeringlogbook.ui.8cabc939": {
+    "es_es": "Esquema de una versión posterior de Minecraft",
+    "en_us": "Schematic from a newer Minecraft version",
+    "pt_br": "Esquema de uma versão mais recente do Minecraft"
+  },
+  "engineeringlogbook.ui.cdc60e72": {
+    "es_es": "Estructura de rueda hidráulica incompleta",
+    "en_us": "Incomplete water wheel structure",
+    "pt_br": "Estrutura da roda d’água incompleta"
+  },
+  "engineeringlogbook.ui.bce8d61b": {
+    "es_es": "Esquema vacío o supera el límite de bloques",
+    "en_us": "Empty schematic or block limit exceeded",
+    "pt_br": "Esquema vazio ou acima do limite de blocos"
+  },
+  "engineeringlogbook.ui.7f66f391": {
+    "es_es": "BIBLIOTECA DE ESQUEMAS",
+    "en_us": "SCHEMATIC LIBRARY",
+    "pt_br": "BIBLIOTECA DE ESQUEMAS"
+  },
+  "engineeringlogbook.ui.77645539": {
+    "es_es": "Locales",
+    "en_us": "Local",
+    "pt_br": "Locais"
+  },
+  "engineeringlogbook.ui.ed4d960b": {
+    "es_es": "No hay esquemas NBT",
+    "en_us": "No NBT schematics",
+    "pt_br": "Nenhum esquema NBT"
+  },
+  "engineeringlogbook.ui.64218b8f": {
+    "es_es": "RPM guardadas: ",
+    "en_us": "Saved RPM: ",
+    "pt_br": "RPM salvas: "
+  },
+  "engineeringlogbook.ui.957cfdf9": {
+    "es_es": "Enlaces: ",
+    "en_us": "Links: ",
+    "pt_br": "Conexões: "
+  },
+  "engineeringlogbook.ui.08a4a44c": {
+    "es_es": "NBT / entidades: ",
+    "en_us": "NBT / entities: ",
+    "pt_br": "NBT / entidades: "
+  },
+  "engineeringlogbook.ui.b85492c2": {
+    "es_es": "Solo geometría y ajustes admitidos",
+    "en_us": "Geometry and supported settings only",
+    "pt_br": "Somente geometria e ajustes compatíveis"
+  },
+  "engineeringlogbook.ui.01bb7fb2": {
+    "es_es": "Importar copia",
+    "en_us": "Import copy",
+    "pt_br": "Importar cópia"
+  },
+  "engineeringlogbook.ui.d897a7a5": {
+    "es_es": "Revisa los datos y confirma la importación.",
+    "en_us": "Review the details and confirm import.",
+    "pt_br": "Revise os dados e confirme a importação."
+  },
+  "engineeringlogbook.ui.7018771b": {
+    "es_es": "Algunos enlaces o variantes no se importan.",
+    "en_us": "Some links or variants are not imported.",
+    "pt_br": "Algumas conexões ou variantes não são importadas."
+  },
+  "engineeringlogbook.ui.1826aaff": {
+    "es_es": "Esquema importado como copia editable · Guarda para conservarlo.",
+    "en_us": "Schematic imported as an editable copy · Save to keep it.",
+    "pt_br": "Esquema importado como cópia editável · Salve para conservar."
+  },
+  "engineeringlogbook.ui.b61dd637": {
+    "es_es": "Selecciona un esquema de Create.",
+    "en_us": "Choose a Create schematic.",
+    "pt_br": "Selecione um esquema do Create."
+  },
+  "engineeringlogbook.ui.ed19785d": {
+    "es_es": "Vista propia · no EMI",
+    "en_us": "Local preview · not EMI",
+    "pt_br": "Vista local · não EMI"
+  },
+  "engineeringlogbook.ui.a5013007": {
+    "es_es": "Coproductos",
+    "en_us": "By-products",
+    "pt_br": "Coprodutos"
+  },
+  "engineeringlogbook.ui.82430d7b": {
+    "es_es": "Buscar esquema",
+    "en_us": "Search schematic",
+    "pt_br": "Buscar esquema"
+  },
+  "engineeringlogbook.ui.b20fda08": {
+    "es_es": "Confirma para mover el esquema a la papelera",
+    "en_us": "Confirm to move schematic to trash",
+    "pt_br": "Confirme para mover o esquema à lixeira"
+  },
+  "engineeringlogbook.ui.456dda7d": {
+    "es_es": "Confirmar papelera",
+    "en_us": "Confirm trash",
+    "pt_br": "Confirmar lixeira"
+  },
+  "engineeringlogbook.ui.eb59d62c": {
+    "es_es": "Copia creada",
+    "en_us": "Copy created",
+    "pt_br": "Cópia criada"
+  },
+  "engineeringlogbook.ui.78ca8d1c": {
+    "es_es": "Create",
+    "en_us": "Create",
+    "pt_br": "Create"
+  },
+  "engineeringlogbook.ui.8a4aeab8": {
+    "es_es": "Duplicar",
+    "en_us": "Duplicate",
+    "pt_br": "Duplicar"
+  },
+  "engineeringlogbook.ui.08c0a3b6": {
+    "es_es": "Esquema enviado a papelera",
+    "en_us": "Schematic moved to trash",
+    "pt_br": "Esquema movido à lixeira"
+  },
+  "engineeringlogbook.ui.a1d5c7bb": {
+    "es_es": "Esquema restaurado",
+    "en_us": "Schematic restored",
+    "pt_br": "Esquema restaurado"
+  },
+  "engineeringlogbook.ui.69a3c9cc": {
+    "es_es": "Mover a papelera",
+    "en_us": "Move to trash",
+    "pt_br": "Mover à lixeira"
+  },
+  "engineeringlogbook.ui.8b693be9": {
+    "es_es": "Nombre",
+    "en_us": "Name",
+    "pt_br": "Nome"
+  },
+  "engineeringlogbook.ui.467b262e": {
+    "es_es": "Papelera",
+    "en_us": "Trash",
+    "pt_br": "Lixeira"
+  },
+  "engineeringlogbook.ui.a7bb0c80": {
+    "es_es": "Recientes",
+    "en_us": "Recent",
+    "pt_br": "Recentes"
+  },
+  "engineeringlogbook.ui.08aed7fb": {
+    "es_es": "Restaurar",
+    "en_us": "Restore",
+    "pt_br": "Restaurar"
+  },
+  "engineeringlogbook.ui.ce790c6c": {
+    "es_es": "Selecciona un esquema para administrar",
+    "en_us": "Select a schematic to manage",
+    "pt_br": "Selecione um esquema para gerenciar"
+  },
+  "engineeringlogbook.ui.a4200721": {
+    "es_es": "Ampliación",
+    "en_us": "Expansion",
+    "pt_br": "Ampliação"
+  },
+  "engineeringlogbook.ui.7eb791f3": {
+    "es_es": "Comparador industrial",
+    "en_us": "Industrial comparison",
+    "pt_br": "Comparador industrial"
+  },
+  "engineeringlogbook.ui.5723107a": {
+    "es_es": "Equipo colocado / requerido / faltante",
+    "en_us": "Equipment placed / required / missing",
+    "pt_br": "Equipamento colocado / necessário / faltante"
+  },
+  "engineeringlogbook.ui.8c783189": {
+    "es_es": "Materiales añadidos y retirados desde la carga",
+    "en_us": "Materials added and removed since loading",
+    "pt_br": "Materiais adicionados e removidos desde a carga"
+  },
+  "engineeringlogbook.ui.0274f15d": {
+    "es_es": "+10 s",
+    "en_us": "+10 s",
+    "pt_br": "+10 s"
+  },
+  "engineeringlogbook.ui.3a69ab7c": {
+    "es_es": "Etapas terminadas: ",
+    "en_us": "Stages finished: ",
+    "pt_br": "Etapas concluídas: "
+  },
+  "engineeringlogbook.ui.0b4f9abf": {
+    "es_es": "Falta suministro: ",
+    "en_us": "Missing supply: ",
+    "pt_br": "Falta suprimento: "
+  },
+  "engineeringlogbook.ui.53fc41b4": {
+    "es_es": "Garantizados y rendimientos esperados (no garantizados)",
+    "en_us": "Guaranteed and expected yields (not guaranteed)",
+    "pt_br": "Rendimentos garantidos e esperados (não garantidos)"
+  },
+  "engineeringlogbook.ui.e13e8f91": {
+    "es_es": "Inventario",
+    "en_us": "Inventory",
+    "pt_br": "Inventário"
+  },
+  "engineeringlogbook.ui.0b8d4fec": {
+    "es_es": "Inventario principal por tipo de objeto; sin cofres ni fluidos",
+    "en_us": "Main inventory by item type; no chests or fluids",
+    "pt_br": "Inventário principal por tipo de item; sem baús ou fluidos"
+  },
+  "engineeringlogbook.ui.a2b5de0d": {
+    "es_es": "Laboratorio industrial",
+    "en_us": "Industrial laboratory",
+    "pt_br": "Laboratório industrial"
+  },
+  "engineeringlogbook.ui.26e4f1cf": {
+    "es_es": "Los materiales virtuales no modifican el mundo",
+    "en_us": "Virtual materials do not modify the world",
+    "pt_br": "Materiais virtuais não modificam o mundo"
+  },
+  "engineeringlogbook.ui.7a387718": {
+    "es_es": "Los resultados aleatorios no se suman al inventario",
+    "en_us": "Random outputs are not added to inventory",
+    "pt_br": "Resultados aleatórios não entram no inventário"
+  },
+  "engineeringlogbook.ui.a6c2e121": {
+    "es_es": "Necesario / inventario / faltante",
+    "en_us": "Required / inventory / missing",
+    "pt_br": "Necessário / inventário / faltante"
+  },
+  "engineeringlogbook.ui.29cb57d4": {
+    "es_es": "Simulación",
+    "en_us": "Simulation",
+    "pt_br": "Simulação"
+  },
+  "engineeringlogbook.ui.b571b489": {
+    "es_es": "Simulación en marcha",
+    "en_us": "Simulation running",
+    "pt_br": "Simulação em execução"
+  },
+  "engineeringlogbook.ui.063c5da3": {
+    "es_es": "Simulación pausada",
+    "en_us": "Simulation paused",
+    "pt_br": "Simulação pausada"
+  },
+  "engineeringlogbook.ui.def19db6": {
+    "es_es": "Simulación secuencial de lotes · sin física",
+    "en_us": "Sequential batch simulation · no physics",
+    "pt_br": "Simulação sequencial de lotes · sem física"
+  },
+  "engineeringlogbook.ui.b0b77f21": {
+    "es_es": "Simulación terminada",
+    "en_us": "Simulation completed",
+    "pt_br": "Simulação concluída"
+  },
+  "engineeringlogbook.ui.76d0a5a2": {
+    "es_es": "Suministro virtual",
+    "en_us": "Virtual supply",
+    "pt_br": "Suprimento virtual"
+  },
+  "engineeringlogbook.ui.d48bd36a": {
+    "es_es": "Recursos",
+    "en_us": "Resources",
+    "pt_br": "Recursos"
+  },
+  "engineeringlogbook.ui.fad2b958": {
+    "es_es": "Optimizar inventario",
+    "en_us": "Optimize by inventory",
+    "pt_br": "Otimizar por inventário"
+  },
+  "engineeringlogbook.ui.cd126f53": {
+    "es_es": "Desactivar inventario",
+    "en_us": "Disable inventory optimization",
+    "pt_br": "Desativar otimização por inventário"
+  },
+  "engineeringlogbook.ui.3dbb13f5": {
+    "es_es": "Optimización por inventario desactivada",
+    "en_us": "Inventory optimization disabled",
+    "pt_br": "Otimização por inventário desativada"
+  },
+  "engineeringlogbook.ui.b8ebd9f3": {
+    "es_es": "Optimización por inventario activa en esta sesión",
+    "en_us": "Inventory optimization active for this session",
+    "pt_br": "Otimização por inventário ativa nesta sessão"
   }
 }

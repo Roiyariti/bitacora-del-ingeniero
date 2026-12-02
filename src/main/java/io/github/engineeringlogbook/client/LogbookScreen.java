@@ -26,6 +26,9 @@ final class LogbookScreen extends Screen {
     private int inventorySlot=-1;
     private final BookTransition transition=new BookTransition(false);
     void turnPage(){transition.page();}
+    boolean inventoryAware(){return !project.inventory.isEmpty();}
+    void applyInventory(Map<String,Long> inventory){project.inventory=project.inventory.isEmpty()?Map.copyOf(inventory):Map.of();rebuild(false);message=UiText.t(project.inventory.isEmpty()?"Optimización por inventario desactivada":"Optimización por inventario activa en esta sesión");}
+    private void resourceLab(){if(readOnly||pendingAction!=-1)return;readFields();rebuild(false);minecraft.setScreen(new ResourceLabScreen(this,recipes,result,project.target,project.amount));}
     private void openWorkshop(){if(pendingAction!=-1){message=UiText.t("Espera a que termine la operación del libro");return;}readFields();rebuild(false);if(workshop==null)workshop=new WorkshopScreen(this);if(!project.target.isBlank()&&project.projectId.isBlank())project.projectId=(saved>=0?UUID.nameUUIDFromBytes((baseline.isBlank()?project.name+"|"+project.target:baseline).getBytes(java.nio.charset.StandardCharsets.UTF_8)):UUID.randomUUID()).toString();if(!workshop.bind(project.target.isBlank()?"standalone":project.projectId,project.target.isBlank()?Map.of():planSummary.equipment())){message=UiText.t("No se pudo guardar el borrador del taller anterior");return;}workshop.enter();minecraft.setScreen(workshop);}
     private boolean indexOpen=true,detailsOpen=true,toolsOpen=true;
     private boolean relayout;
@@ -78,7 +81,12 @@ final class LogbookScreen extends Screen {
     private final EmiRecipePreview emiPreview=new EmiRecipePreview();
     private float renderDelta;
     private int nodeMode(Node n){return n.method==null?0:nodeModes.getOrDefault(n.key,viewMode);}
-    private int cardHeight(Node n){return switch(nodeMode(n)){case 0->88;case 2->317;default->274;};}
+    private int alternativeCount(Node n){return n.key.startsWith("external|")?0:recipes.catalog.forItem(n.material).size();}
+    private boolean alternativeButton(Node n){return !readOnly&&alternativeCount(n)>0;}
+    private int cardHeight(Node n){return (switch(nodeMode(n)){case 0->88;case 2->317;default->274;})+(alternativeButton(n)?20:0);}
+    private void openAlternatives(Node n){if(!alternativeButton(n)||pendingAction!=-1)return;readFields();selected=n.key;detailOffset=0;
+        minecraft.setScreen(new AlternativeRecipesScreen(this,recipes,project,n.material,()->{rebuild(false);fit();}));}
+    private String alternativesLabel(Node n){return UiText.t("Alternativas")+" ("+alternativeCount(n)+")";}
     private void toggleProcess(Node n){
         int[] before=layout.get(n.key);if(before==null)return;
         double sx=gx(before[0]),sy=gy(before[1]);
@@ -201,7 +209,7 @@ final class LogbookScreen extends Screen {
         BookLayout geometry=BookLayout.of(width,height,readOnly,indexOpen,detailsOpen,toolsOpen);
         inset=geometry.inset();left=geometry.left();right=geometry.right();detailWidth=geometry.detailWidth();top=geometry.top();bottom=PlanSummary.bottom(height,geometry.bottom(),readOnly,toolsOpen);
         panelTabs();
-        if(!readOnly)button(width-inset-220,4,56,17,"Taller",this::openWorkshop);
+        if(!readOnly){button(width-inset-220,4,56,17,"Taller",this::openWorkshop);if(width-inset-278>inset+110)button(width-inset-278,4,56,17,"Recursos",this::resourceLab);}
         if(readOnly){initSheet(wasInitialized);return;}
         search=edit(inset,fieldY(),Math.max(20,left-inset-6),fieldH(),searchMemory,80);search.visible=indexOpen;search.active=indexOpen;search.setResponder(s->{targetOffset=0;sidebarOffset=0;filter();});
         int nameWidth=detailsOpen?detailWidth:Math.min(115,(right-left)/3);
@@ -215,7 +223,7 @@ final class LogbookScreen extends Screen {
         button(inset+tabWidth+3,tabY(),tabWidth,tabH(),"Planos",()->tab(1));}
         int bw=Math.max(20,((detailsOpen?right:nameX)-left-14)/3);
         button(left+5,tabY(),bw,tabH(),"Calcular",()->{readFields();rebuild(false);});
-        button(left+7+bw,tabY(),bw,tabH(),"Modo",()->{readFields();project.automatic=!project.automatic;rebuild(false);});
+        button(left+7+bw,tabY(),bw,tabH(),"Modo",this::planningOptions);
         button(left+9+2*bw,tabY(),bw,tabH(),"Encajar",this::fit);
         int sw=Math.max(20,(nameWidth-12)/2);
         button(nameX,tabY(),sw,tabH(),"Guardar",this::save);
@@ -282,6 +290,11 @@ final class LogbookScreen extends Screen {
     private void readFields(){if(readOnly)return;project.amount=number(amount.getValue(),project.amount,1_000_000_000);project.minutes=(int)number(minutes.getValue(),project.minutes,1440);project.rpm=(int)number(rpm.getValue(),project.rpm,256);project.name=name.getValue().isBlank()?UiText.t("Plano"):name.getValue();resetFields();}
     private void filter(){String q=search.getValue().toLowerCase(Locale.ROOT);matches=recipes.labels.keySet().stream().filter(k->(recipes.name(k)+" "+k).toLowerCase(Locale.ROOT).contains(q)).sorted(Comparator.comparing(recipes::name,String.CASE_INSENSITIVE_ORDER)).toList();}
     private void choose(String key){if(readOnly)return;readFields();project.target=key;collapsed.clear();selected=key;detailOffset=0;rebuild(true);}
+    private void planningOptions(){
+        if(readOnly||pendingAction!=-1)return;readFields();
+        String material=selected.isBlank()||!recipes.catalog.methods.containsKey(selected)?project.target:selected;
+        minecraft.setScreen(new PlanningOptionsScreen(this,recipes,project,material,()->{rebuild(false);fit();}));
+    }
     private void rebuild(boolean center){if(center){nodeModes.clear();emiPreview.clear();autoLayout=false;viewOffsets.clear();vertical=false;compactLayout=false;}result=Planner.calculate(recipes.catalog,project);planSummary=PlanSummary.of(result);equipmentOffset=materialsOffset=0;layout.clear();Map<String,int[]> fresh=GraphVisual.arrange(visibleNodes(),CARD_W,this::cardHeight,vertical,compactLayout);
         fresh.forEach((k,p)->layout.put(k,autoLayout?viewOffsets.getOrDefault(k,p):project.positions.getOrDefault(k,p)));
         if(!layout.containsKey(selected))selected=project.target;
@@ -313,7 +326,7 @@ final class LogbookScreen extends Screen {
         // Deliberately empty: no vanilla blur or translucent background here.
     }
     @Override public boolean isPauseScreen(){return false;}
-    @Override public boolean keyPressed(int key,int scan,int mods){if(key==66&&(mods&3)==3){try{var target=minecraft.gameDirectory.toPath().resolve("engineering-logbook").resolve("backups").resolve("book-"+UUID.randomUUID()+".snbt");io.github.engineeringlogbook.core.AtomicDraft.write(target,p->java.nio.file.Files.writeString(p,BookData.tag(held()).toString()));message=UiText.t("Copia íntegra del libro: ")+target.getFileName();}catch(Exception e){message=UiText.t("No se guardó la copia: ")+e.getMessage();}return true;}return super.keyPressed(key,scan,mods);}
+    @Override public boolean keyPressed(int key,int scan,int mods){if(key==76&&(mods&3)==3&&!readOnly){resourceLab();return true;}if(key==66&&(mods&3)==3){try{var target=minecraft.gameDirectory.toPath().resolve("engineering-logbook").resolve("backups").resolve("book-"+UUID.randomUUID()+".snbt");io.github.engineeringlogbook.core.AtomicDraft.write(target,p->java.nio.file.Files.writeString(p,BookData.tag(held()).toString()));message=UiText.t("Copia íntegra del libro: ")+target.getFileName();}catch(Exception e){message=UiText.t("No se guardó la copia: ")+e.getMessage();}return true;}return super.keyPressed(key,scan,mods);}
     @Override public void onClose(){if(!readOnly&&initialized&&amount!=null&&!canNavigate(-2))return;minecraft.setScreen(previous);}
     private void text(GuiGraphics g,String s,int x,int y,int color,int max){styledText(g,s,x,y,color,max,false,false);}
     private void box(GuiGraphics g,int x,int y,int w,int h,int color){if(w>0&&h>0)g.fill(x,y,x+w,y+h,color);}
@@ -329,7 +342,7 @@ final class LogbookScreen extends Screen {
         fieldLabel(g,amount,UiText.t("Cantidad"));fieldLabel(g,minutes,UiText.t("Minutos"));fieldLabel(g,rpm,"RPM");fieldLabel(g,name,UiText.t("Nombre del plano"));
         pagePanels(g);
         if(indexOpen&&bottom>top+17){iconRegion(inset-1,top+1,left-4,bottom-1,false);g.enableScissor(inset-1,top+1,left-4,bottom-1);renderSidebar(g,mx,my);g.disableScissor();}
-        String graphTitle=modeName()+" | "+(project.automatic?"AUTO":UiText.t("MANUAL"))+" | "+result.nodes().size()+UiText.t(" nodos | ")+result.machines()+UiText.t(" maq. | ")+fmt(result.stress())+" SU*";
+        String graphTitle=modeName()+" | "+(project.automatic?PlanningOptionsScreen.goalLabel(project.goal):UiText.t("MANUAL"))+" | "+result.nodes().size()+UiText.t(" nodos | ")+result.machines()+UiText.t(" maq. | ")+fmt(result.stress())+" SU*";
         tech(g,graphTitle,left+7,top+5,GOLD,right-left-15);
         if(mx>left+3&&mx<right-3&&my>=top&&my<top+17)hoverTip=graphTitle;
         if(bottom>top+17){graphTools(g,mx,my);renderGraph(g,mx,my);if(detailsOpen)renderDetails(g);}
@@ -438,15 +451,19 @@ final class LogbookScreen extends Screen {
                         if(mode==2){cardText(g,UiText.t("Estrés: ")+fmt(n.stress)+" SU*",11,273,INK,CARD_W-22,true,false);cardText(g,UiText.t("Operaciones: ")+n.operations+UiText.t(" · sobra ")+n.surplus,11,286,MUTED,CARD_W-22,true,false);cardText(g,UiText.t("Coproductos: ")+n.method.coproducts().size()+UiText.t(" · útiles: ")+n.method.reusable().size(),11,299,INK,CARD_W-22,true,false);}}
                     // An independent fold control, separate from branch collapse and recipe navigation.
                     box(g,CARD_W-23,19,16,15,0xffd4bd91);cardText(g,mode==0?"+":"−",CARD_W-19,22,INK,14,false,true);
-                }}g.pose().popPose();cardFaded=false;
+                }}if(alternativeButton(n)){int ay=cardHeight(n)-19;box(g,9,ay,CARD_W-18,15,0xffd8bd87);cardText(g,alternativesLabel(n)+"  ›",13,ay+3,GOLD,CARD_W-26,false,true);}
+                g.pose().popPose();cardFaded=false;
                 if(n.method!=null){processHit(x+(int)((CARD_W-23)*zoom),y+(int)(19*zoom),Math.max(8,(int)(16*zoom)),Math.max(8,(int)(15*zoom)),()->toggleProcess(n));
                     if(mode==0)processHit(x+(int)(9*zoom),y+(int)(70*zoom),Math.max(12,(int)((CARD_W-18)*zoom)),Math.max(8,(int)(17*zoom)),()->toggleProcess(n));
                     else processHit(x+(int)(9*zoom),y+(int)(239*zoom),Math.max(12,(int)((CARD_W-18)*zoom)),Math.max(8,(int)(25*zoom)),()->openExact(n));}
                 }else {
-                    if(mode>0&&cw>=72&&ch>=83){renderMedium(g,n,x,y,cw,ch,accent,active);}
-                    else renderOverview(g,n,x,y,cw,ch,accent,active,done,root);
+                    int contentH=ch-(alternativeButton(n)&&cw>=65?13:0);if(mode>0&&cw>=72&&contentH>=83){renderMedium(g,n,x,y,cw,contentH,accent,active);}
+                    else renderOverview(g,n,x,y,cw,Math.max(8,contentH),accent,active,done,root);
                     if(n.method!=null&&cw>=42&&ch>=20){int bx=x+cw-13,by=y+2;box(g,bx,by,11,11,0xffdbc49b);text(g,mode==0?"+":"−",bx+3,by+1,INK,8);processHit(bx,by,11,11,()->toggleProcess(n));}
                 }
+            if(alternativeButton(n)&&cw>=65&&ch>=24){int ah=GraphZoom.detail(zoom)?Math.max(10,(int)(15*zoom)):12;int ay=GraphZoom.detail(zoom)?y+(int)((cardHeight(n)-19)*zoom):y+ch-13;
+                if(!GraphZoom.detail(zoom)){box(g,x+3,ay,cw-6,ah,0xffd8bd87);text(g,alternativesLabel(n),x+5,ay+2,GOLD,cw-10);}
+                processHit(x+3,ay,cw-6,ah,()->openAlternatives(n));}
             if(hover==n&&(zoom<.33||hasShiftDown()))hoverTip=recipes.name(n.material)+" · "+n.demand+recipes.unit(n.material)+" · "+(n.method==null?UiText.legacy(n.reason):equipmentContext(n))+(collapsed.contains(n.key)?UiText.t(" · Rama plegada"):"")+(n==busiest?UiText.t(" · Mayor ocupación estimada"):"")+(done?UiText.t(" · Completado"):"");
         }g.disableScissor();
     }
@@ -494,15 +511,16 @@ final class LogbookScreen extends Screen {
         if(n!=null){
             y=section(g,UiText.t("1 · Resumen"),x,y,w);y=detailItem(g,n.material,recipes.name(n.material),x,y,w,UiText.t("Material seleccionado"));y=line(g,UiText.t("Necesario: ")+n.demand+recipes.unit(n.material),x,y,INK,w);y=act(g,"Guía del proceso",x,y,w,()->openGuide(n));
             List<Planner.Method> methods=recipes.catalog.forItem(n.material);
+            if(alternativeButton(n))y=act(g,alternativesLabel(n),x,y,w,()->openAlternatives(n));
             if(n.method==null)y=line(g,UiText.legacy(n.reason),x,y,MUTED,w);
             else{y=section(g,UiText.t("2 · Equipo del proceso"),x,y,w);int yy=y;for(String key:ProcessVisual.equipment(n.method.machine())){if(yy>=top+17&&yy+18<bottom){iconContext=equipmentContext(n);drawIcon(g,key,x,yy);iconContext="";text(g,recipes.name(key),x+20,yy+4,INK,w-21);}yy+=20;}y=yy;y=line(g,UiText.machine(n.method.machine()),x,y,INK,w);y=section(g,UiText.t("3 · Producción"),x,y,w);y=metric(g,UiText.t("Operaciones"),Long.toString(n.operations),x,y,w);y=metric(g,UiText.t("Estaciones"),Long.toString(n.machines),x,y,w);y=metric(g,UiText.t("Tiempo/op"),fmt(n.seconds)+" s*",x,y,w);y=metric(g,UiText.t("Capacidad/est."),fmt(n.rate)+"/min*",x,y,w);y=metric(g,UiText.t("Capacidad total"),fmt(n.rate*Math.max(1,n.machines))+"/min*",x,y,w);y=metric(g,UiText.t("Sobrantes"),Long.toString(n.surplus),x,y,w);y=section(g,UiText.t("4 · Potencia"),x,y,w);y=metric(g,UiText.t("Velocidad"),n.method.kinetic()?n.rpm+" RPM":UiText.t("Sin RPM"),x,y,w);y=metric(g,UiText.t("Estrés estimado"),fmt(n.stress)+" SU*",x,y,w);y=metric(g,UiText.t("Ocupación"),fmt(n.utilization*100)+"%",x,y,w);if(y>=top+17&&y+6<bottom)bar(g,x,y,w,n.utilization,GREEN);y+=11;if(n.method.kinetic()){int cur=n.rpm;y=actions(g,x,y,w,"RPM -16",()->speed(n,cur-16),"RPM +16",()->speed(n,cur+16));y=act(g,UiText.t("Usar RPM general"),x,y,w,()->{project.speeds.remove(n.material);rebuild(false);});int best=n.suggestedRpm;if(best>0)y=act(g,UiText.t("Una máquina: ")+best+" RPM",x,y,w,()->speed(n,best));else y=line(g,UiText.t("Ni a 256 RPM basta una máquina"),x,y,MUTED,w);}
 
             }
             if(!methods.isEmpty()&&!n.key.startsWith("external|")){
                 y=section(g,UiText.t("5 · Métodos de fabricación"),x,y,w);
-                y=act(g,UiText.t("Método siguiente (")+methods.size()+")",x,y,w,()->{int idx=n.method==null?-1:methods.indexOf(n.method);project.methods.put(n.material,methods.get((idx+1)%methods.size()).id());project.external.remove(n.material);rebuild(false);});
+                y=act(g,UiText.t("Método siguiente (")+methods.size()+")",x,y,w,()->{int idx=n.method==null?-1:methods.indexOf(n.method);Planner.selectMethod(recipes.catalog,project,n.material,methods.get((idx+1)%methods.size()).id());rebuild(false);});
                 y=act(g,UiText.t("Método por defecto"),x,y,w,()->{project.methods.remove(n.material);project.external.remove(n.material);rebuild(false);});
-                y=act(g,UiText.t("Método anterior"),x,y,w,()->{int idx=n.method==null?0:methods.indexOf(n.method);project.methods.put(n.material,methods.get(Math.floorMod(idx-1,methods.size())).id());project.external.remove(n.material);rebuild(false);});
+                y=act(g,UiText.t("Método anterior"),x,y,w,()->{int idx=n.method==null?0:methods.indexOf(n.method);Planner.selectMethod(recipes.catalog,project,n.material,methods.get(Math.floorMod(idx-1,methods.size())).id());rebuild(false);});
                 y=act(g,(project.external.contains(n.material)||n.reason.equals("Material base predeterminado"))?UiText.t("Fabricar"):UiText.t("Tratar como material base"),x,y,w,()->{if(project.external.contains(n.material)||n.reason.equals("Material base predeterminado")){project.external.remove(n.material);project.methods.put(n.material,methods.getFirst().id());}else project.external.add(n.material);rebuild(false);});
             }
             if(n.method!=null){y=section(g,UiText.t("ENTRADAS / ALTERNATIVAS"),x,y+3,w);for(int i=0;i<n.method.inputs().size();i++){Planner.Input in=n.method.inputs().get(i);String k=n.method.id()+"#"+i;String choice=inputChoice(n,i);if(!in.options().contains(choice))choice=in.options().getFirst();String c=choice;
@@ -540,7 +558,7 @@ final class LogbookScreen extends Screen {
     private boolean graph(double x,double y){return x>=left+4&&x<right-3&&y>=graphTop()&&y<bottom;}
     @Override public boolean mouseClicked(double mx,double my,int button){
         if(super.mouseClicked(mx,my,button))return true;
-        if(button==1&&graph(mx,my)){Node n=nodeAt(visibleNodes(),(int)mx,(int)my);if(n!=null){openGuide(n);return true;}}
+        if(button==1&&graph(mx,my)){Node n=nodeAt(visibleNodes(),(int)mx,(int)my);if(n!=null){if(hasShiftDown()&&alternativeButton(n))openAlternatives(n);else openGuide(n);return true;}}
         IconHit ih=iconAt(mx,my);if(button==0&&ih!=null&&(ih.direct()||hasControlDown())){showEmi(ih.key());return true;}
         if(button==0&&hasControlDown()&&graph(mx,my)){for(EdgeHit e:edgeHits)if(e.contains((int)mx,(int)my)){showEmi(e.material());return true;}}
         if(button==0){for(Hit h:List.copyOf(hits))if(h.contains(mx,my)){h.action.run();return true;}}

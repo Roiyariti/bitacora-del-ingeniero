@@ -9,7 +9,7 @@ final class EmiReturn {
     private static Screen origin,temporaryInventory;private static ClientLevel level;
     static boolean track(Minecraft mc,Screen before,Class<?> api){
         if(mc.screen==before||mc.screen==null||!mc.screen.getClass().getName().startsWith("dev.emi."))return false;
-        if(before instanceof LogbookScreen||before instanceof ProcessGuideScreen||before instanceof PlanSummaryScreen){
+        if(before instanceof LogbookScreen||before instanceof ProcessGuideScreen||before instanceof PlanSummaryScreen||before instanceof AlternativeRecipesScreen){
             origin=before;level=mc.level;temporaryInventory=null;
             try{Object screen=api.getMethod("getHandledScreen").invoke(null);if(screen instanceof Screen s)temporaryInventory=s;}catch(ReflectiveOperationException|RuntimeException ignored){}
         }

@@ -2,6 +2,9 @@ package io.github.engineeringlogbook.client;
 
 import com.mojang.blaze3d.systems.RenderSystem;
 import io.github.engineeringlogbook.core.Planner.Node;
+import io.github.engineeringlogbook.core.RecipeViewMatch;
+import io.github.engineeringlogbook.UiText;
+import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.crafting.RecipeHolder;
@@ -23,34 +26,70 @@ final class EmiRecipePreview {
     private final Map<Class<?>,Skin> skins=new HashMap<>();
     private interface Skin { void draw(Object widget,GuiGraphics g,int mx,int my,float delta)throws ReflectiveOperationException; }
     private boolean absent;
-    void clear(){cache.clear();manager=null;}
-    /** Never substitute an arbitrary recipe just because it produces the same item. */
+    void clear(){cache.clear();retry.clear();manager=null;}
+    private final Map<Key,Long> retry=new HashMap<>();
+    private static String str(Object o){return o==null?"":o.toString();}
+    private static String original(Object r){try{return str(r.getClass().getField("originalId").get(r));}catch(ReflectiveOperationException|RuntimeException e){return "";}}
+    private static String backing(Object r,Class<?> rt){
+        try{Object b=rt.getMethod("getBackingRecipe").invoke(r);if(b instanceof RecipeHolder<?> h)return h.id().toString();}catch(ReflectiveOperationException|RuntimeException|LinkageError ignored){}
+        // TMRV stores the JEI recipe privately; JEMI exposes it publicly.
+        for(String name:List.of("jeiRecipe","recipe"))try{var f=r.getClass().getDeclaredField(name);f.setAccessible(true);if(f.get(r) instanceof RecipeHolder<?> h)return h.id().toString();}catch(ReflectiveOperationException|RuntimeException|LinkageError ignored){}
+        return "";
+    }
+    private static String category(Object r,Class<?> rt)throws ReflectiveOperationException{
+        Object c=rt.getMethod("getCategory").invoke(r);return c==null?"":str(Class.forName("dev.emi.emi.api.recipe.EmiRecipeCategory").getMethod("getId").invoke(c));
+    }
     static Object resolve(RecipeCatalog catalog,Node n,Object manager)throws ReflectiveOperationException{
-        if(n.method==null)return null;
-        Class<?> mt=Class.forName("dev.emi.emi.api.recipe.EmiRecipeManager"),rt=Class.forName("dev.emi.emi.api.recipe.EmiRecipe"),st=Class.forName("dev.emi.emi.api.stack.EmiStack");
+        if(n==null||n.method==null)return null;
+        Class<?> mt=Class.forName("dev.emi.emi.api.recipe.EmiRecipeManager"),rt=Class.forName("dev.emi.emi.api.recipe.EmiRecipe"),st=Class.forName("dev.emi.emi.api.stack.EmiStack"),ct=Class.forName("dev.emi.emi.api.recipe.EmiRecipeCategory");
         ResourceLocation id=ResourceLocation.parse(n.method.id());
         Object entry=catalog.emiEntry(n.material);if(entry==null)return null;
+        String expected=catalog.viewCategories.get(n.method.id());
+        // Query the category itself: a bridge can register one original ID in multiple categories.
+        List<Object> candidates=new ArrayList<>();Set<Object> seen=Collections.newSetFromMap(new IdentityHashMap<>());
         Object exact=mt.getMethod("getRecipe",ResourceLocation.class).invoke(manager,id);
-        List<?> candidates=(List<?>)mt.getMethod("getRecipesByOutput",st).invoke(manager,entry);
-        // Direct ID plus correct output. The output index can omit hidden recipes, so check their output stacks too.
-        if(exact!=null&&hasOutput(exact,entry,rt,st))return exact;
-        List<Object> matches=new ArrayList<>();
-        for(Object candidate:candidates){
-            if(id.equals(rt.getMethod("getId").invoke(candidate)))return candidate;
-            boolean same=false;
-            try{Object backing=rt.getMethod("getBackingRecipe").invoke(candidate);same=backing instanceof RecipeHolder<?> h&&id.equals(h.id());}catch(ReflectiveOperationException|RuntimeException|LinkageError ignored){}
-            if(!same&&candidate.getClass().getName().startsWith("dev.nolij.toomanyrecipeviewers.")){
-                try{same=id.equals(candidate.getClass().getField("originalId").get(candidate));}catch(ReflectiveOperationException|RuntimeException ignored){}
-            }
-            if(same)matches.add(candidate);
+        if(exact!=null&&seen.add(exact))candidates.add(exact);
+        for(Object r:(List<?>)mt.getMethod("getRecipesByOutput",st).invoke(manager,entry))if(seen.add(r))candidates.add(r);
+        if(expected!=null)for(Object c:(List<?>)mt.getMethod("getCategories").invoke(manager))if(expected.equals(str(ct.getMethod("getId").invoke(c))))
+            for(Object r:(List<?>)mt.getMethod("getRecipes",ct).invoke(manager,c))if(seen.add(r))candidates.add(r);
+        List<RecipeViewMatch.Candidate> evidence=new ArrayList<>();
+        for(Object r:candidates){
+            try{String cat=category(r,rt);boolean output=hasOutput(r,entry,rt,st);
+                String rid=str(rt.getMethod("getId").invoke(r)),orig=original(r),back=backing(r,rt);
+                var candidate=new RecipeViewMatch.Candidate(rid,orig,back,cat,output,false);
+                // An unavailable optional signature must never invalidate a proven identity.
+                if(RecipeViewMatch.score(n.method.id(),expected,candidate)==0&&output&&expected!=null&&expected.equals(cat)&&catalog.deterministicViews.contains(n.method.id())){
+                    boolean signature=false;try{signature=sameSignature(catalog,n,r,rt,st,entry);}catch(ReflectiveOperationException|RuntimeException|LinkageError ignored){}
+                    candidate=new RecipeViewMatch.Candidate(rid,orig,back,cat,true,signature);
+                }
+                evidence.add(candidate);
+            }catch(ReflectiveOperationException|RuntimeException|LinkageError ex){evidence.add(new RecipeViewMatch.Candidate("","","","",false,false));}
         }
-        return matches.size()==1?matches.getFirst():null;
+        int match=RecipeViewMatch.choose(n.method.id(),expected,evidence);return match<0?null:candidates.get(match);
     }
     private static boolean hasOutput(Object recipe,Object entry,Class<?> rt,Class<?> st)throws ReflectiveOperationException{
         Method equal=st.getMethod("isEqual",st);
         for(Object output:(List<?>)rt.getMethod("getOutputs").invoke(recipe))if(Boolean.TRUE.equals(equal.invoke(output,entry)))return true;
         return false;
     }
+    private static boolean sameSignature(RecipeCatalog catalog,Node n,Object recipe,Class<?> rt,Class<?> st,Object entry)throws ReflectiveOperationException{
+        Class<?> it=Class.forName("dev.emi.emi.api.stack.EmiIngredient");Method equal=st.getMethod("isEqual",st);
+        // A semantic fallback is deliberately restricted to deterministic, one-output recipes.
+        List<?> outputs=(List<?>)rt.getMethod("getOutputs").invoke(recipe);
+        if(outputs.size()!=1||!n.method.coproducts().isEmpty()||!n.method.reusable().isEmpty())return false;
+        Object out=outputs.getFirst();if(!Boolean.TRUE.equals(equal.invoke(out,entry))||((Number)st.getMethod("getAmount").invoke(out)).longValue()!=n.method.yield()||((Number)st.getMethod("getChance").invoke(out)).floatValue()!=1f)return false;
+        if(!((List<?>)rt.getMethod("getCatalysts").invoke(recipe)).isEmpty())return false;
+        List<Object> inputs=new ArrayList<>();for(Object in:(List<?>)rt.getMethod("getInputs").invoke(recipe))if(!Boolean.TRUE.equals(it.getMethod("isEmpty").invoke(in)))inputs.add(in);
+        if(inputs.size()!=n.method.inputs().size())return false;
+        // Exact slot order and complete option sets; no guesses about tags or ingredient counts.
+        for(int i=0;i<inputs.size();i++){Object in=inputs.get(i);var want=n.method.inputs().get(i);List<?> stacks=(List<?>)it.getMethod("getEmiStacks").invoke(in);
+            if(((Number)it.getMethod("getAmount").invoke(in)).longValue()!=want.amount()||((Number)it.getMethod("getChance").invoke(in)).floatValue()!=1f)return false;
+            if(stacks.size()!=want.options().size())return false;
+            for(String key:want.options()){Object e=catalog.emiEntry(key);if(e==null)return false;boolean found=false;for(Object stack:stacks)if(Boolean.TRUE.equals(equal.invoke(stack,e))){Object rem=st.getMethod("getRemainder").invoke(stack);if(rem!=null&&!Boolean.TRUE.equals(st.getMethod("isEmpty").invoke(rem)))return false;found=true;break;}if(!found)return false;}
+        }
+        return true;
+    }
+    private void failed(Key key){cache.put(key,Optional.empty());retry.put(key,System.nanoTime()+5_000_000_000L);if(retry.size()>192)retry.keySet().retainAll(cache.keySet());}
     private Panel panel(RecipeCatalog catalog,Node n){
         if(absent||n.method==null)return null;
         Key key=new Key(n.method.id(),n.material);
@@ -59,21 +98,21 @@ final class EmiRecipePreview {
             Class<?> reload=Class.forName("dev.emi.emi.runtime.EmiReloadManager");
             if(!Boolean.TRUE.equals(reload.getMethod("isLoaded").invoke(null))){clear();return null;}
             Object current=api.getMethod("getRecipeManager").invoke(null);
-            if(current!=manager){cache.clear();manager=current;}
-            Optional<Panel> existing=cache.get(key);if(existing!=null)return existing.orElse(null);
+            if(current!=manager){cache.clear();retry.clear();manager=current;}
+            Optional<Panel> existing=cache.get(key);if(existing!=null&&(existing.isPresent()||System.nanoTime()<retry.getOrDefault(key,0L)))return existing.orElse(null);
             Object recipe=resolve(catalog,n,current);
-            if(recipe==null){cache.put(key,Optional.empty());return null;}
+            if(recipe==null){failed(key);return null;}
             Class<?> rt=Class.forName("dev.emi.emi.api.recipe.EmiRecipe"),holder=Class.forName("dev.emi.emi.api.widget.WidgetHolder"),group=Class.forName("dev.emi.emi.screen.WidgetGroup");
             int w=(int)rt.getMethod("getDisplayWidth").invoke(recipe),h=(int)rt.getMethod("getDisplayHeight").invoke(recipe);
-            if(w<=0||h<=0||w>2048||h>2048){cache.put(key,Optional.empty());return null;}
+            if(w<=0||h<=0||w>2048||h>2048){failed(key);return null;}
             Object container=group.getConstructor(rt,int.class,int.class,int.class,int.class).newInstance(recipe,0,0,w,h);
             rt.getMethod("addWidgets",holder).invoke(recipe,container);
             List<?> widgets=((List<?>)group.getField("widgets").get(container)).stream().filter(o->!o.getClass().getName().equals("dev.emi.emi.widget.RecipeBackground")).toList();
-            if(widgets.isEmpty()){cache.put(key,Optional.empty());return null;}
+            if(widgets.isEmpty()){failed(key);return null;}
             render=Class.forName("dev.emi.emi.api.widget.Widget").getMethod("render",GuiGraphics.class,int.class,int.class,float.class);
             Panel p=new Panel(w,h,widgets);cache.put(key,Optional.of(p));return p;
-        }catch(ClassNotFoundException e){absent=true;return null;}
-        catch(ReflectiveOperationException|RuntimeException|LinkageError e){cache.put(key,Optional.empty());LOG.warn("Cannot prepare recipe {}",key,e);return null;}
+        }catch(ClassNotFoundException e){if(e.getMessage()!=null&&e.getMessage().equals("dev.emi.emi.api.EmiApi"))absent=true;else failed(key);return null;}
+        catch(ReflectiveOperationException|RuntimeException|LinkageError e){failed(key);LOG.warn("Cannot prepare recipe {}",key,e);return null;}
     }
     private static java.lang.reflect.Field field(Class<?> owner,String name)throws ReflectiveOperationException{
         var f=owner.getDeclaredField(name);f.setAccessible(true);return f;
@@ -108,8 +147,12 @@ final class EmiRecipePreview {
     }
     /** Caller supplies the graph's already transformed pose and clipped viewport. */
     boolean draw(GuiGraphics g,RecipeCatalog catalog,Node n,int x,int y,int w,int h,double mouseX,double mouseY,float delta){
+        if(drawNative(g,catalog,n,x,y,w,h,mouseX,mouseY,delta))return true;
+        return RecipeFallback.draw(g,catalog,n,x,y,w,h);
+    }
+    private boolean drawNative(GuiGraphics g,RecipeCatalog catalog,Node n,int x,int y,int w,int h,double mouseX,double mouseY,float delta){
         Panel p=panel(catalog,n);if(p==null)return false;
-        double s=Math.min((w-8.0)/p.width,(h-8.0)/p.height);if(s<=0)return false;
+        double s=Math.min(2.5,Math.min((w-8.0)/p.width,(h-8.0)/p.height));if(s<=0)return false;
         double dx=x+(w-p.width*s)/2,dy=y+(h-p.height*s)/2;
         var pose=g.pose();var anchor=pose.last();
         try{
@@ -118,7 +161,7 @@ final class EmiRecipePreview {
             for(Object widget:p.widgets)skins.computeIfAbsent(widget.getClass(),this::skin).draw(widget,g,mx,my,delta);
             g.flush();return true;
         }catch(ReflectiveOperationException|RuntimeException|LinkageError e){
-            cache.put(new Key(n.method.id(),n.material),Optional.empty());LOG.warn("Cannot draw recipe {}",n.method.id(),e);return false;
+            failed(new Key(n.method.id(),n.material));LOG.warn("Cannot draw recipe {}",n.method.id(),e);return false;
         }finally{
             // Restore nested poses even if an external renderer threw before popping its own transform.
             for(int i=0;i<64&&pose.last()!=anchor&&!pose.clear();i++)pose.popPose();

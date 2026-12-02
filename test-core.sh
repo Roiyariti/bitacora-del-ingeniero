@@ -60,3 +60,19 @@ java -cp "$TMP" WindmillAssemblyTest
 
 javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/WindmillGuide.java tests/WindmillGuideTest.java
 java -cp "$TMP" WindmillGuideTest
+
+javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" tests/IntelligentPlannerTest.java
+java -cp "$TMP" IntelligentPlannerTest
+
+javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" tests/AlternativeRecipesTest.java
+java -cp "$TMP" AlternativeRecipesTest
+
+javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/SchematicImport.java tests/SchematicImportTest.java
+java -cp "$TMP" SchematicImportTest
+
+javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/RecipeViewMatch.java tests/RecipeViewMatchTest.java
+java -cp "$TMP" RecipeViewMatchTest
+
+javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/{IndustrialLab,SchematicLibrary}.java tests/{IndustrialLabTest,SchematicLibraryTest}.java
+java -cp "$TMP" IndustrialLabTest
+java -cp "$TMP" SchematicLibraryTest
