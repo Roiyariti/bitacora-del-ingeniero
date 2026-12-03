@@ -1,0 +1,20 @@
+import io.github.engineeringlogbook.core.*;
+import java.util.*;
+public class AssemblyLogisticsTest {
+ static int checks;
+ static void check(boolean b){checks++;if(!b)throw new AssertionError("Check "+checks);}
+ static Planner.Input input(String key){return new Planner.Input(List.of(key),1);}
+ static Planner.Method method(String id,String in,String out){return new Planner.Method(id,out,1,List.of(input(in)),"Molino",20,4,true,1,"");}
+ public static void main(String[] a){
+  var steps=List.of(new AssemblyPlan.Step("create:deployer",List.of(input("small")),100,4),new AssemblyPlan.Step("create:deployer",List.of(input("large")),100,4),new AssemblyPlan.Step("create:deployer",List.of(input("nugget")),100,4));
+  var plan=new AssemblyPlan("precision",input("sheet"),5,steps,List.of(new AssemblyPlan.Reward("precision",1,120),new AssemblyPlan.Reward("scrap",1,30)));
+  var m=plan.method("");check(m.inputs().getFirst().amount()==1);check(m.inputs().size()==4);for(var i:m.inputs().subList(1,4))check(i.amount()==5);check(Math.abs(m.expectedYield()-.8)<1e-9);check(m.ticksAt64()==1500);check(m.stressPerRpm()==12);
+  var cat=new Planner.Catalog();cat.add(m);cat.sort();var p=new Planner.Project();p.target="precision";p.amount=64;var r=Planner.calculate(cat,p);check(r.nodes().get("precision").operations==80);check(r.bases().get("sheet")==80);check(r.bases().get("small")==400);
+  var occupied=new HashSet<WorkshopDesign.Cell>();for(int k=0;k<20;k++){var layout=plan.findSpace(occupied).orElseThrow();check(layout.stations().size()==3);check(layout.motors().size()==4);check(layout.parts().size()==21);check(Collections.disjoint(occupied,layout.parts().keySet()));for(var c:layout.parts().keySet())check(c.valid());occupied.addAll(layout.parts().keySet());}
+  var full=new HashSet<WorkshopDesign.Cell>();for(int x=0;x<32;x++)for(int y=0;y<32;y++)for(int z=0;z<32;z++)full.add(new WorkshopDesign.Cell(x,y,z));check(plan.findSpace(full).isEmpty());
+  var a1=new MachineInventory();var b=new MachineInventory();a1.select(MachineInventory.Recipe.of(method("a","stone","gravel")));b.select(MachineInventory.Recipe.of(method("b","gravel","sand")));a1.supply("stone",64);a1.toggle();for(int i=0;i<64;i++)a1.tick(1,64);check(a1.outputs().get("gravel")==64);check(VirtualLogistics.transfer(a1,b,7)==7);check(a1.outputs().get("gravel")==57);check(b.inputs().get("gravel")==7);b.supply("gravel",4096);check(VirtualLogistics.transfer(a1,b,50)==0);check(a1.outputs().get("gravel")==57);check(VirtualLogistics.transfer(a1,a1,50)==0);var c=new MachineInventory();c.select(MachineInventory.Recipe.of(method("c","wood","chips")));check(VirtualLogistics.transfer(a1,c,50)==0);
+  var run=new AssemblyRun(plan,List.of(),new Random(9));run.supply("sheet",2);run.supply("small",10);run.supply("large",10);run.supply("nugget",10);run.toggle();run.tick(1,i->0);check(run.step()==0&&run.progress()==0);for(int i=0;i<5;i++)run.tick(1,j->64);check(run.step()==1&&run.cycle()==0&&run.workpiece());check(run.inputs().get("sheet")==1&&run.inputs().get("small")==9);for(int i=0;i<70;i++)run.tick(1,j->64);check(run.completed()==1&&run.cycle()==0&&run.step()==0&&!run.workpiece());check(run.inputs().get("sheet")==1&&run.inputs().get("small")==5&&run.inputs().get("large")==5&&run.inputs().get("nugget")==5);check(run.outputs().values().stream().mapToLong(Long::longValue).sum()==1);for(int i=0;i<75;i++)run.tick(1,j->64);check(run.completed()==2&&run.inputs().isEmpty());check(run.outputs().values().stream().mapToLong(Long::longValue).sum()==2);check(run.status(64)==AssemblyRun.Status.NO_INPUT);
+  var stalled=new AssemblyRun(plan,List.of(),new Random(2));stalled.supply("sheet",1);stalled.supply("small",5);stalled.toggle();for(int i=0;i<10;i++)stalled.tick(1,j->64);check(stalled.step()==1&&stalled.status(64)==AssemblyRun.Status.NO_INPUT);check(stalled.workpiece()&&stalled.inputs().get("small")==4);stalled.supply("large",1);stalled.tick(1,j->0);check(stalled.progress()==0);stalled.toggle();stalled.tick(1,j->64);check(stalled.progress()==0);
+  System.out.println("Assembly and virtual logistics: "+checks+" checks passed");
+ }
+}

@@ -1,17 +1,24 @@
 # 0.7.9 — Foundation Final Polish
 
-Publication preparation for the experimental 0.7.9 update. This note does not indicate that the source tree or release asset has already been synchronized.
+**Minecraft 1.21.1 · NeoForge · Create 6.0.10 · Experimental alpha**
 
 ## Highlights
-- Dedicated player render layer for the Curios belt book, with cosmetic and visibility handling.
-- Cached production graph connections, progressive route computation and workshop rendering optimizations.
-- EMI reference validation, catalogue cleanup and improved search.
-- Refined schematic library styling and preserved project formats.
+- Reworked Curios belt rendering with a dedicated player layer, armor clearance, cosmetic/visibility support and model fallback. In-game validation is still needed.
+- Cached graph routes independently of panning and progressive route calculation to reduce redundant work.
+- Revision-aware workshop synchronization, cached visible layers and more selective rendering work.
+- Stronger EMI recipe reference checks, catalogue cleanup and optimized searches.
+- Refined schematic library presentation, scrolling and clipping.
 
-## Requirements
-Minecraft 1.21.1, NeoForge 21.1.x, Java 21, Create 6.0.10. EMI and Curios 9.5.1+ are optional (Curios 9.x). Client and server versions must match.
+## Since the earlier public 0.7.x builds
+- Guided manufacturing sheets and dependency-ordered progress tracking.
+- Expanded mechanical crafting and sequenced assembly planning, recipe alternatives and inventory-aware resource reports.
+- Virtual machine buffers, conveyor transport and assisted assembly templates (experimental).
+- Refined book-themed interfaces, laboratory resource icons, 3D book/lectern models, and optional Curios equipment with quick access.
+- Stronger draft recovery, graph layout and 3D selection.
 
-## Status
-Experimental alpha / pre-release. In-game belt rendering and measured performance still require validation. Back up worlds and engineering projects before upgrading.
+## Compatibility and known limitations
+- Requires Java 21, NeoForge 21.1.x and Create 6.0.10. EMI and Curios 9.5.1–9.x are optional.
+- Client and server must use matching versions (network protocol 8). Remove older copies and back up worlds/projects before upgrading.
+- Simulation is approximate; virtual inventories and active logistics/assembly state do not fully persist. Some special recipes are consultation-only. Belt rendering and actual FPS/RAM gains remain unverified in-game.
 
-[CurseForge project](https://www.curseforge.com/minecraft/mc-mods/engineers-logbook) · [GitHub releases](https://github.com/Roiyariti/bitacora-del-ingeniero/releases)
+Core regression checks passed during development. The supplied JAR is a compiled 0.7.9 archive; full gameplay validation is not implied.

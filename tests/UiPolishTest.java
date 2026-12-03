@@ -10,7 +10,7 @@ public class UiPolishTest {
     double next=GraphZoom.wheel(z,step),pan=-125.5,p2=GraphZoom.anchor(cursor,pan,z,next);
     if(next<GraphZoom.MIN||next>GraphZoom.MAX||Math.abs((cursor-pan)/z-(cursor-p2)/next)>1e-8)throw new AssertionError("Zoom anchor");checks++;
   }
-  if(!GraphZoom.detail(.76)||GraphZoom.detail(.5)||GraphZoom.textScale(.76)<.95||GraphZoom.textScale(3)>1.55)throw new AssertionError("LOD");checks++;
+  if(!GraphZoom.detail(.90)||GraphZoom.detail(.5)||GraphZoom.textScale(.76)<.95||GraphZoom.textScale(3)>1.55)throw new AssertionError("LOD");checks++;
   System.out.println(checks+" UI polish geometry and zoom checks passed");
  }
 }

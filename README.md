@@ -1,59 +1,55 @@
-# Bitácora del Ingeniero | Engineer's Logbook
+# Engineer's Logbook | Bitácora del Ingeniero
 
-![Project icon](src/main/resources/logo.png)
+<p align="center"><img src="src/main/resources/logo.png" width="160" alt="Engineer's Logbook promotional artwork"></p>
 
 **Plan. Design. Simulate. Engineer.**
 
-An independent engineering toolkit for Create, combining industrial production planning with a virtual 3D workshop.
+An independent engineering toolkit for Create: industrial production planning, a virtual 3D workshop, guided manufacturing and a project library in an immersive notebook.
 
-## What's new in 0.7.0
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/engineers-logbook) · [Releases](https://github.com/Roiyariti/bitacora-del-ingeniero/releases) · [Issues](https://github.com/Roiyariti/bitacora-del-ingeniero/issues)
 
-- Professional schematic library with search, sorting and duplication.
-- Recoverable trash for schematic management.
-- Inventory-aware production planning.
-- Guaranteed byproducts and expected-yield reports.
-- Experimental sequential batch production simulator.
-- Workshop material and equipment comparison.
-- Create schematic import and export.
-- Improved EMI recipe previews and alternative processes.
+## 0.7.9 — Foundation Final Polish (experimental)
 
-[Full changelog](CHANGELOG-0.7.0-en.md) |
-[Documentation](docs/Manual-0.7.0.md)
+The foundation refinement series improves reliability, interface coherence and performance. Version 0.7.9 introduces a dedicated Curios belt rendering layer, cached graph routes, progressive connection calculation, more selective workshop rendering, EMI reference validation and library refinements. See [the current changelog](CHANGELOG-0.7.9-en.md) and [test report](TESTS-0.7.9.txt). The test report records development-time headless tests; a compiled JAR was subsequently supplied by the project author. In-game rendering and measured performance still need validation.
 
-## Features
-- Interactive production trees, material and equipment requirements, and estimated production rates.
-- Optional EMI recipe integration.
-- Virtual kinetic networks, smart placement, gears, shafts, belts, encased mechanisms and assisted windmill assembly.
-- Rotational speed and mechanical stress estimates, diagnostics, group selection and blueprint export.
-- Custom 3D logbook, lectern support, project saving and automatic draft recovery.
-- English, Spanish and Brazilian Portuguese localization, with regional variants.
+## Main systems
+
+| System | Features |
+|---|---|
+| Industrial planning | Dependency graphs, alternative recipes, inventory-aware requirements, estimated yields, mechanical crafting and supported sequenced assemblies. |
+| EMI integration | Optional recipe previews, tooltips and references; unsupported recipes may remain consultation-only. |
+| Virtual workshop | Smart placement, mechanisms, group editing, layer tools, assisted windmills and kinetic diagnostics. |
+| Industrial laboratory | Material availability, estimated workloads, experimental virtual inventories, belts and assembly. |
+| Library and guidance | Save and recover drafts, manage schematics, import/export compatible Create designs and follow dependency-ordered engineering sheets. |
+| Immersive interface | Custom 3D book and sheet models, lectern support, optional Curios belt equipment and quick access (J). |
 
 ## Requirements
-Minecraft 1.21.1, Java 21, NeoForge 21.1.x (development: 21.1.209), Create 6.0.10 (declared range: [6.0.10,6.1)), optional EMI 1.1 or newer. JEI is not required.
 
-## Installation
-Place the mod JAR in the `mods` folder alongside Create. Do not install multiple versions of this mod together. Select your language in Minecraft's language settings and reopen the logbook.
+- Minecraft 1.21.1, Java 21, NeoForge 21.1.x.
+- Required: Create 6.0.10 (declared range `[6.0.10,6.1)`).
+- Optional: EMI 1.1+ and Curios `[9.5.1,10)`. JEI is not required.
 
-## Workshop quick start
-Open the workshop, select Windmill or press Ctrl+W, place or select a bearing, add the hub, and use the symmetric template or sail brush. Press Assemble or Ctrl+E over the rotor. P resumes a paused simulation; F1 opens the shortcut guide. Back up important projects before experimenting.
+Install the JAR alongside Create. Remove older copies of Engineer's Logbook. Match client and server versions (protocol 8). Back up your worlds and engineering projects before upgrading. The workshop shortcut guide is available with F1.
 
-## Build (Linux)
-Requires JDK 21, curl, unzip, sha256sum, Python 3 and internet access for Gradle/NeoForge dependencies.
+## Build from source (Linux)
+
+Use JDK 21, curl, unzip, sha256sum, Python 3 and network access for Gradle/NeoForge dependencies.
 
 ```bash
 chmod +x build.sh test-core.sh
 ./build.sh
-python3 tools/test-models.py
-python3 tools/test-localization.py
 ```
 
-Output: `build/libs/bitacora-del-ingeniero-neoforge-1.21.1-0.7.0.jar`.
+Expected output: `build/libs/bitacora-del-ingeniero-neoforge-1.21.1-0.7.9.jar`.
 
-## Status and support
-Experimental alpha. Mechanical simulation is an approximation, not a full Create world simulation. Some add-ons, rendering paths and multiplayer interactions require additional testing. Report bugs through the project issue tracker with game/mod versions and a redacted log.
+See the original build and test scripts for dependency configuration and regression checks.
 
-## License and artwork
-All Rights Reserved for original project material, subject to existing grants and third-party rights. See [LICENSE](LICENSE), [previous license notice](docs/licenses/previous-MIT.txt), and [asset notes](docs/ASSETS.md). The project icon is an AI-generated promotional illustration, not an in-game screenshot. This project is independent and is not affiliated with the Create team.
+## Development status
 
-## Español
-Herramienta de planificación industrial y laboratorio virtual para Create. Incluye árboles de recetas, estimaciones cinéticas y de estrés, planos, guardado de proyectos y montaje asistido de molinos. Versión alpha experimental. Consulta F1 dentro del taller para ver los controles.
+Experimental alpha. Simulations are estimates, not a full recreation of the Create world. Some add-on recipes and machine types are unsupported. Virtual inventory contents and active logistics/assembly state do not fully persist. The Curios belt rendering correction and real performance impact require in-game testing. No FPS/RAM gains are claimed.
+
+English, Spanish and Portuguese, with regional localization variants.
+
+## License and credits
+
+All Rights Reserved for original project material, subject to existing grants and third-party rights. See [LICENSE](LICENSE) and [previous license notice](docs/licenses/previous-MIT.txt). The project icon is AI-generated promotional artwork, not an in-game screenshot. Independent community project; not affiliated with the Create team.

@@ -2,7 +2,12 @@ plugins {
     id 'java-library'
     id 'net.neoforged.moddev' version '2.0.107'
 }
-version = '0.7.0'
+version = '0.7.9'
+repositories { maven { url = 'https://maven.theillusivec4.top/' } }
+dependencies {
+    if (project.hasProperty('curiosJar')) compileOnly files(project.property('curiosJar'))
+    else compileOnly 'top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1:api'
+}
 group = 'io.github.engineeringlogbook'
 base { archivesName = 'bitacora-del-ingeniero-neoforge-1.21.1' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)

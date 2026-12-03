@@ -6,7 +6,7 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 import io.github.engineeringlogbook.UiText;
 abstract class EngineeringPanel extends Screen {
- static final int INK=0xff292e2b,MUTED=0xff53605a,GOLD=0xff795122,PAPER=0xfff4e8cc,EDGE=0xffa38b62;
+ static final int INK=BookPalette.INK,MUTED=BookPalette.MUTED,GOLD=BookPalette.GOLD,PAPER=BookPalette.PAPER,EDGE=BookPalette.EDGE;
  Font bookFont; final Screen parent;
  EngineeringPanel(Screen parent,String title){super(UiText.component(title));this.parent=parent;}
  void prepare(){bookFont=BookTypography.create(font);}

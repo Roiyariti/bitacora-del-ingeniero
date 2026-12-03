@@ -20,12 +20,14 @@ public abstract class LecternRendererMixin {
     @Inject(method="render(Lnet/minecraft/world/level/block/entity/LecternBlockEntity;FLcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/MultiBufferSource;II)V",at=@At("HEAD"),cancellable=true)
     private void engineeringlogbook$open(LecternBlockEntity lectern,float partial,PoseStack pose,MultiBufferSource buffers,int light,int overlay,CallbackInfo ci){
         if(!lectern.getBook().is(EngineeringLogbook.BOOK.get())||!lectern.getBlockState().getValue(LecternBlock.HAS_BOOK))return;
+        var mc=Minecraft.getInstance();var model=BookModels.get(BookModels.LECTERN);
+        if(model==mc.getModelManager().getMissingModel())return;
         pose.pushPose();try{
-            pose.translate(.5,1.02,.5);
+            pose.translate(.5,1.045,.5);
             pose.mulPose(Axis.YP.rotationDegrees(-lectern.getBlockState().getValue(LecternBlock.FACING).toYRot()));
             pose.mulPose(Axis.XP.rotationDegrees(22.5f));
-            pose.scale(.84f,.84f,.84f);
-            Minecraft.getInstance().getItemRenderer().render(lectern.getBook(),ItemDisplayContext.NONE,false,pose,buffers,light,overlay,BookModels.get(BookModels.LECTERN));
+            pose.scale(.94f,.94f,.94f);
+            mc.getItemRenderer().render(lectern.getBook(),ItemDisplayContext.NONE,false,pose,buffers,light,overlay,model);
         }finally{pose.popPose();}ci.cancel();
     }
 }

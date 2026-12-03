@@ -1,0 +1,15 @@
+import io.github.engineeringlogbook.core.*;
+import io.github.engineeringlogbook.core.WorkshopDesign.Cell;
+import java.util.*;
+public class TransportationRefinementTest {
+ static int n;static void check(boolean b){n++;if(!b)throw new AssertionError("check "+n);}
+ public static void main(String[] args){
+  Cell e=new Cell(5,2,5);var c=FunnelPorts.candidates(e);check(c.size()==8);check(c.contains(new FunnelPorts.Candidate(new Cell(5,3,5),new Cell(4,3,5),"east",true)));check(c.contains(new FunnelPorts.Candidate(new Cell(6,2,5),new Cell(7,2,5),"west",false)));for(var p:c){check(p.funnel().y()==e.y()+(p.onBelt()?1:0));check(Math.abs(p.funnel().x()-p.attached().x())+Math.abs(p.funnel().z()-p.attached().z())==1);}
+  for(boolean source:new boolean[]{true,false}){check(FunnelPorts.allows("true","",source)==source);check(FunnelPorts.allows("false","",source)!=source);check(FunnelPorts.allows("","pushing",source)==source);check(FunnelPorts.allows("","pulling",source)!=source);}check(FunnelPorts.reversedShape("pushing").equals("pulling"));check(FunnelPorts.reversedShape("pulling").equals("pushing"));
+  check(ItemSearch.matchesNormalized(ItemSearch.normalize("LINGOTE hierro"),"Lingote de hierro","minecraft:iron_ingot"));check(ItemSearch.matchesNormalized(ItemSearch.normalize("lamina oro"),"Lámina de oro","create:golden_sheet"));check(ItemSearch.matchesNormalized(ItemSearch.normalize("create:golden_sheet"),"Lámina de oro","create:golden_sheet"));check(!ItemSearch.matchesNormalized("cobre","Lingote de hierro","minecraft:iron_ingot"));
+  var step=new AssemblyPlan.Step("create:deployer",List.of(new Planner.Input(List.of("small"),1),new Planner.Input(List.of("small","large"),2)),20,4);var plan=new AssemblyPlan("test",new Planner.Input(List.of("base"),1),5,List.of(step),List.of(new AssemblyPlan.Reward("out",1,1)),"mid");var layout=plan.findSpace(Set.of()).orElseThrow();check(layout.parts().get(layout.input()).block().equals("minecraft:barrel"));check(layout.parts().get(layout.output()).block().equals("minecraft:barrel"));check(layout.parts().get(layout.ingredient(0)).block().equals("minecraft:barrel"));check(layout.parts().get(new Cell(layout.belt().x(),layout.belt().y()+1,layout.belt().z())).properties().get("shape").equals("pushing"));var run=new AssemblyRun(plan,List.of("base","small","large"),new Random(1));check(run.stageIngredients(0).equals(Map.of("small",1L,"large",2L)));check(run.stageIngredients(-1).isEmpty());
+  var travel=new AssemblyTravel();check(!travel.exit(1,.5));check(travel.arrive(0,0,1));check(!travel.exit(1,0));check(!travel.exit(1,-1));check(!travel.exit(1,.5));check(travel.exit(1,.5));check(travel.position()==2.5);travel.reset();check(!travel.active());
+  var source=new PhysicalTransport.Store(64);var dest=new PhysicalTransport.Store(4);source.add("iron",11);var packet=source.peek();int accepted=dest.accept(packet);source.remove(new PhysicalTransport.Stack(packet.item(),accepted));check(source.total()==7&&dest.total()==4);check(dest.accept(source.peek())==0&&source.total()==7);
+  System.out.println("TransportationRefinementTest: "+n+" checks passed");
+ }
+}

@@ -23,15 +23,15 @@ final class WorkshopSpeedScreen extends Screen {
     }
     private final class SpeedButton extends Button {
         SpeedButton(int x,int y,int w,Component label,Runnable action){super(x,y,w,20,label,b->action.run(),DEFAULT_NARRATION);}
-        @Override protected void renderWidget(GuiGraphics g,int mx,int my,float dt){BookSkin.control(g,getX(),getY(),getWidth(),getHeight(),isHovered?0xfff3e7c5:0xffdfd1ae,0xffa38b62,isHovered||isFocused(),false);String text=bookFont.plainSubstrByWidth(getMessage().getString(),getWidth()-4);g.drawString(bookFont,text,getX()+(getWidth()-bookFont.width(text))/2,getY()+6,active?0xff292e2b:0xff53605a,false);}
+        @Override protected void renderWidget(GuiGraphics g,int mx,int my,float dt){BookSkin.control(g,getX(),getY(),getWidth(),getHeight(),isHovered?0xfff3e7c5:0xffdfd1ae,BookPalette.EDGE,isHovered||isFocused(),false);String text=bookFont.plainSubstrByWidth(getMessage().getString(),getWidth()-4);g.drawString(bookFont,text,getX()+(getWidth()-bookFont.width(text))/2,getY()+6,active?BookPalette.INK:BookPalette.MUTED,false);}
     }
     private Integer parsed(){try{int v=Integer.parseInt(value.getValue().trim());return Math.abs((long)v)<=bound?v:null;}catch(NumberFormatException ex){return null;}}
     private void validate(){boolean valid=parsed()!=null;accept.active=valid;error=valid?UiText.t("0 detiene · negativo invierte"):UiText.t("Introduce un entero entre -")+bound+UiText.t(" y ")+bound;}
     private void confirm(){Integer v=parsed();if(v==null)return;apply.accept(v);onClose();}
     @Override public boolean keyPressed(int key,int scan,int mods){if(key==257||key==335){confirm();return true;}return super.keyPressed(key,scan,mods);}
     @Override public void onClose(){minecraft.setScreen(parent);}
-    @Override public void render(GuiGraphics g,int mx,int my,float dt){g.fill(0,0,width,height,0xff4d3a2e);BookSkin.panel(g,x,y,w,132,0xfff4e8cc);BookSkin.heading(g,x+4,y+4,w-8,18);
-        g.drawString(bookFont,UiText.t("AJUSTE CINÉTICO"),x+12,y+9,0xff795122,false);g.drawString(bookFont,bookFont.plainSubstrByWidth(block,w-24),x+12,y+28,0xff292e2b,false);
-        g.drawString(bookFont,UiText.t("RPM objetivo / sentido"),x+12,y+39,0xff795122,false);g.drawString(bookFont,bookFont.plainSubstrByWidth(error,w-24),x+12,y+78,parsed()==null?0xffa43f2e:0xff53605a,false);super.render(g,mx,my,dt);}
+    @Override public void render(GuiGraphics g,int mx,int my,float dt){g.fill(0,0,width,height,0xff4d3a2e);BookSkin.panel(g,x,y,w,132,BookPalette.PAPER);BookSkin.heading(g,x+4,y+4,w-8,18);
+        g.drawString(bookFont,UiText.t("AJUSTE CINÉTICO"),x+12,y+9,BookPalette.GOLD,false);g.drawString(bookFont,bookFont.plainSubstrByWidth(block,w-24),x+12,y+28,BookPalette.INK,false);
+        g.drawString(bookFont,UiText.t("RPM objetivo / sentido"),x+12,y+39,BookPalette.GOLD,false);g.drawString(bookFont,bookFont.plainSubstrByWidth(error,w-24),x+12,y+78,parsed()==null?0xffa43f2e:BookPalette.MUTED,false);super.render(g,mx,my,dt);}
     @Override public boolean isPauseScreen(){return false;}
 }

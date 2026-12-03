@@ -9,7 +9,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ItemDisplayContext;
 
 public final class BookModels {
-    public static final ModelResourceLocation FRONT=model("engineers_logbook_firstperson"), OPEN=model("engineers_logbook_open"), LECTERN=model("engineers_logbook_lectern");
+    public static final ModelResourceLocation CLOSED=model("engineers_logbook"), FRONT=model("engineers_logbook_firstperson"), OPEN=model("engineers_logbook_open"), LECTERN=model("engineers_logbook_lectern"), BELT=model("engineers_logbook_belt");
     private static ModelResourceLocation model(String id){return ModelResourceLocation.standalone(ResourceLocation.fromNamespaceAndPath(EngineeringLogbook.ID,"item/"+id));}
     public static BakedModel get(ModelResourceLocation id){return Minecraft.getInstance().getModelManager().getModel(id);}
     // Punchy 3.2b renders its first-person hands using THIRD_PERSON_* transforms.
@@ -26,9 +26,9 @@ public final class BookModels {
         boolean hand=first||context==ItemDisplayContext.THIRD_PERSON_RIGHT_HAND||context==ItemDisplayContext.THIRD_PERSON_LEFT_HAND;
         if(!hand)return original;
         Minecraft mc=Minecraft.getInstance();
-        if(mc.player!=null&&(s==mc.player.getMainHandItem()||s==mc.player.getOffhandItem())&&activeScreen(mc.screen))return get(OPEN);
+        if(mc.player!=null&&(s==mc.player.getMainHandItem()||s==mc.player.getOffhandItem())&&activeScreen(mc.screen)){BakedModel opened=get(OPEN);if(opened!=mc.getModelManager().getMissingModel())return opened;}
         boolean captured=!first&&punchyCapture();
-        BakedModel chosen=first||captured?get(FRONT):original;
+        BakedModel chosen=first||captured?get(FRONT):get(CLOSED);
         return chosen==mc.getModelManager().getMissingModel()?original:chosen;
     }
     private static boolean activeScreen(net.minecraft.client.gui.screens.Screen s){return s instanceof LogbookScreen||s instanceof WorkshopScreen||s instanceof PlanSummaryScreen||s instanceof ProcessGuideScreen;}

@@ -1,0 +1,50 @@
+<div style="background-color:#29231d;border:1px solid #997343;border-radius:10px;text-align:center;">
+<p><img src="https://raw.githubusercontent.com/Roiyariti/bitacora-del-ingeniero/main/src/main/resources/logo.png" alt="Engineer's Logbook promotional artwork" width="160" height="160" style="border-radius:8px;" /></p>
+<h1 style="font-size:32px;color:#f1c780;">ENGINEER'S LOGBOOK</h1>
+<p style="font-size:18px;color:#e0c6a0;"><strong>Plan. Design. Simulate. Engineer.</strong></p>
+<p style="color:#f0e5d3;">Minecraft 1.21.1 &middot; NeoForge &middot; Create 6.0.10</p>
+<p><span style="background-color:#76512b;color:#ffffff;border-radius:4px;">&nbsp; 0.7.9 &mdash; FOUNDATION FINAL POLISH &nbsp;</span> <span style="background-color:#51463b;color:#ffffff;border-radius:4px;">&nbsp; ALPHA &nbsp;</span></p>
+<p style="color:#f0e5d3;">Design your factory before placing the first block.</p>
+<p><a style="color:#f1c780;" href="https://www.curseforge.com/minecraft/mc-mods/engineers-logbook/files"><strong>Files</strong></a> &nbsp; | &nbsp; <a style="color:#f1c780;" href="https://github.com/Roiyariti/bitacora-del-ingeniero"><strong>GitHub</strong></a> &nbsp; | &nbsp; <a style="color:#f1c780;" href="https://github.com/Roiyariti/bitacora-del-ingeniero/issues"><strong>Report an issue</strong></a></p>
+</div>
+<p style="font-size:16px;line-height:1.5;">Engineer's Logbook (Bitácora del Ingeniero) is an independent engineering toolkit for Create. Explore production chains, compare recipes, build virtual machines, inspect kinetic networks and organize engineering projects in a themed, interactive notebook &mdash; without modifying your world during virtual experiments.</p>
+<h2 style="background-color:#382b20;color:#f3ce90;border-radius:5px;font-size:23px;">&nbsp; What's new &mdash; Foundation Final Polish</h2>
+<p><strong>0.7.9 focuses on refinement, reliability and performance.</strong></p>
+<ul>
+<li>New player render layer for the Curios belt accessory, with visibility, cosmetic overrides and armor clearance. In-game rendering still needs validation across mod combinations.</li>
+<li>Graph connections are cached independently of panning; new routes are computed progressively to reduce redundant work.</li>
+<li>Workshop synchronization and layer rendering avoid unnecessary work when designs remain unchanged.</li>
+<li>Improved EMI recipe matching, catalogue cleanup and normalized search.</li>
+<li>Refined schematic library, proportional scrolling and list clipping; existing project formats are preserved.</li>
+</ul>
+<hr style="border-color:#997343;" />
+<h2 style="background-color:#382b20;color:#f3ce90;border-radius:5px;font-size:23px;">&nbsp; 01 &mdash; Industrial Planning</h2>
+<p><strong>From raw materials to complex mechanical assemblies.</strong></p>
+<ul><li>Interactive dependency graphs with zoom, navigation and intelligent routing.</li><li>Recipe alternatives, selectable ingredients, inventory-aware planning and cycle detection.</li><li>Material and equipment requirements, expected yields, coproducts and estimated production rates.</li><li>Supported mechanical crafting and sequenced assembly recipes; unsupported processes remain available for consultation when provided by EMI.</li></ul>
+<h2 style="background-color:#382b20;color:#f3ce90;border-radius:5px;font-size:23px;">&nbsp; 02 &mdash; Virtual Engineering Workshop</h2>
+<p><strong>Build and experiment before constructing in survival.</strong></p>
+<ul><li>3D virtual construction with supported Create mechanisms, intelligent placement, gears, shafts and belts.</li><li>Group selection, rotation, duplication, symmetry, layer tools and assisted windmill assembly.</li><li>Technical inspection of rotational speed, stress, estimated capacity and network conflicts.</li><li>Experimental logistics, virtual machine inventories and assisted sequential assembly templates.</li></ul>
+<h2 style="background-color:#382b20;color:#f3ce90;border-radius:5px;font-size:23px;">&nbsp; 03 &mdash; Industrial Laboratory</h2>
+<p>Review project materials, inventory availability, estimated machine workloads and potential coproducts. Supported virtual machines and conveyors can be tested without consuming real items. Simulation is approximate, not a full reproduction of Create.</p>
+<h2 style="background-color:#382b20;color:#f3ce90;border-radius:5px;font-size:23px;">&nbsp; 04 &mdash; Engineering Library &amp; Guided Manufacturing</h2>
+<ul><li>Save, search, duplicate and manage projects, with recoverable schematic trash and automatic draft saving.</li><li>Import and export compatible Create schematics.</li><li>Export a production route onto an engineering sheet and confirm its dependency-ordered steps.</li><li>Review materials and progress without automatically removing real inventory items.</li></ul>
+<h2 style="background-color:#382b20;color:#f3ce90;border-radius:5px;font-size:23px;">&nbsp; 05 &mdash; An immersive engineering notebook</h2>
+<ul><li>Custom 3D book and sheet models, themed interfaces and interactive lectern support.</li><li>Optional Curios belt equipment and configurable quick access (default: J).</li><li>EMI recipe views and tooltips for supported recipes. JEI is not required.</li><li>English, Español and Português; 11 localization files with regional variants.</li></ul>
+<h2 style="font-size:23px;">Installation &amp; compatibility</h2>
+<table style="width:100%;border:1px solid #997343;"><thead><tr><th>Component</th><th>Requirement</th></tr></thead><tbody>
+<tr><td>Minecraft</td><td>1.21.1</td></tr>
+<tr><td><a href="https://neoforged.net/">NeoForge</a></td><td>21.1.x</td></tr>
+<tr><td>Java</td><td>21</td></tr>
+<tr><td><a href="https://www.curseforge.com/minecraft/mc-mods/create">Create</a></td><td><strong>Required &mdash; 6.0.10 (declared range: 6.0.10 to below 6.1)</strong></td></tr>
+<tr><td><a href="https://www.curseforge.com/minecraft/mc-mods/emi">EMI</a></td><td>Optional &mdash; recommended</td></tr>
+<tr><td><a href="https://www.curseforge.com/minecraft/mc-mods/curios">Curios API</a></td><td>Optional &mdash; 9.5.1 to below 10</td></tr>
+</tbody></table>
+<p>Install compatible NeoForge versions in your mods folder. Remove older Engineer's Logbook JARs; use matching versions on the client and server. Back up important worlds and projects before updating. Press F1 in the workshop to view the shortcut guide.</p>
+<h2 style="font-size:23px;">Development status</h2>
+<p><strong>Experimental alpha.</strong> The core planning and workshop foundations have undergone several refinement passes. Kinetic, logistics and assembly simulation remain under development. Some special recipes are consultation-only, virtual inventory contents and active simulation state do not fully persist, and not all add-ons or rendering combinations are supported. Optimization changes are not a measured FPS or RAM improvement guarantee.</p>
+<p><a href="https://github.com/Roiyariti/bitacora-del-ingeniero/releases"><strong>Release notes and downloads</strong></a> &nbsp; | &nbsp; <a href="https://github.com/Roiyariti/bitacora-del-ingeniero/issues/new"><strong>Submit a bug report</strong></a></p>
+<div style="background-color:#29231d;border:1px solid #997343;border-radius:8px;text-align:center;">
+<p style="color:#f1c780;font-size:20px;"><strong>Build smarter. Engineer beyond limits.</strong></p>
+<p style="color:#e0d2be;">An independent community project, not affiliated with the Create team.</p>
+<p style="color:#d4c5ae;font-size:12px;">The project icon is AI-generated promotional artwork, not an in-game screenshot. All Rights Reserved for original project material, subject to existing grants and third-party rights.</p>
+</div>

@@ -54,7 +54,7 @@ final class WorkshopMechanics {
         var gear=WorkshopPlacement.basic(sb);String axis=prop(sa,"horizontal_axis");
         return b.equals(offset(a,0,1,0))&&gear.kind()==KineticPlacement.Kind.LARGE&&gear.axis()!=null&&gear.axis()!=KineticPlacement.Axis.Y&&!gear.axis().name().equalsIgnoreCase(axis);
     }
-    static boolean interactable(BlockState s){return s!=null&&(id(s).equals("minecraft:lever")||source(s));}
+    static boolean interactable(BlockState s){return s!=null&&(source(s)||controller(s)||io.github.engineeringlogbook.core.WorkshopInspection.action(id(s),false,false,false,false,!prop(s,"powered").isEmpty())==io.github.engineeringlogbook.core.WorkshopInspection.Action.SWITCH);}
     static boolean powered(Map<Cell,BlockState> cells,Cell p){
         for(int[] d:new int[][]{{1,0,0},{-1,0,0},{0,1,0},{0,-1,0},{0,0,1},{0,0,-1}}){
             BlockState s=cells.get(offset(p,d[0],d[1],d[2]));

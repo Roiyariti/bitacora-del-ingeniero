@@ -42,7 +42,9 @@ final class WorkshopPreview {
     Cell interactionTarget(io.github.engineeringlogbook.core.WorkshopCamera camera,double x,double y,Map<Cell,BlockState> shown){
         Map<Cell,BlockState> fixed=new LinkedHashMap<>(shown);
         for(var r:windmills.values())if(r.valid()&&motorSpeeds.getOrDefault(r.bearing(),0)!=0)r.members().forEach(fixed::remove);
-        var hit=camera.pick(x,y,fixed);Cell target=hit==null?null:hit.cell();double depth=hit==null?Double.NEGATIVE_INFINITY:hit.depth();
+        Map<Cell,Cell> owners=new LinkedHashMap<>();fixed.keySet().forEach(p->owners.put(p,p));
+        fixed.forEach((p,s)->{if(WorkshopMechanics.sourceKind(s)==io.github.engineeringlogbook.core.PowerSources.Kind.LARGE_WATER){var axis=WorkshopPlacement.axis(s);if(axis!=null)for(Cell q:io.github.engineeringlogbook.core.WheelSpace.footprint(p,axis))if(q.valid())owners.putIfAbsent(q,p);}});
+        var hit=camera.pick(x,y,owners);Cell target=hit==null?null:owners.get(hit.cell());double depth=hit==null?Double.NEGATIVE_INFINITY:hit.depth();
         for(var r:windmills.values())if(r.valid()&&motorSpeeds.getOrDefault(r.bearing(),0)!=0){
             var cells=r.members().stream().filter(shown::containsKey).toList();
             var rotorHit=io.github.engineeringlogbook.core.WindmillGuide.pickRotated(camera,x,y,r.bearing(),r.axis(),phase.degrees(r.bearing()),cells);
@@ -98,6 +100,9 @@ final class WorkshopPreview {
             }
         }
     }
+    double transportSpeed(Cell p){if(!running)return 0;BlockState state=effective.get(p);if(state==null)return 0;String f=WorkshopMechanics.prop(state,"facing");return speed(p)/480d*(f.equals("east")||f.equals("north")?-1:1);}
+    private java.lang.reflect.Field deployerHeld;private java.lang.reflect.Method deployerOffset;private boolean deployerVisualUnavailable;
+    void deployerVisual(Cell p,ItemStack stack,float offset){BlockEntity be=entities.get(p);if(be==null||virtual==null||be.getLevel()!=virtual||deployerVisualUnavailable)return;try{if(deployerHeld==null){Class<?> type=Class.forName("com.simibubi.create.content.kinetics.deployer.DeployerBlockEntity");deployerHeld=type.getDeclaredField("heldItem");deployerHeld.setAccessible(true);deployerOffset=type.getMethod("setAnimatedOffset",float.class);}if(!deployerHeld.getDeclaringClass().isInstance(be))return;deployerHeld.set(be,stack);deployerOffset.invoke(be,offset);}catch(ReflectiveOperationException|RuntimeException|LinkageError e){deployerVisualUnavailable=true;warn("virtual deployer visual",be.getBlockState(),e);}}
     int beltCount(){return testBelts.size();}
     int activeBelts(){return (int)testBelts.stream().filter(b->Math.abs(speed(b.cells().getFirst()))>.001).count();}
     private final WorkshopMechanics mechanics=new WorkshopMechanics();
@@ -128,8 +133,17 @@ final class WorkshopPreview {
     void syncGhost(Minecraft mc,Map<Cell,BlockState> cells,Cell p,BlockState state){
         Map<Cell,BlockState> local=new LinkedHashMap<>();for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)for(int z=-1;z<=1;z++){Cell n=WorkshopMechanics.offset(p,x,y,z);BlockState s=cells.get(n);if(s!=null)local.put(n,s);}local.put(p,state);sync(mc,local,Set.of());
     }
+    private io.github.engineeringlogbook.core.WorkshopDesign<BlockState> lastDesign;
+    private long lastDesignRevision=-1;
+    void syncDesign(Minecraft mc,io.github.engineeringlogbook.core.WorkshopDesign<BlockState> design){
+        if(!invalid&&owner==mc.level&&lastDesign==design&&lastDesignRevision==design.revision())return;
+        motorSpeeds(design.motorSettings());sync(mc,design.cells(),design.links());lastDesign=design;lastDesignRevision=design.revision();
+    }
+    boolean hasRenderLayer(Cell p,RenderType type){return worldModels&&virtual!=null&&!staticErrors.contains(p)&&layers.getOrDefault(p,Set.of()).contains(type);}
+    boolean needsSpecialRender(Cell p,BlockState fallback){BlockState s=state(p,fallback);return entities.containsKey(p)||s.getRenderShape()==RenderShape.ENTITYBLOCK_ANIMATED||s.getRenderShape()==RenderShape.MODEL&&(!worldModels||virtual==null||!layers.containsKey(p)||staticErrors.contains(p));}
     void sync(Minecraft mc,Map<Cell,BlockState> cells){sync(mc,cells,Set.of());}
     void sync(Minecraft mc,Map<Cell,BlockState> cells,Set<io.github.engineeringlogbook.core.WorkshopDesign.Link> links){
+        lastDesign=null;lastDesignRevision=-1;
         if(!invalid&&owner==mc.level&&snapshot.equals(cells)&&chainLinks.equals(links))return;
         cachedLayers=null;long started=System.nanoTime();boolean linksChanged=!chainLinks.equals(links);
         boolean reuse=virtual!=null&&owner==mc.level&&!ponderUnavailable;

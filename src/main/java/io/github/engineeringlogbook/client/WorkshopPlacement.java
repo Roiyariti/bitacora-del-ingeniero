@@ -91,28 +91,20 @@ final class WorkshopPlacement {
         Cell anchor=hit.cell();BlockState base=cells.get(anchor);Face face=KineticPlacement.face(anchor,hit.adjacent());
         if(face==null||base==null)return List.of();
         if(!smart)return List.of(choice(cells,level,hit.adjacent(),brush,anchor,0,false));
-        // Sail panels expand in the plane of the rotor, not along its rotation axis.
+        // Extend actual sails in their existing plane. Never force the bearing axis.
         if(WorkshopWindmill.sail(brush)){
-            Cell windmillBearing=WorkshopWindmill.bearingForMember(cells,anchor);
-            Axis normal=windmillBearing==null?null:WorkshopWindmill.axis(cells.get(windmillBearing));
-            int sign=windmillBearing==null?1:WorkshopWindmill.direction(cells.get(windmillBearing));
-            Cell seed=anchor;
-            if(WorkshopWindmill.bearing(base)){
-                Cell hub=WorkshopWindmill.hubForBearing(cells,anchor);
-                if(hub!=null&&WorkshopWindmill.hub(cells.get(hub)))seed=hub;else return List.of(new Choice(anchor,brush,anchor,0,false,false,"Primero coloca el bloque de unión delante del molino"));
+            if(WorkshopWindmill.bearing(base))return List.of(new Choice(anchor,brush,anchor,0,false,false,"Primero coloca el bloque de unión delante del molino"));
+            BlockState panel=WorkshopWindmill.inheritPanel(brush,base);
+            String facing=WorkshopWindmill.panelFacing(base);
+            if(io.github.engineeringlogbook.core.SailPlacement.normal(facing)!=null){
+                var targets=io.github.engineeringlogbook.core.SailPlacement.targets(anchor,facing,face,cells.keySet());
+                List<Choice> options=new ArrayList<>();
+                for(Cell target:targets)options.add(choice(cells,level,target,panel,anchor,0,true));
+                options.sort(Comparator.comparing((Choice q)->!q.valid()).thenComparing(q->!q.cell().equals(hit.adjacent())).thenComparingDouble(q->distance(camera,q.cell(),mx,my)));
+                if(!options.isEmpty())return List.copyOf(options);
+                return List.of(new Choice(anchor,panel,anchor,0,false,false,"Plano de vela ocupado · G para manual"));
             }
-            if(normal!=null){
-                final Axis n=normal;BlockState panel=WorkshopMechanics.with(brush,"facing",WorkshopWindmill.facing(n,sign));
-                LinkedHashMap<Cell,Choice> options=new LinkedHashMap<>();
-                if(seed.equals(anchor)&&face.axis()!=n)options.put(hit.adjacent(),choice(cells,level,hit.adjacent(),panel,anchor,0,true));
-                for(Axis a:Axis.values())if(a!=n)for(int d:new int[]{-1,1}){
-                    Cell target=KineticPlacement.offset(seed,a,d);
-                    options.putIfAbsent(target,choice(cells,level,target,panel,anchor,0,true));
-                }
-                List<Choice> ordered=new ArrayList<>(options.values());
-                ordered.sort(Comparator.comparing((Choice c)->!c.valid()).thenComparingDouble(c->distance(camera,c.cell(),mx,my)));
-                return List.copyOf(ordered);
-            }
+            return List.of(choice(cells,level,hit.adjacent(),panel,anchor,0,true));
         }
         if(WorkshopWindmill.bearing(base)&&WorkshopWindmill.hub(brush)&&WorkshopWindmill.axis(base)!=null){
             Cell front=KineticPlacement.offset(anchor,WorkshopWindmill.axis(base),WorkshopWindmill.direction(base));

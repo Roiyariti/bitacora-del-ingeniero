@@ -1,78 +1,68 @@
 #!/usr/bin/env bash
 set -euo pipefail
+if [[ "$(locale charmap 2>/dev/null || true)" != "UTF-8" ]]; then export LC_ALL=C.UTF-8; fi
 cd -- "$(dirname -- "$0")"
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT
-javac --release 21 -encoding UTF-8 -d "$TMP" src/main/java/io/github/engineeringlogbook/core/Planner.java tests/PlannerTest.java src/main/java/io/github/engineeringlogbook/client/ProcessVisual.java tests/ProcessVisualTest.java
+CORE=src/main/java/io/github/engineeringlogbook/core
+CLIENT=src/main/java/io/github/engineeringlogbook/client
+# Compile all dependency-free classes together; this also catches cross-module signature regressions.
+javac --release 21 -encoding UTF-8 -d "$TMP" "$CORE"/*.java "$CLIENT"/{ProcessVisual,BookLayout,GraphVisual,OverviewLayout,ProcessGuide,PlanSummary,GraphZoom,ToolbarLayout,BookHeaderLayout,BookPalette}.java tests/*.java
 java -cp "$TMP" PlannerTest
-
 java -cp "$TMP" io.github.engineeringlogbook.client.ProcessVisualTest
-javac --release 21 -encoding UTF-8 -d "$TMP" src/main/java/io/github/engineeringlogbook/client/BookLayout.java tests/BookLayoutTest.java
 java -cp "$TMP" io.github.engineeringlogbook.client.BookLayoutTest
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/client/GraphVisual.java tests/GraphVisualTest.java
+java -cp "$TMP" io.github.engineeringlogbook.client.BookHeaderLayoutTest
 java -cp "$TMP" io.github.engineeringlogbook.client.GraphVisualTest
-javac --release 21 -encoding UTF-8 -d "$TMP" src/main/java/io/github/engineeringlogbook/core/WorkshopDesign.java tests/WorkshopDesignTest.java
 java -cp "$TMP" WorkshopDesignTest
-javac --release 21 -encoding UTF-8 -d "$TMP" src/main/java/io/github/engineeringlogbook/client/OverviewLayout.java src/main/java/io/github/engineeringlogbook/client/ProcessGuide.java tests/OverviewLayoutTest.java
 java -cp "$TMP" io.github.engineeringlogbook.client.OverviewLayoutTest
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/WorkshopCamera.java tests/WorkshopCameraTest.java
 java -cp "$TMP" WorkshopCameraTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/KineticPreviewGraph.java tests/KineticPreviewGraphTest.java
 java -cp "$TMP" KineticPreviewGraphTest
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/client/PlanSummary.java tests/PlanSummaryTest.java
 java -cp "$TMP" io.github.engineeringlogbook.client.PlanSummaryTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/client/GraphZoom.java src/main/java/io/github/engineeringlogbook/client/ToolbarLayout.java tests/UiPolishTest.java
 java -cp "$TMP" io.github.engineeringlogbook.client.UiPolishTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/BeltPath.java src/main/java/io/github/engineeringlogbook/core/BeltMotion.java tests/BeltPathTest.java
 java -cp "$TMP" BeltPathTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/KineticPlacement.java tests/KineticPlacementTest.java
 java -cp "$TMP" KineticPlacementTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/TransmissionShape.java tests/TransmissionShapeTest.java
 java -cp "$TMP" TransmissionShapeTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/BeltNetwork.java src/main/java/io/github/engineeringlogbook/core/WorkshopClock.java tests/BeltNetworkTest.java tests/WorkshopClockTest.java
 java -cp "$TMP" BeltNetworkTest
 java -cp "$TMP" WorkshopClockTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/{PlanSlots,AtomicDraft,MotorSettings,SceneDelta,KineticPhase,KineticNetworks}.java tests/EngineeringCoreTest.java
 java -cp "$TMP" EngineeringCoreTest
 java -Dengineeringlogbook.workshopLimit=8192 -cp "$TMP" WorkshopDesignTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/{PowerSources,WheelSpace,GroupEdit}.java tests/PowerStageTest.java
 java -cp "$TMP" PowerStageTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/{SteamLayout,WorkshopView}.java tests/FoundationNextTest.java
 java -cp "$TMP" FoundationNextTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/CasingRules.java tests/CasingPhaseTest.java
 java -cp "$TMP" CasingPhaseTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/{RegulatedNetwork,WorkshopSelection,WorkshopVisibility}.java tests/EngineeringFoundationIII.java
 java -cp "$TMP" EngineeringFoundationIII
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/WindmillAssembly.java tests/WindmillAssemblyTest.java
 java -cp "$TMP" WindmillAssemblyTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/WindmillGuide.java tests/WindmillGuideTest.java
 java -cp "$TMP" WindmillGuideTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" tests/IntelligentPlannerTest.java
 java -cp "$TMP" IntelligentPlannerTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" tests/AlternativeRecipesTest.java
 java -cp "$TMP" AlternativeRecipesTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/SchematicImport.java tests/SchematicImportTest.java
 java -cp "$TMP" SchematicImportTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/RecipeViewMatch.java tests/RecipeViewMatchTest.java
 java -cp "$TMP" RecipeViewMatchTest
-
-javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$TMP" src/main/java/io/github/engineeringlogbook/core/{IndustrialLab,SchematicLibrary}.java tests/{IndustrialLabTest,SchematicLibraryTest}.java
 java -cp "$TMP" IndustrialLabTest
 java -cp "$TMP" SchematicLibraryTest
+java -cp "$TMP" RecipeIntelligenceTest
+java -cp "$TMP" GuideFlowTest
+java -cp "$TMP" ProgressiveGraphTest
+java -cp "$TMP" CoherentEngineeringTest
+java -cp "$TMP" FreeformWindmillTest
+java -cp "$TMP" AssemblyLogisticsTest
+java -cp "$TMP" WorkshopRefinementTest
+java -cp "$TMP" PhysicalTransportTest
+java -cp "$TMP" TransportationRefinementTest
+java -cp "$TMP" ContinuousTransportTest
+java -cp "$TMP" StabilityReviewTest
+java -cp "$TMP" ConsolidationTest
+java -cp "$TMP" io.github.engineeringlogbook.client.VisualSystemsTest
+java -cp "$TMP" io.github.engineeringlogbook.client.FoundationRefinementTest
+java -cp "$TMP" io.github.engineeringlogbook.client.FoundationDeepTest
+java -cp "$TMP" io.github.engineeringlogbook.client.FoundationFinalTest
+
+# Compile the actual adapter against tiny test doubles, separate from the mod's build.
+ADAPTER="$TMP/adapter"
+mkdir -p "$ADAPTER"
+javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$ADAPTER" $(find tests/adapter -name '*.java') src/main/java/io/github/engineeringlogbook/client/WorkshopTransport.java
+java -cp "$ADAPTER:$TMP" io.github.engineeringlogbook.client.WorkshopTransportAdapterTest
+
+# Actual skin classes, using a tiny fill recorder rather than Minecraft's GPU renderer.
+VISUAL="$TMP/visual"
+mkdir -p "$VISUAL"
+javac --release 21 -encoding UTF-8 -cp "$TMP" -d "$VISUAL" $(find tests/visual -name '*.java') "$CLIENT"/{BookSkin,OverlaySkin}.java
+java -cp "$VISUAL:$TMP" io.github.engineeringlogbook.client.BookSkinTest

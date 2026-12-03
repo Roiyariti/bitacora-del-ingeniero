@@ -14,7 +14,7 @@ import java.util.*;
 /** Read-only, scrollable process explanation, available from both book and sheet. */
 final class ProcessGuideScreen extends Screen {
     private net.minecraft.client.gui.Font bookFont;
-    private static final int INK=0xff292e2b,MUTED=0xff53605a,GOLD=0xff795122,PAPER=0xfff4e8cc;
+    private static final int INK=BookPalette.INK,MUTED=BookPalette.MUTED,GOLD=BookPalette.GOLD,PAPER=BookPalette.PAPER;
     private record Line(String text,String key,boolean heading){}
     private final Screen parent;private final RecipeCatalog recipes;private final Node node;
     private final List<Line> lines=new ArrayList<>();private final List<Hit> hits=new ArrayList<>();
@@ -29,15 +29,16 @@ final class ProcessGuideScreen extends Screen {
         heading(UiText.t("Objetivo"));item(node.material,recipes.name(node.material)+" · "+amount(node.material,node.demand));
         if(node.method==null){heading(UiText.t("Suministro"));line(UiText.legacy(node.reason));line(node.reason.equals("Elegir método")?UiText.t("Selecciona un método en el panel de detalles de la bitácora para desarrollar esta rama."):UiText.t("Consigue este material fuera de esta etapa y suminístralo al proceso que lo necesita."));return;}
         var m=node.method;heading(UiText.t("Equipo necesario · ")+UiText.machine(m.machine()));
-        Map<String,Long> equipment=new LinkedHashMap<>();for(String k:ProcessVisual.equipment(m.machine()))equipment.merge(k,Math.max(1,node.machines),Long::sum);equipment.forEach((k,v)->item(k,recipes.name(k)+" · ×"+v+UiText.t(" (estimado)")));
+        Map<String,Long> equipment=new LinkedHashMap<>();for(String k:recipes.equipment(m))equipment.merge(k,Math.max(1,node.machines),Long::sum);equipment.forEach((k,v)->item(k,recipes.name(k)+" · ×"+v+UiText.t(" (estimado)")));
         line(node.machines>0?node.machines+UiText.t(" estaciones estimadas")+(m.kinetic()?" · "+node.rpm+" RPM":""):UiText.t("Proceso manual / sin estación cinética."));
         heading(UiText.t("Preparación y ejecución"));if(!m.note().isBlank())line(m.note());int step=1;for(String s:ProcessGuide.steps(m.machine()))line((step++)+". "+UiText.t(s));
         heading(UiText.t("Entradas por operación y total del proyecto"));
         for(int i=0;i<m.inputs().size();i++){var in=m.inputs().get(i);String k=node.chosenInputs.get(i);item(k,recipes.name(k)+" · "+amount(k,in.amount())+UiText.t(" por operación · ")+amount(k,Planner.timesForDisplay(node.operations,in.amount()))+UiText.t(" en total")+(in.options().size()>1?UiText.t(" · alternativa seleccionada"):""));}
         if(m.inputs().isEmpty())line(UiText.t("Sin ingredientes consumidos por operación en el modelo de planificación."));
         for(String k:m.reusable())item(k,UiText.t("Preparación / reutilizable: ")+recipes.name(k));
-        heading(UiText.t("Resultados"));item(node.material,recipes.name(node.material)+" · "+amount(node.material,m.yield())+UiText.t(" por operación · ")+amount(node.material,node.produced)+UiText.t(" producidas en total"));
+        heading(UiText.t("Resultados"));if(m.probabilistic())item(node.material,recipes.name(node.material)+" · ~"+f(m.expectedYield())+UiText.t(" por operación · ")+"~"+f(Planner.expectedOutput(node))+" · "+UiText.t("Resultado esperado; no garantizado"));else item(node.material,recipes.name(node.material)+" · "+amount(node.material,m.yield())+UiText.t(" por operación · ")+amount(node.material,node.produced)+UiText.t(" producidas en total"));
         line(UiText.t("Sobrante previsto: ")+amount(node.material,node.surplus));
+        for(var out:recipes.yields(m))if(Double.isFinite(out.chance())&&out.chance()!=1)item(out.key(),recipes.name(out.key())+" ×"+out.amount()+" · "+UiText.t("Probabilidad: ")+String.format(Locale.ROOT,"%.3f%%",out.chance()*100)+" · "+UiText.t("Esperado por operación: ")+String.format(Locale.ROOT,"%.4f",out.amount()*out.chance()));
         for(var co:m.coproducts().entrySet())item(co.getKey(),UiText.t("Coproducto garantizado: ")+recipes.name(co.getKey())+" · "+amount(co.getKey(),Planner.timesForDisplay(node.operations,co.getValue()))+UiText.t(" en total (crédito externo si procede)"));
         heading(UiText.t("Capacidad estimada"));line(UiText.t("Operaciones: ")+node.operations+UiText.t(" · Tiempo/op: ")+f(node.seconds)+" s");
         line(UiText.t("Capacidad por estación: ")+f(node.rate)+UiText.t("/min · Total: ")+f(node.rate*Math.max(1,node.machines))+"/min");
@@ -48,7 +49,7 @@ final class ProcessGuideScreen extends Screen {
         int w=(right-left-6)/3;addRenderableWidget(new GuideButton(left,height-26,w,UiText.t("Volver"),this::onClose));addRenderableWidget(new GuideButton(left+w+3,height-26,w,UiText.t("Receta en EMI"),()->{String status=recipes.emiMethod(node);if(!status.isEmpty())message=UiText.legacy(status);}));addRenderableWidget(new GuideButton(left+2*w+6,height-26,w,UiText.t("Copiar guía"),()->{StringBuilder s=new StringBuilder();for(Line l:lines)s.append(l.text()).append('\n');minecraft.keyboardHandler.setClipboard(s.toString());message=UiText.t("Guía copiada");}));}
     private final class GuideButton extends Button {
         GuideButton(int x,int y,int w,String label,Runnable action){super(x,y,w,18,Component.literal(label),b->action.run(),DEFAULT_NARRATION);}
-        @Override protected void renderWidget(GuiGraphics g,int mx,int my,float dt){BookSkin.control(g,getX(),getY(),getWidth(),getHeight(),isHovered?0xfff3e7c5:0xffdfd1ae,0xffa38b62,isHovered||isFocused(),false);String s=bookFont.plainSubstrByWidth(getMessage().getString(),getWidth()-4);g.drawString(bookFont,s,getX()+(getWidth()-bookFont.width(s))/2,getY()+5,INK,false);}
+        @Override protected void renderWidget(GuiGraphics g,int mx,int my,float dt){BookSkin.control(g,getX(),getY(),getWidth(),getHeight(),isHovered?0xfff3e7c5:0xffdfd1ae,BookPalette.EDGE,isHovered||isFocused(),false);String s=bookFont.plainSubstrByWidth(getMessage().getString(),getWidth()-4);g.drawString(bookFont,s,getX()+(getWidth()-bookFont.width(s))/2,getY()+5,INK,false);}
     }
     private void show(String key){if(!recipes.emi(key))message=UiText.t("EMI no disponible para ")+recipes.name(key);}
     @Override public void renderBackground(GuiGraphics g,int mx,int my,float dt){}

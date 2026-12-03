@@ -1,0 +1,44 @@
+package io.github.engineeringlogbook.client;
+import io.github.engineeringlogbook.core.PhysicalTransport;
+import io.github.engineeringlogbook.core.FunnelPorts;
+import io.github.engineeringlogbook.core.PhysicalTransport.*;
+import io.github.engineeringlogbook.core.PhysicalTransport.Stack;
+import io.github.engineeringlogbook.core.WorkshopDesign.Cell;
+import net.minecraft.world.level.block.state.BlockState;
+import java.util.*;
+import java.util.function.Function;
+/** Adapter for isolated storage and distributed funnels. No live containers are accessed. */
+final class WorkshopTransport {
+ final PhysicalTransport engine=new PhysicalTransport();private record Storage(BlockState state,Store store){} private final Map<Cell,Storage> stores=new HashMap<>();private record Filter(BlockState state,String item){} private final Map<Cell,Filter> filters=new HashMap<>();
+ private static final Comparator<Cell> ORDER=Comparator.comparingInt(Cell::x).thenComparingInt(Cell::y).thenComparingInt(Cell::z);
+ private Map<Cell,BlockState> geometry=Map.of();private List<WorkshopMechanics.Belt> belts=List.of();private List<Cell> depots=List.of();private int ticks; private Map<Cell,Lane> laneAt=Map.of();private final Map<Cell,Integer> movedThisTick=new HashMap<>();private final Map<Cell,List<FunnelPorts.Candidate>> candidates=new HashMap<>();
+ static boolean storage(BlockState s){if(s==null)return false;String id=WorkshopMechanics.id(s);return Set.of("minecraft:chest","minecraft:trapped_chest","minecraft:barrel","create:depot","create:item_vault","minecraft:shulker_box").contains(id)||id.startsWith("minecraft:")&&id.endsWith("_shulker_box");}
+ static boolean funnel(BlockState s){return s!=null&&Set.of("create:andesite_funnel","create:brass_funnel","create:andesite_belt_funnel","create:brass_belt_funnel").contains(WorkshopMechanics.id(s));}
+ Store store(Cell p,BlockState s){return stores.computeIfAbsent(p,k->new Storage(s,new Store(WorkshopMechanics.id(s).equals("create:depot")?64:1728))).store();}
+ Map<Cell,Stack> depotItems(){Map<Cell,Stack> result=new HashMap<>();stores.forEach((p,s)->{if(WorkshopMechanics.id(s.state()).equals("create:depot")){Stack stack=s.store().peek();if(stack!=null)result.put(p,stack);}});return result;}
+ String filter(Cell p){var f=filters.get(p);return f==null?"":f.item();}void filter(Cell p,BlockState s,String id){filters.put(p,new Filter(s,id));}
+ void clear(){engine.clear();stores.clear();filters.clear();geometry=Map.of();belts=List.of();depots=List.of();laneAt=Map.of();movedThisTick.clear();candidates.clear();ticks=0;}
+ void sync(Map<Cell,BlockState> cells){if(geometry.equals(cells))return;geometry=Map.copyOf(cells);candidates.clear();depots=cells.entrySet().stream().filter(e->WorkshopMechanics.id(e.getValue()).equals("create:depot")).map(Map.Entry::getKey).sorted(ORDER).toList();belts=WorkshopMechanics.belts(cells).stream().filter(b->!Set.of("vertical","sideways").contains(WorkshopMechanics.prop(cells.get(b.cells().getFirst()),"slope"))).toList();stores.entrySet().removeIf(e->{boolean removed=!storage(cells.get(e.getKey()))||cells.get(e.getKey()).getBlock()!=e.getValue().state().getBlock();if(removed)engine.archive(e.getValue().store());return removed;});filters.entrySet().removeIf(e->!funnel(cells.get(e.getKey()))||cells.get(e.getKey()).getBlock()!=e.getValue().state().getBlock());}
+ List<Lane> lanes(WorkshopPreview scene){return belts.stream().map(b->new Lane(b.cells(),scene.running()?scene.transportSpeed(b.cells().getFirst()):0)).toList();}
+ void tick(Map<Cell,BlockState> cells,WorkshopPreview scene,Function<Cell,Port> machine,Set<Cell> reserved){sync(cells);movedThisTick.clear();var lanes=lanes(scene).stream().filter(l->!reserved.contains(l.start())).toList();Map<Cell,Lane> index=new HashMap<>();for(Lane l:lanes)for(Cell c:l.cells())index.put(c,l);laneAt=index;if(scene.running()&&++ticks%5==0)transferDepots(machine);Map<Cell,Port> sources=new HashMap<>(),sinks=new HashMap<>();for(Lane l:lanes)if(Math.abs(l.speed())>1e-6)for(Cell c:l.cells()){Port from=portOrDepot(c,true,machine),to=portOrDepot(c,false,machine);if(from!=null)sources.put(c,from);if(to!=null)sinks.put(c,to);}engine.tick(lanes,sources::get,sinks::get);}
+ private Port portOrDepot(Cell endpoint,boolean source,Function<Cell,Port> machine){Port direct=port(endpoint,source,machine);if(direct!=null)return direct;Lane l=laneAt.get(endpoint);if(l!=null&&Math.abs(l.speed())>1e-6){boolean atStart=endpoint.equals(l.cells().getFirst()),atEnd=endpoint.equals(l.cells().getLast());if(!(source?(l.speed()>0?atStart:atEnd):(l.speed()>0?atEnd:atStart)))return null;Cell inner=atStart?l.cells().get(1):l.cells().get(l.cells().size()-2);Cell adjacent=new Cell(2*endpoint.x()-inner.x(),2*endpoint.y()-inner.y(),2*endpoint.z()-inner.z());BlockState a=geometry.get(adjacent);if(a!=null&&WorkshopMechanics.id(a).equals("create:depot"))return store(adjacent,a);}return null;}
+ private void transferDepots(Function<Cell,Port> machine){for(Cell p:depots){Store depot=store(p,geometry.get(p));for(boolean source:new boolean[]{true,false}){Port other=port(p,source,machine);if(other==null||other==depot)continue;Port from=source?other:depot,to=source?depot:other;Stack stack=from.peek();if(stack==null)continue;int n=Math.max(0,Math.min(stack.count(),to.accept(stack)));if(n>0)from.remove(new Stack(stack.item(),n));}}}
+ static String mode(BlockState s){String shape=WorkshopMechanics.prop(s,"shape");return shape.equals("extended")||shape.equals("retracted")?"Modo automático":extracting(s)?"Extraer objetos":"Insertar objetos";}
+ static boolean extracting(BlockState s){return s!=null&&FunnelPorts.allows(WorkshopMechanics.prop(s,"extracting"),WorkshopMechanics.prop(s,"shape"),true);}
+ static BlockState invert(BlockState s){String ext=WorkshopMechanics.prop(s,"extracting"),shape=WorkshopMechanics.prop(s,"shape");if(!ext.isEmpty())return WorkshopMechanics.with(s,"extracting",ext.equals("true")?"false":"true");return shape.isEmpty()?s:WorkshopMechanics.with(s,"shape",FunnelPorts.reversedShape(shape));}
+ private Port port(Cell endpoint,boolean source,Function<Cell,Port> machine){List<Port> ports=new ArrayList<>();for(var c:candidates.computeIfAbsent(endpoint,p->FunnelPorts.allCandidates(p).stream().filter(a->funnel(geometry.get(a.funnel()))).toList())){Cell f=c.funnel();BlockState state=geometry.get(f);if(!funnel(state)||WorkshopMechanics.powered(geometry,f)||WorkshopMechanics.prop(state,"powered").equals("true"))continue;boolean beltFunnel=WorkshopMechanics.id(state).contains("_belt_funnel");if(!c.onBelt()&&beltFunnel)continue;if(!WorkshopMechanics.prop(state,"facing").equals(c.facing()))continue;String ext=WorkshopMechanics.prop(state,"extracting"),shape=WorkshopMechanics.prop(state,"shape");if(beltFunnel&&(shape.equals("extended")||shape.equals("retracted"))){var lane=laneAt.get(endpoint);if(lane==null||Math.abs(lane.speed())<1e-6)continue;String motion=WorkshopMechanics.prop(geometry.get(lane.cells().getFirst()),"facing");
+ boolean forward=lane.speed()>0;String effective=forward?motion:switch(motion){case "east"->"west";case "west"->"east";case "north"->"south";default->"north";};if(source!=effective.equals(c.facing()))continue;
+ }else if(!FunnelPorts.allows(ext,shape,source))continue;Cell attached=c.attached();BlockState a=geometry.get(attached);Port port=storage(a)?store(attached,a):machine.apply(attached);if(port==null)continue;String filter=filter(f);int limit=WorkshopMechanics.id(state).contains("andesite")?1:64;ports.add(new Port(){
+  private int remaining(){return Math.max(0,limit-movedThisTick.getOrDefault(f,0));}
+  public Stack peek(){return peek("");}
+  public Stack peek(String requested){if(remaining()==0||(!filter.isEmpty()&&!requested.isEmpty()&&!filter.equals(requested)))return null;Stack s=port.peek(filter.isEmpty()?requested:filter);return s==null?null:new Stack(s.item(),Math.min(remaining(),s.count()));}
+  public void remove(Stack s){port.remove(s);movedThisTick.merge(f,s.count(),Integer::sum);}
+  public int accept(Stack s){if(remaining()==0||(!filter.isEmpty()&&!filter.equals(s.item())))return 0;int n=port.accept(new Stack(s.item(),Math.min(remaining(),s.count())));if(n>0)movedThisTick.merge(f,n,Integer::sum);return n;}
+ });}if(ports.isEmpty())return null;if(ports.size()==1)return ports.getFirst();return new Port(){
+  private Port chosen;
+  public Stack peek(){return peek("");}
+  public Stack peek(String filter){chosen=null;for(Port p:ports){Stack s=p.peek(filter);if(s!=null){chosen=p;return s;}}return null;}
+  public void remove(Stack s){if(chosen==null)throw new IllegalStateException("No selected source");chosen.remove(s);chosen=null;}
+  public int accept(Stack s){int moved=0;for(Port p:ports){int n=p.accept(new Stack(s.item(),s.count()-moved));moved+=n;if(moved>=s.count())break;}return moved;}
+ };}
+}

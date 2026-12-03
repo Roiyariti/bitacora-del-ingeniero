@@ -20,6 +20,7 @@ final class ProcessVisual {
  case "Ahumador"->List.of("minecraft:smoker");
  case "Hoguera"->List.of("minecraft:campfire");
  case "Cortapiedras"->List.of("minecraft:stonecutter");
+ case "Elaboración mecánica"->List.of("create:mechanical_crafter");
  case "Manual"->List.of("minecraft:crafting_table");
  default->List.of();};}
  static int color(String machine){return switch(machine){case "Surtidor","Desagüe","Ventilador: lavado"->0xff64c7ee;case "Horno","Alto horno","Ahumador","Hoguera","Ventilador: almas"->0xffe0a16f;case "Manual","Cortapiedras"->0xffab9574;case "Taladro mecánico","Molino","Trituradoras"->0xff929ca0;case "Mezclador + cuenco"->0xffb57d47;case "Prensa","Prensa + cuenco"->0xffd5a443;default->0xffd0b578;};}

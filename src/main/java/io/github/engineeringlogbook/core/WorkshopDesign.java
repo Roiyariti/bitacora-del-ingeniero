@@ -19,12 +19,15 @@ public final class WorkshopDesign<S> {
         Change(Cell cell,T before,T after,Link link,boolean linkedBefore,boolean linkedAfter){this(cell,before,after,link,linkedBefore,linkedAfter,false,null,null);}
     }
     private final Map<Cell,Integer> settings=new HashMap<>();
+    private long revision;
+    public long revision(){return revision;}
     private final java.util.function.Function<S,Integer> initialRpm;
     public WorkshopDesign(){this(s->null);}
     public WorkshopDesign(java.util.function.Function<S,Integer> initialRpm){this.initialRpm=Objects.requireNonNull(initialRpm);}
-    public Map<Cell,Integer> motorSettings(){return Map.copyOf(settings);}
-    public void loadMotorSettings(Map<Cell,Integer> data){var checked=new HashMap<Cell,Integer>();for(var e:data.entrySet())if(cells.containsKey(e.getKey())&&initialRpm.apply(cells.get(e.getKey()))!=null){if(e.getValue()==null||Math.abs((long)e.getValue())>256)throw new IllegalArgumentException("RPM inválida");checked.put(e.getKey(),e.getValue());}settings.clear();settings.putAll(checked);for(var e:cells.entrySet()){Integer v=initialRpm.apply(e.getValue());if(v!=null)settings.putIfAbsent(e.getKey(),v);}}
-    private void applyRpm(Cell c,Integer v){if(v==null)settings.remove(c);else settings.put(c,v);}
+    private Map<Cell,Integer> motorSnapshot;
+    public Map<Cell,Integer> motorSettings(){if(motorSnapshot==null)motorSnapshot=Map.copyOf(settings);return motorSnapshot;}
+    public void loadMotorSettings(Map<Cell,Integer> data){var checked=new HashMap<Cell,Integer>();for(var e:data.entrySet())if(cells.containsKey(e.getKey())&&initialRpm.apply(cells.get(e.getKey()))!=null){if(e.getValue()==null||Math.abs((long)e.getValue())>256)throw new IllegalArgumentException("RPM inválida");checked.put(e.getKey(),e.getValue());}revision++;motorSnapshot=null;settings.clear();settings.putAll(checked);for(var e:cells.entrySet()){Integer v=initialRpm.apply(e.getValue());if(v!=null)settings.putIfAbsent(e.getKey(),v);}}
+    private void applyRpm(Cell c,Integer v){revision++;motorSnapshot=null;if(v==null)settings.remove(c);else settings.put(c,v);}
     public boolean setMotor(Cell c,Integer v){if(v!=null&&(!cells.containsKey(c)||initialRpm.apply(cells.get(c))==null||Math.abs((long)v)>256))throw new IllegalArgumentException("RPM inválida");Integer old=settings.get(c);if(Objects.equals(old,v))return false;applyRpm(c,v);record(new Change<>(c,null,null,null,false,false,true,old,v));return true;}
 
     private final Map<Cell,S> cells=new LinkedHashMap<>();
@@ -44,11 +47,13 @@ public final class WorkshopDesign<S> {
         boolean changed=false;int x=a.x,z=a.z,dx=Math.abs(b.x-x),dz=-Math.abs(b.z-z),sx=x<b.x?1:-1,sz=z<b.z?1:-1,err=dx+dz;
         while(true){Cell p=new Cell(x,a.y,z);if((!onlyEmpty||value==null||get(p)==null)&&allowed.test(p))changed|=put(p,value);if(x==b.x&&z==b.z)break;int e=2*err;if(e>=dz){err+=dz;x+=sx;}if(e<=dx){err+=dx;z+=sz;}}return changed;
     }
-    public Map<Cell,S> cells(){return Collections.unmodifiableMap(cells);}
-    public Set<Link> links(){return Collections.unmodifiableSet(links);}
+    private final Map<Cell,S> cellsView=Collections.unmodifiableMap(cells);
+    private final Set<Link> linksView=Collections.unmodifiableSet(links);
+    public Map<Cell,S> cells(){return cellsView;}
+    public Set<Link> links(){return linksView;}
     public boolean link(Link link,boolean add){if(add&&(!cells.containsKey(link.a())||!cells.containsKey(link.b())||links.size()>=LIMIT*2))return false;
         if(links.contains(link)==add)return false;applyLink(link,add);record(new Change<>(null,null,null,link,!add,add));return true;}
-    private void applyLink(Link link,boolean add){if(add)links.add(link);else links.remove(link);}
+    private void applyLink(Link link,boolean add){revision++;if(add)links.add(link);else links.remove(link);}
     private void record(Change<S> change){if(stroke!=null){stroke.add(change);redo.clear();}else remember(List.of(change));}
     public S get(Cell c){return cells.get(c);}
     public boolean put(Cell c,S value){
@@ -60,7 +65,7 @@ public final class WorkshopDesign<S> {
             Integer previous=old==null?null:initialRpm.apply(old);
             if(initial==null)setMotor(c,null);else if(previous==null||!settings.containsKey(c))setMotor(c,initial);}finally{if(own)endStroke();}return true;
     }
-    private void apply(Cell c,S v){if(v==null)cells.remove(c);else cells.put(c,v);}
+    private void apply(Cell c,S v){revision++;if(v==null)cells.remove(c);else cells.put(c,v);}
     public boolean undo(){endStroke();if(undo.isEmpty())return false;var cs=undo.removeLast();for(int i=cs.size()-1;i>=0;i--){var c=cs.get(i);if(c.rpmChange)applyRpm(c.cell,c.rpmBefore);else if(c.link!=null)applyLink(c.link,c.linkedBefore);else apply(c.cell,c.before);}redo.addLast(cs);return true;}
     public boolean redo(){endStroke();if(redo.isEmpty())return false;var cs=redo.removeLast();for(var c:cs)if(c.rpmChange)applyRpm(c.cell,c.rpmAfter);else if(c.link!=null)applyLink(c.link,c.linkedAfter);else apply(c.cell,c.after);undo.addLast(cs);return true;}
     public void replace(Map<Cell,S> next){replace(next,Set.of());}

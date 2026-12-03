@@ -8,9 +8,11 @@ final class ToolbarLayout {
         return new Slot(x,(col+1)*inner/count-col*inner/count);
     }
     static String shortLabel(String key,int width){
+        if(key.equals("Exportar proceso"))return width<95?"Exportar":"Exportar proceso";
+        if(key.equals("Compartir plano"))return width<100?"Compartir":"Compartir plano";
         if(width<47)return "";
-        return switch(key){case "Copiar guía"->"Copiar";case "Cargar papel"->"Papel";case "Añadir hojas"->"Hojas";case "Rama +/-"->"Rama";case "Ver todo"->"Todo";case "Actualizar"->"Actualizar";default->key;};
+        return switch(key){case "Copiar guía"->"Copiar";case "Ruta de fabricación"->"Ruta";case "Cargar papel"->"Papel";case "Añadir hojas"->"Hojas";case "Rama +/-"->"Rama";case "Ver todo"->"Todo";case "Actualizar"->"Actualizar";default->key;};
     }
-    static String symbol(String key){return switch(key){case "Nuevo"->"+";case "Actualizar"->"↻";case "Copiar guía"->"≡";case "Cargar papel"->"▤";case "Compartir"->"↑";case "Añadir hojas"->"⊕";case "Borrar"->"×";case "Anterior"->"‹";case "Siguiente"->"›";case "Vista"->"◇";case "Técnica"->"#";case "Edición"->"/";case "Rama +/-"->"±";case "Ver todo","Encajar"->"◎";case "Cerrar"->"×";default->"·";};}
+    static String symbol(String key){return switch(key){case "Nuevo"->"+";case "Actualizar"->"↻";case "Copiar guía"->"≡";case "Cargar papel"->"▤";case "Compartir","Compartir plano","Exportar proceso"->"↑";case "Ruta de fabricación","Ruta"->"→";case "Añadir hojas"->"⊕";case "Borrar"->"×";case "Anterior"->"‹";case "Siguiente"->"›";case "Vista"->"◇";case "Técnica"->"#";case "Edición"->"/";case "Rama +/-"->"±";case "Ver todo","Encajar"->"◎";case "Cerrar"->"×";default->"·";};}
     private ToolbarLayout(){}
 }

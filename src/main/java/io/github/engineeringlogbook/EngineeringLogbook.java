@@ -27,7 +27,7 @@ public final class EngineeringLogbook {
             super.appendHoverText(stack,context,lines,flag);
             var plans=BookData.plans(stack);
             if(sheet){if(plans.size()!=1){lines.add(UiText.component("Hoja en blanco: comparte un plano desde una bitácora."));return;}
-                var plan=plans.getFirst();lines.add(Component.literal(plan.name));lines.add(Component.literal(plan.amount+" × "+plan.target+" / "+plan.minutes+" min"));lines.add(UiText.component("Clic derecho: consultar plano"));lines.add(UiText.component("En una bitácora: Añadir hojas para importar"));
+                var plan=plans.getFirst();lines.add(Component.literal(plan.name));lines.add(Component.literal(plan.amount+" × "+plan.target+" / "+plan.minutes+" min"));lines.add(UiText.component(plan.guided?"Clic derecho: continuar ruta de fabricación":"Clic derecho: consultar plano"));lines.add(UiText.component("En una bitácora: Añadir hojas para importar"));
             }else{lines.add(Component.literal(UiText.t("Planos: ")+plans.size()+UiText.t("/20 · Papel: ")+BookData.paper(stack)+"/64"));if(BookData.damaged(stack)>0)lines.add(Component.literal(UiText.t("Planos dañados conservados: ")+BookData.damaged(stack)));lines.add(UiText.component("Clic derecho: abrir biblioteca y planificador"));lines.add(UiText.component("Atril: colocar / consultar · Agacharse + clic derecho: recoger"));}
         }
         @Override public InteractionResultHolder<ItemStack> use(Level level,Player player,InteractionHand hand){

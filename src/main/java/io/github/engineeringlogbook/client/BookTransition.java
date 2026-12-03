@@ -30,12 +30,12 @@ final class BookTransition {
                     for(int y=9;y<h-6;y+=13){g.fill(3,y,5,y+3,0xffb99058);g.fill(w-5,y,w-3,y+3,0xffb99058);}
                 }
                 // Show the actual open item during the opening animation, since the opaque book UI hides the player's hands.
-                if(t>.15&&t<.8){
-                    float size=(float)(Math.min(40,Math.min(w,h)*.25)*Math.sin(Math.PI*(t-.15)/.65));
+                if(t<.8){
+                    float size=(float)(Math.min(40,Math.min(w,h)*.25)*Math.sin(Math.PI*(t+.08)/.88));
                     if(size>2){g.flush();g.pose().pushPose();try{
                         g.pose().translate(w/2f,h/2f,10);g.pose().scale(size,-size,size);
                         var mc=net.minecraft.client.Minecraft.getInstance();
-                        mc.getItemRenderer().render(new net.minecraft.world.item.ItemStack(io.github.engineeringlogbook.EngineeringLogbook.BOOK.get()),net.minecraft.world.item.ItemDisplayContext.GUI,false,g.pose(),g.bufferSource(),net.minecraft.client.renderer.LightTexture.FULL_BRIGHT,net.minecraft.client.renderer.texture.OverlayTexture.NO_OVERLAY,BookModels.get(BookModels.OPEN));
+                        var baked=BookModels.get(t<.30?BookModels.CLOSED:BookModels.OPEN);if(baked!=mc.getModelManager().getMissingModel())mc.getItemRenderer().render(new net.minecraft.world.item.ItemStack(io.github.engineeringlogbook.EngineeringLogbook.BOOK.get()),net.minecraft.world.item.ItemDisplayContext.GUI,false,g.pose(),g.bufferSource(),net.minecraft.client.renderer.LightTexture.FULL_BRIGHT,net.minecraft.client.renderer.texture.OverlayTexture.NO_OVERLAY,baked);
                         g.flush();
                     }finally{g.pose().popPose();}}
                 }

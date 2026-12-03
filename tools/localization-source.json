@@ -4543,5 +4543,945 @@
     "es_es": "Optimización por inventario activa en esta sesión",
     "en_us": "Inventory optimization active for this session",
     "pt_br": "Otimização por inventário ativa nesta sessão"
+  },
+  "engineeringlogbook.ui.35873b09": {
+    "es_es": "Usar estimación",
+    "en_us": "Use estimate",
+    "pt_br": "Usar estimativa"
+  },
+  "engineeringlogbook.ui.abf1fdbf": {
+    "es_es": "Recomendado",
+    "en_us": "Recommended",
+    "pt_br": "Recomendado"
+  },
+  "engineeringlogbook.ui.c3f19c84": {
+    "es_es": "Producción garantizada",
+    "en_us": "Guaranteed production",
+    "pt_br": "Produção garantida"
+  },
+  "engineeringlogbook.ui.c5e399b2": {
+    "es_es": "Recursos difíciles",
+    "en_us": "Scarce resources",
+    "pt_br": "Recursos difíceis"
+  },
+  "engineeringlogbook.ui.fab536f2": {
+    "es_es": "Probabilística",
+    "en_us": "Probabilistic",
+    "pt_br": "Probabilística"
+  },
+  "engineeringlogbook.ui.4efa5577": {
+    "es_es": "Solo consulta EMI",
+    "en_us": "EMI reference only",
+    "pt_br": "Somente consulta EMI"
+  },
+  "engineeringlogbook.ui.4780e3aa": {
+    "es_es": "Todas las recetas",
+    "en_us": "All recipes",
+    "pt_br": "Todas as receitas"
+  },
+  "engineeringlogbook.ui.72b8e58a": {
+    "es_es": "Esperado por operación: ",
+    "en_us": "Expected per operation: ",
+    "pt_br": "Esperado por operação: "
+  },
+  "engineeringlogbook.ui.4b2a7388": {
+    "es_es": "Sin adaptador de cálculo; consulta la receta original.",
+    "en_us": "No calculation adapter; consult the original recipe.",
+    "pt_br": "Sem adaptador de cálculo; consulte a receita original."
+  },
+  "engineeringlogbook.ui.5f6ce820": {
+    "es_es": "Resultado esperado; no garantizado",
+    "en_us": "Expected result; not guaranteed",
+    "pt_br": "Resultado esperado; não garantido"
+  },
+  "engineeringlogbook.ui.a020811b": {
+    "es_es": "Plan probabilístico: rendimiento esperado, no garantizado",
+    "en_us": "Probabilistic plan: expected yield, not guaranteed",
+    "pt_br": "Plano probabilístico: rendimento esperado, não garantido"
+  },
+  "engineeringlogbook.ui.47da13e7": {
+    "es_es": "Simulación bloqueada: el plano tiene resultados probabilísticos.",
+    "en_us": "Simulation blocked: the plan contains probabilistic outputs.",
+    "pt_br": "Simulação bloqueada: o plano contém resultados probabilísticos."
+  },
+  "engineeringlogbook.ui.fdca429f": {
+    "es_es": "Más favorable que el actual",
+    "en_us": "More favorable than current",
+    "pt_br": "Mais favorável que o atual"
+  },
+  "engineeringlogbook.ui.fdf60afa": {
+    "es_es": "Menos favorable que el actual",
+    "en_us": "Less favorable than current",
+    "pt_br": "Menos favorável que o atual"
+  },
+  "engineeringlogbook.ui.7463552a": {
+    "es_es": "Equivalente según el criterio",
+    "en_us": "Equivalent under this objective",
+    "pt_br": "Equivalente segundo o critério"
+  },
+  "engineeringlogbook.ui.9a30b61d": {
+    "es_es": "Comparación no garantizada",
+    "en_us": "Non-guaranteed comparison",
+    "pt_br": "Comparação não garantida"
+  },
+  "engineeringlogbook.ui.2def58b3": {
+    "es_es": "Desarrollar bases: sí",
+    "en_us": "Expand base materials: on",
+    "pt_br": "Expandir materiais-base: sim"
+  },
+  "engineeringlogbook.ui.2def579a": {
+    "es_es": "Desarrollar bases: no",
+    "en_us": "Expand base materials: off",
+    "pt_br": "Expandir materiais-base: não"
+  },
+  "engineeringlogbook.ui.03ddf78e": {
+    "es_es": "Carga",
+    "en_us": "Load",
+    "pt_br": "Carga"
+  },
+  "engineeringlogbook.ui.a5eccbb2": {
+    "es_es": "Carga por etapa · mayor ocupación primero",
+    "en_us": "Stage load · highest utilization first",
+    "pt_br": "Carga por etapa · maior ocupação primeiro"
+  },
+  "engineeringlogbook.ui.4669a9ad": {
+    "es_es": "Ocupación · demanda / capacidad por minuto · estaciones",
+    "en_us": "Utilization · demand / capacity per minute · stations",
+    "pt_br": "Ocupação · demanda / capacidade por minuto · estações"
+  },
+  "engineeringlogbook.ui.c08f110f": {
+    "es_es": "Materiales externos",
+    "en_us": "External materials",
+    "pt_br": "Materiais externos"
+  },
+  "engineeringlogbook.ui.72705a0f": {
+    "es_es": "Cantidad por operación: ",
+    "en_us": "Amount per operation: ",
+    "pt_br": "Quantidade por operação: "
+  },
+  "engineeringlogbook.ui.047a819c": {
+    "es_es": "Consigue el material antes de continuar",
+    "en_us": "Obtain the material before continuing",
+    "pt_br": "Obtenha o material antes de continuar"
+  },
+  "engineeringlogbook.ui.1deec879": {
+    "es_es": "Consulta la guía para el montaje y los ingredientes",
+    "en_us": "Open the guide for assembly and ingredients",
+    "pt_br": "Abra o guia para montagem e ingredientes"
+  },
+  "engineeringlogbook.ui.8290bd0f": {
+    "es_es": "Entradas / total bruto",
+    "en_us": "Inputs / gross total",
+    "pt_br": "Entradas / total bruto"
+  },
+  "engineeringlogbook.ui.d378aad0": {
+    "es_es": "Equipo necesario",
+    "en_us": "Required equipment",
+    "pt_br": "Equipamento necessário"
+  },
+  "engineeringlogbook.ui.7c4ed1f0": {
+    "es_es": "Etapas",
+    "en_us": "Stages",
+    "pt_br": "Etapas"
+  },
+  "engineeringlogbook.ui.e1275ee4": {
+    "es_es": "Fluido: revisión manual",
+    "en_us": "Fluid: manual verification",
+    "pt_br": "Fluido: verificação manual"
+  },
+  "engineeringlogbook.ui.2ca7b0e4": {
+    "es_es": "Indexando alternativas de EMI…",
+    "en_us": "Indexing EMI alternatives…",
+    "pt_br": "Indexando alternativas do EMI…"
+  },
+  "engineeringlogbook.ui.45fd0fbd": {
+    "es_es": "Ingredientes alternativos",
+    "en_us": "Alternative ingredients",
+    "pt_br": "Ingredientes alternativos"
+  },
+  "engineeringlogbook.ui.8bd8f677": {
+    "es_es": "Inventario: ",
+    "en_us": "Inventory: ",
+    "pt_br": "Inventário: "
+  },
+  "engineeringlogbook.ui.5c99b17e": {
+    "es_es": "La hoja cambió; vuelve a abrirla",
+    "en_us": "The sheet changed; reopen it",
+    "pt_br": "A folha mudou; abra novamente"
+  },
+  "engineeringlogbook.ui.b6102af0": {
+    "es_es": "Las recetas cambiaron; exporta una guía nueva",
+    "en_us": "Recipes changed; export a new guide",
+    "pt_br": "As receitas mudaram; exporte um novo guia"
+  },
+  "engineeringlogbook.ui.74bc6250": {
+    "es_es": "No se pudo fijar la ruta exacta",
+    "en_us": "Could not pin the exact route",
+    "pt_br": "Não foi possível fixar a rota exata"
+  },
+  "engineeringlogbook.ui.24236954": {
+    "es_es": "Probabilidad individual no disponible",
+    "en_us": "Individual probability unavailable",
+    "pt_br": "Probabilidade individual indisponível"
+  },
+  "engineeringlogbook.ui.1899695d": {
+    "es_es": "Probabilidad: ",
+    "en_us": "Chance: ",
+    "pt_br": "Probabilidade: "
+  },
+  "engineeringlogbook.ui.a280e202": {
+    "es_es": "Resultado garantizado por operación",
+    "en_us": "Guaranteed output per operation",
+    "pt_br": "Resultado garantido por operação"
+  },
+  "engineeringlogbook.ui.00270c10": {
+    "es_es": "Ruta",
+    "en_us": "Route",
+    "pt_br": "Rota"
+  },
+  "engineeringlogbook.ui.7fd706cd": {
+    "es_es": "Ruta de fabricación paso a paso",
+    "en_us": "Step-by-step manufacturing route",
+    "pt_br": "Rota de fabricação passo a passo"
+  },
+  "engineeringlogbook.ui.8ac2cc0e": {
+    "es_es": "Ruta de fabricación",
+    "en_us": "Manufacturing route",
+    "pt_br": "Rota de fabricação"
+  },
+  "engineeringlogbook.ui.568fa0a0": {
+    "es_es": "Completado",
+    "en_us": "Completed",
+    "pt_br": "Concluído"
+  },
+  "engineeringlogbook.ui.7be24eb1": {
+    "es_es": "Esperando etapas previas",
+    "en_us": "Waiting for prerequisite stages",
+    "pt_br": "Aguardando etapas anteriores"
+  },
+  "engineeringlogbook.ui.808c6837": {
+    "es_es": "Resultado en inventario",
+    "en_us": "Output found in inventory",
+    "pt_br": "Resultado no inventário"
+  },
+  "engineeringlogbook.ui.9c027e3e": {
+    "es_es": "Por conseguir",
+    "en_us": "To obtain",
+    "pt_br": "A obter"
+  },
+  "engineeringlogbook.ui.26ce106e": {
+    "es_es": "Próxima pendiente",
+    "en_us": "Next incomplete",
+    "pt_br": "Próxima pendente"
+  },
+  "engineeringlogbook.ui.8bbf4c50": {
+    "es_es": "Exportar proceso",
+    "en_us": "Export process",
+    "pt_br": "Exportar processo"
+  },
+  "engineeringlogbook.ui.f6d0996c": {
+    "es_es": "Receta / Datos",
+    "en_us": "Recipe / Data",
+    "pt_br": "Receita / Dados"
+  },
+  "engineeringlogbook.ui.b23e19c2": {
+    "es_es": "La comprobación no consume objetos; confirma la etapa",
+    "en_us": "Checking does not consume items; confirm the stage",
+    "pt_br": "A verificação não consome itens; confirme a etapa"
+  },
+  "engineeringlogbook.ui.d61bdc24": {
+    "es_es": "Exporta a una hoja en blanco del inventario",
+    "en_us": "Export to a blank sheet in your inventory",
+    "pt_br": "Exporte para uma folha em branco no inventário"
+  },
+  "engineeringlogbook.ui.f949588d": {
+    "es_es": "Proceso exportado a la hoja",
+    "en_us": "Process exported to the sheet",
+    "pt_br": "Processo exportado para a folha"
+  },
+  "engineeringlogbook.ui.b99b96c7": {
+    "es_es": "Necesitas una hoja de bitácora en blanco",
+    "en_us": "You need a blank logbook sheet",
+    "pt_br": "Você precisa de uma folha de diário em branco"
+  },
+  "engineeringlogbook.ui.8c30f154": {
+    "es_es": "Progreso guardado en la hoja",
+    "en_us": "Progress saved on the sheet",
+    "pt_br": "Progresso salvo na folha"
+  },
+  "engineeringlogbook.ui.e7a7df77": {
+    "es_es": "No se pudo guardar el progreso",
+    "en_us": "Could not save progress",
+    "pt_br": "Não foi possível salvar o progresso"
+  },
+  "engineeringlogbook.ui.a6b45e78": {
+    "es_es": "La hoja no contiene una guía válida",
+    "en_us": "The sheet does not contain a valid guide",
+    "pt_br": "A folha não contém um guia válido"
+  },
+  "engineeringlogbook.ui.c6dca988": {
+    "es_es": "Guía inválida",
+    "en_us": "Invalid guide",
+    "pt_br": "Guia inválido"
+  },
+  "engineeringlogbook.ui.019159bd": {
+    "es_es": "No se exportó la guía",
+    "en_us": "Guide was not exported",
+    "pt_br": "O guia não foi exportado"
+  },
+  "engineeringlogbook.ui.6a98803e": {
+    "es_es": "Clic derecho: continuar ruta de fabricación",
+    "en_us": "Right-click: continue manufacturing route",
+    "pt_br": "Clique direito: continuar rota de fabricação"
+  },
+  "engineeringlogbook.ui.047f23c7": {
+    "es_es": "Nodos",
+    "en_us": "Nodes",
+    "pt_br": "Nós"
+  },
+  "engineeringlogbook.ui.28517983": {
+    "es_es": "Compartir plano",
+    "en_us": "Share blueprint",
+    "pt_br": "Compartilhar plano"
+  },
+  "engineeringlogbook.ui.ae711761": {
+    "es_es": "Guía paso a paso",
+    "en_us": "Step-by-step guide",
+    "pt_br": "Guia passo a passo"
+  },
+  "engineeringlogbook.ui.c5b67fa2": {
+    "es_es": "Nodos desbloqueados: ",
+    "en_us": "Unlocked nodes: ",
+    "pt_br": "Nós desbloqueados: "
+  },
+  "engineeringlogbook.ui.119dfd2f": {
+    "es_es": "Exportar la ruta progresiva a una hoja de bitácora en blanco",
+    "en_us": "Export the progressive route to a blank logbook sheet",
+    "pt_br": "Exportar a rota progressiva para uma folha de diário em branco"
+  },
+  "engineeringlogbook.ui.3d8b9376": {
+    "es_es": "Volver a la lista de etapas",
+    "en_us": "Return to the stage list",
+    "pt_br": "Voltar à lista de etapas"
+  },
+  "engineeringlogbook.ui.267bf2b5": {
+    "es_es": "Gráfico de etapas completadas",
+    "en_us": "Graph of completed stages",
+    "pt_br": "Gráfico de etapas concluídas"
+  },
+  "engineeringlogbook.ui.39b3dc10": {
+    "es_es": "Alternar vista compacta, expandida y técnica",
+    "en_us": "Switch compact, expanded and technical views",
+    "pt_br": "Alternar as visualizações compacta, expandida e técnica"
+  },
+  "engineeringlogbook.ui.5ed7ed7d": {
+    "es_es": "Mostrar datos técnicos en los nodos",
+    "en_us": "Show technical data in nodes",
+    "pt_br": "Mostrar dados técnicos nos nós"
+  },
+  "engineeringlogbook.ui.acb9bd6b": {
+    "es_es": "Activar o desactivar el desplazamiento de fichas",
+    "en_us": "Enable or disable moving cards",
+    "pt_br": "Ativar ou desativar o deslocamento de cartões"
+  },
+  "engineeringlogbook.ui.1da9575c": {
+    "es_es": "Plegar o desplegar dependencias del nodo seleccionado",
+    "en_us": "Collapse or expand dependencies of the selected node",
+    "pt_br": "Recolher ou expandir dependências do nó selecionado"
+  },
+  "engineeringlogbook.ui.984bb195": {
+    "es_es": "Desplegar todas las ramas y encajar el gráfico",
+    "en_us": "Expand all branches and fit the graph",
+    "pt_br": "Expandir todos os ramos e enquadrar o gráfico"
+  },
+  "engineeringlogbook.ui.363ea6e2": {
+    "es_es": "Usa Exportar proceso o Compartir plano desde la bitácora.",
+    "en_us": "Use Export process or Share blueprint from the logbook.",
+    "pt_br": "Use Exportar processo ou Compartilhar plano no diário."
+  },
+  "engineeringlogbook.ui.3a466e7e": {
+    "es_es": "Completa la primera etapa para desbloquear el gráfico",
+    "en_us": "Complete the first stage to unlock the graph",
+    "pt_br": "Conclua a primeira etapa para desbloquear o gráfico"
+  },
+  "engineeringlogbook.ui.01843034": {
+    "es_es": "Completa las etapas en orden; consulta Nodos para ver tu progreso",
+    "en_us": "Complete stages in order; open Nodes to view your progress",
+    "pt_br": "Conclua as etapas em ordem; abra Nós para ver seu progresso"
+  },
+  "engineeringlogbook.ui.03e878c9": {
+    "es_es": "Desmarcar elimina esta etapa y las posteriores",
+    "en_us": "Unmarking clears this stage and all following stages",
+    "pt_br": "Desmarcar remove esta etapa e as posteriores"
+  },
+  "engineeringlogbook.ui.895ac95c": {
+    "es_es": "Resuelve los ciclos o métodos pendientes antes de exportar",
+    "en_us": "Resolve cycles or pending methods before exporting",
+    "pt_br": "Resolva os ciclos ou métodos pendentes antes de exportar"
+  },
+  "engineeringlogbook.ui.63ea5908": {
+    "es_es": "Resuelve los ciclos o métodos pendientes antes de simular",
+    "en_us": "Resolve cycles or pending methods before simulating",
+    "pt_br": "Resolva os ciclos ou métodos pendentes antes de simular"
+  },
+  "engineeringlogbook.ui.407d398d": {
+    "es_es": "Reciclaje circular: requiere el propio producto",
+    "en_us": "Circular recycling: requires the product itself",
+    "pt_br": "Reciclagem circular: requer o próprio produto"
+  },
+  "engineeringlogbook.ui.c6bc0bce": {
+    "es_es": "Asignado al proyecto: ",
+    "en_us": "Allocated to project: ",
+    "pt_br": "Alocado ao projeto: "
+  },
+  "engineeringlogbook.ui.55702ef6": {
+    "es_es": "Verde: asignado al proyecto · inventario principal",
+    "en_us": "Green: allocated to project · main inventory",
+    "pt_br": "Verde: alocado ao projeto · inventário principal"
+  },
+  "engineeringlogbook.ui.a5be45e9": {
+    "es_es": "Materiales y equipo del proyecto",
+    "en_us": "Project materials and equipment",
+    "pt_br": "Materiais e equipamentos do projeto"
+  },
+  "engineeringlogbook.ui.fdcc0629": {
+    "es_es": "Inventario virtual de máquina",
+    "en_us": "Virtual machine inventory",
+    "pt_br": "Inventário virtual da máquina"
+  },
+  "engineeringlogbook.ui.8ea9f54c": {
+    "es_es": "Inventario virtual de máquina (N)",
+    "en_us": "Virtual machine inventory (N)",
+    "pt_br": "Inventário virtual da máquina (N)"
+  },
+  "engineeringlogbook.ui.e7626c0c": {
+    "es_es": "Selecciona primero una máquina",
+    "en_us": "Select a machine first",
+    "pt_br": "Selecione primeiro uma máquina"
+  },
+  "engineeringlogbook.ui.27464b4e": {
+    "es_es": "Inventario virtual aún no admitido para este bloque",
+    "en_us": "Virtual inventory not supported for this block yet",
+    "pt_br": "Inventário virtual ainda não suportado para este bloco"
+  },
+  "engineeringlogbook.ui.991abe48": {
+    "es_es": "Coloca un depósito dos bloques debajo de la prensa",
+    "en_us": "Place a depot two blocks below the press",
+    "pt_br": "Coloque um depósito dois blocos abaixo da prensa"
+  },
+  "engineeringlogbook.ui.ea016ce0": {
+    "es_es": "Coloca dos trituradoras paralelas con un bloque libre entre ellas",
+    "en_us": "Place two parallel crushing wheels with one empty block between them",
+    "pt_br": "Coloque duas rodas trituradoras paralelas com um bloco livre entre elas"
+  },
+  "engineeringlogbook.ui.c17a74e5": {
+    "es_es": "Coloca agua delante del ventilador",
+    "en_us": "Place water in front of the fan",
+    "pt_br": "Coloque água na frente do ventilador"
+  },
+  "engineeringlogbook.ui.623dbf7f": {
+    "es_es": "Sin receta virtual compatible",
+    "en_us": "No compatible virtual recipe",
+    "pt_br": "Sem receita virtual compatível"
+  },
+  "engineeringlogbook.ui.a467bc70": {
+    "es_es": "Vacía el inventario virtual antes de cambiar receta",
+    "en_us": "Empty the virtual inventory before changing recipes",
+    "pt_br": "Esvazie o inventário virtual antes de trocar a receita"
+  },
+  "engineeringlogbook.ui.08a00176": {
+    "es_es": "Marcha cinética",
+    "en_us": "Kinetic power",
+    "pt_br": "Energia cinética"
+  },
+  "engineeringlogbook.ui.d822da6d": {
+    "es_es": "Añadir 1",
+    "en_us": "Add 1",
+    "pt_br": "Adicionar 1"
+  },
+  "engineeringlogbook.ui.2c387402": {
+    "es_es": "Añadir 64",
+    "en_us": "Add 64",
+    "pt_br": "Adicionar 64"
+  },
+  "engineeringlogbook.ui.a07f1ead": {
+    "es_es": "Retirar salida",
+    "en_us": "Take output",
+    "pt_br": "Retirar saída"
+  },
+  "engineeringlogbook.ui.f9e37d4d": {
+    "es_es": "Vaciar virtual",
+    "en_us": "Clear virtual",
+    "pt_br": "Limpar virtual"
+  },
+  "engineeringlogbook.ui.f7d605ca": {
+    "es_es": "Pulsa Vaciar virtual otra vez para confirmar",
+    "en_us": "Press Clear virtual again to confirm",
+    "pt_br": "Pressione Limpar virtual novamente para confirmar"
+  },
+  "engineeringlogbook.ui.341f15dd": {
+    "es_es": "Pausado",
+    "en_us": "Paused",
+    "pt_br": "Pausado"
+  },
+  "engineeringlogbook.ui.3e8eaca5": {
+    "es_es": "Sin potencia",
+    "en_us": "No power / setup",
+    "pt_br": "Sem potência / montagem"
+  },
+  "engineeringlogbook.ui.b0bcbc0c": {
+    "es_es": "Faltan entradas",
+    "en_us": "Missing inputs",
+    "pt_br": "Faltam entradas"
+  },
+  "engineeringlogbook.ui.a43f3360": {
+    "es_es": "Salida llena",
+    "en_us": "Output full",
+    "pt_br": "Saída cheia"
+  },
+  "engineeringlogbook.ui.8ff3ee1c": {
+    "es_es": "Procesando",
+    "en_us": "Processing",
+    "pt_br": "Processando"
+  },
+  "engineeringlogbook.ui.e31f9222": {
+    "es_es": "Entrada virtual",
+    "en_us": "Virtual input",
+    "pt_br": "Entrada virtual"
+  },
+  "engineeringlogbook.ui.9dd9e513": {
+    "es_es": "Salida virtual",
+    "en_us": "Virtual output",
+    "pt_br": "Saída virtual"
+  },
+  "engineeringlogbook.ui.589320ea": {
+    "es_es": "Solo virtual · tiempos estimados · salidas garantizadas",
+    "en_us": "Virtual only · estimated timing · guaranteed outputs",
+    "pt_br": "Somente virtual · tempos estimados · saídas garantidas"
+  },
+  "engineeringlogbook.ui.7b49102b": {
+    "es_es": "Pieza del rotor añadida",
+    "en_us": "Rotor part added",
+    "pt_br": "Peça do rotor adicionada"
+  },
+  "engineeringlogbook.ui.a73512be": {
+    "es_es": "Elige un bloque y pulsa el soporte",
+    "en_us": "Choose a block and click the bearing",
+    "pt_br": "Escolha um bloco e clique no suporte"
+  },
+  "engineeringlogbook.ui.59c9642f": {
+    "es_es": "Piezas conectadas: ",
+    "en_us": "Connected parts: ",
+    "pt_br": "Peças conectadas: "
+  },
+  "engineeringlogbook.ui.682a580e": {
+    "es_es": "Parar molino",
+    "en_us": "Stop windmill",
+    "pt_br": "Parar moinho de vento"
+  },
+  "engineeringlogbook.ui.a0433385": {
+    "es_es": "Iniciar molino",
+    "en_us": "Start windmill",
+    "pt_br": "Iniciar moinho de vento"
+  },
+  "engineeringlogbook.ui.26e6aa6c": {
+    "es_es": "Apunta a una cara libre del rotor",
+    "en_us": "Point at a free rotor face",
+    "pt_br": "Aponte para uma face livre do rotor"
+  },
+  "engineeringlogbook.ui.4b1d7427": {
+    "es_es": "Ensamblaje por ciclos; rendimiento esperado y tiempos estimados.",
+    "en_us": "Looped assembly; expected yield and estimated times.",
+    "pt_br": "Montagem por ciclos; rendimento esperado e tempos estimados."
+  },
+  "engineeringlogbook.ui.0b2300d2": {
+    "es_es": "Selecciona un proceso admitido para ensamblar",
+    "en_us": "Select a supported process to assemble",
+    "pt_br": "Selecione um processo compatível para montar"
+  },
+  "engineeringlogbook.ui.fbf9b124": {
+    "es_es": "Montaje automático aún no admitido para esta receta",
+    "en_us": "Automatic assembly is not supported for this recipe yet",
+    "pt_br": "Montagem automática ainda não disponível para esta receita"
+  },
+  "engineeringlogbook.ui.07d03ca2": {
+    "es_es": "Autoensamblar",
+    "en_us": "Auto-assemble",
+    "pt_br": "Automontar"
+  },
+  "engineeringlogbook.ui.9cd7f547": {
+    "es_es": "Generar montaje editable de la receta seleccionada en el taller",
+    "en_us": "Generate an editable workshop assembly for the selected recipe",
+    "pt_br": "Gerar montagem editável da receita selecionada na oficina"
+  },
+  "engineeringlogbook.ui.03e162e0": {
+    "es_es": "Ciclo",
+    "en_us": "Cycle",
+    "pt_br": "Ciclo"
+  },
+  "engineeringlogbook.ui.04028ae3": {
+    "es_es": "Etapa",
+    "en_us": "Step",
+    "pt_br": "Etapa"
+  },
+  "engineeringlogbook.ui.674df0ad": {
+    "es_es": "Prueba por etapas; retorno virtual, no transporte físico.",
+    "en_us": "Step simulation; virtual return, not physical transport.",
+    "pt_br": "Teste por etapas; retorno virtual, não transporte físico."
+  },
+  "engineeringlogbook.ui.78369368": {
+    "es_es": "Pieza inicial",
+    "en_us": "Starting piece",
+    "pt_br": "Peça inicial"
+  },
+  "engineeringlogbook.ui.300ec602": {
+    "es_es": "Sin ingrediente adicional",
+    "en_us": "No additional ingredient",
+    "pt_br": "Sem ingrediente adicional"
+  },
+  "engineeringlogbook.ui.2b328725": {
+    "es_es": "Una estación por paso; retorno manual entre ciclos.",
+    "en_us": "One station per step; physical return between loops is manual.",
+    "pt_br": "Uma estação por etapa; retorno físico manual entre ciclos."
+  },
+  "engineeringlogbook.ui.6bf29e3d": {
+    "es_es": "Motores creativos de prueba; no consume recursos reales.",
+    "en_us": "Creative test motors; no real resources consumed.",
+    "pt_br": "Motores criativos de teste; não consome recursos reais."
+  },
+  "engineeringlogbook.ui.3fb50a54": {
+    "es_es": "Abre el inventario de la máquina y selecciona una receta antes de enlazar",
+    "en_us": "Open machine inventory and select a recipe before linking",
+    "pt_br": "Abra o inventário da máquina e selecione uma receita antes de vincular"
+  },
+  "engineeringlogbook.ui.6ff8c9bd": {
+    "es_es": "Origen virtual fijado; selecciona destino y pulsa Ctrl+L",
+    "en_us": "Virtual source selected; select destination and press Ctrl+L",
+    "pt_br": "Origem virtual definida; selecione o destino e pressione Ctrl+L"
+  },
+  "engineeringlogbook.ui.6776fd49": {
+    "es_es": "Ruta virtual eliminada",
+    "en_us": "Virtual route removed",
+    "pt_br": "Rota virtual removida"
+  },
+  "engineeringlogbook.ui.d73caf60": {
+    "es_es": "Las recetas no comparten una salida y entrada compatibles",
+    "en_us": "Recipes have no compatible output and input",
+    "pt_br": "As receitas não têm saída e entrada compatíveis"
+  },
+  "engineeringlogbook.ui.07515b51": {
+    "es_es": "Ruta virtual creada · Ctrl+L dos veces en origen para borrar",
+    "en_us": "Virtual route created · Ctrl+L twice on source to remove",
+    "pt_br": "Rota virtual criada · Ctrl+L duas vezes na origem para remover"
+  },
+  "engineeringlogbook.ui.9be5402a": {
+    "es_es": "Genera un montaje secuencial intacto antes de simular",
+    "en_us": "Generate an intact sequential assembly before simulating",
+    "pt_br": "Gere uma montagem sequencial intacta antes de simular"
+  },
+  "engineeringlogbook.ui.70eb8546": {
+    "es_es": "No hay espacio libre para el montaje automático",
+    "en_us": "No free space for automatic assembly",
+    "pt_br": "Sem espaço livre para montagem automática"
+  },
+  "engineeringlogbook.ui.fe6199f9": {
+    "es_es": "No se pudo preparar el montaje automático",
+    "en_us": "Could not prepare automatic assembly",
+    "pt_br": "Não foi possível preparar a montagem automática"
+  },
+  "engineeringlogbook.ui.36aab751": {
+    "es_es": "Montaje generado · Secuencia para simular · Ctrl+Z deshace",
+    "en_us": "Assembly generated · Sequence to simulate · Ctrl+Z undoes",
+    "pt_br": "Montagem gerada · Sequência para simular · Ctrl+Z desfaz"
+  },
+  "engineeringlogbook.ui.ab280902": {
+    "es_es": "Ensamblaje secuencial",
+    "en_us": "Sequenced assembly",
+    "pt_br": "Montagem sequencial"
+  },
+  "engineeringlogbook.ui.d6284270": {
+    "es_es": "Montaje automático",
+    "en_us": "Automatic assembly",
+    "pt_br": "Montagem automática"
+  },
+  "engineeringlogbook.ui.3b080f4a": {
+    "es_es": "Montar en taller",
+    "en_us": "Build in workshop",
+    "pt_br": "Montar na oficina"
+  },
+  "engineeringlogbook.ui.5079638e": {
+    "es_es": "Secuencia",
+    "en_us": "Sequence",
+    "pt_br": "Sequência"
+  },
+  "engineeringlogbook.ui.fc1cc64a": {
+    "es_es": "Simulación secuencial",
+    "en_us": "Sequential simulation",
+    "pt_br": "Simulação sequencial"
+  },
+  "engineeringlogbook.ui.44562b08": {
+    "es_es": "Enlazar inventarios virtuales",
+    "en_us": "Link virtual inventories",
+    "pt_br": "Vincular inventários virtuais"
+  },
+  "engineeringlogbook.ui.f0cb2a82": {
+    "es_es": "Ctrl + L",
+    "en_us": "Ctrl + L",
+    "pt_br": "Ctrl + L"
+  },
+  "engineeringlogbook.ui.b7795b9e": {
+    "es_es": "Repite los pasos de la receta en orden, manteniendo la pieza incompleta entre estaciones.",
+    "en_us": "Repeat the recipe steps in order, retaining the incomplete piece between stations.",
+    "pt_br": "Repita as etapas da receita em ordem, mantendo a peça incompleta entre estações."
+  },
+  "engineeringlogbook.ui.bd2e6a6b": {
+    "es_es": "Usa Autoensamblar para preparar una fila de prueba; suministra los ingredientes y devuelve la pieza al inicio cuando haya más ciclos.",
+    "en_us": "Use Auto-assemble to prepare a test row; supply ingredients and return the piece to the start for further loops.",
+    "pt_br": "Use Automontar para preparar uma linha de teste; forneça os ingredientes e retorne a peça ao início quando houver mais ciclos."
+  },
+  "engineeringlogbook.ui.069bfb77": {
+    "es_es": "Consulta en EMI las probabilidades finales y recoge los resultados después del último ciclo.",
+    "en_us": "Check final probabilities in EMI and collect results after the last loop.",
+    "pt_br": "Consulte as probabilidades finais no EMI e recolha os resultados após o último ciclo."
+  },
+  "engineeringlogbook.ui.ba3bcf7c": {
+    "es_es": "Rutas virtuales",
+    "en_us": "Virtual routes",
+    "pt_br": "Rotas virtuais"
+  },
+  "engineeringlogbook.ui.611ad2e0": {
+    "es_es": "Objetos transferidos",
+    "en_us": "Transferred items",
+    "pt_br": "Itens transferidos"
+  },
+  "engineeringlogbook.ui.df353f41": {
+    "es_es": "Inspección",
+    "en_us": "Inspect",
+    "pt_br": "Inspeção"
+  },
+  "engineeringlogbook.ui.c421d9e6": {
+    "es_es": "Inspección: pasa el cursor · clic fija · Esc vuelve",
+    "en_us": "Inspect: hover · click to pin · Esc to exit",
+    "pt_br": "Inspeção: passe o cursor · clique para fixar · Esc para sair"
+  },
+  "engineeringlogbook.ui.34740759": {
+    "es_es": "Velocidad de rotación",
+    "en_us": "Rotation speed",
+    "pt_br": "Velocidade de rotação"
+  },
+  "engineeringlogbook.ui.665fc5bb": {
+    "es_es": "Estrés de la red",
+    "en_us": "Network stress",
+    "pt_br": "Estresse da rede"
+  },
+  "engineeringlogbook.ui.9bef93e6": {
+    "es_es": "Consumo",
+    "en_us": "Stress impact",
+    "pt_br": "Consumo"
+  },
+  "engineeringlogbook.ui.fa1f63d2": {
+    "es_es": "Capacidad",
+    "en_us": "Capacity",
+    "pt_br": "Capacidade"
+  },
+  "engineeringlogbook.ui.3835bdc0": {
+    "es_es": "Capacidad restante",
+    "en_us": "Remaining capacity",
+    "pt_br": "Capacidade restante"
+  },
+  "engineeringlogbook.ui.b70dce95": {
+    "es_es": "Datos cinéticos no disponibles",
+    "en_us": "Kinetic data unavailable",
+    "pt_br": "Dados cinéticos indisponíveis"
+  },
+  "engineeringlogbook.ui.0e13cf93": {
+    "es_es": "Sin rotación",
+    "en_us": "No rotation",
+    "pt_br": "Sem rotação"
+  },
+  "engineeringlogbook.ui.9fa73ce6": {
+    "es_es": "Red en marcha",
+    "en_us": "Network running",
+    "pt_br": "Rede em funcionamento"
+  },
+  "engineeringlogbook.ui.6565cdd7": {
+    "es_es": "Valores simulados · no medición del mundo",
+    "en_us": "Simulated values · not world measurements",
+    "pt_br": "Valores simulados · não são medições do mundo"
+  },
+  "engineeringlogbook.ui.3c22396b": {
+    "es_es": "INSPECTOR CINÉTICO",
+    "en_us": "KINETIC INSPECTOR",
+    "pt_br": "INSPETOR CINÉTICO"
+  },
+  "engineeringlogbook.ui.eab32c07": {
+    "es_es": "Apunta a un mecanismo",
+    "en_us": "Point at a mechanism",
+    "pt_br": "Aponte para um mecanismo"
+  },
+  "engineeringlogbook.ui.9012c978": {
+    "es_es": "Lectura fijada · clic para cambiar",
+    "en_us": "Pinned reading · click to change",
+    "pt_br": "Leitura fixada · clique para alterar"
+  },
+  "engineeringlogbook.ui.8edd87b5": {
+    "es_es": "Lectura en directo",
+    "en_us": "Live reading",
+    "pt_br": "Leitura em tempo real"
+  },
+  "engineeringlogbook.ui.e91258d7": {
+    "es_es": "Apunta a un bloque para interactuar",
+    "en_us": "Point at a block to interact",
+    "pt_br": "Aponte para um bloco para interagir"
+  },
+  "engineeringlogbook.ui.efcff0a2": {
+    "es_es": "Sin acción virtual específica · datos disponibles en Inspección",
+    "en_us": "No dedicated virtual action · see Inspect",
+    "pt_br": "Sem ação virtual específica · consulte Inspeção"
+  },
+  "engineeringlogbook.ui.98739505": {
+    "es_es": "Control virtual activado",
+    "en_us": "Virtual control enabled",
+    "pt_br": "Controle virtual ativado"
+  },
+  "engineeringlogbook.ui.f9fe8027": {
+    "es_es": "Control virtual desactivado",
+    "en_us": "Virtual control disabled",
+    "pt_br": "Controle virtual desativado"
+  },
+  "engineeringlogbook.ui.b3016aeb": {
+    "es_es": "Control local desactivado · redstone externa activa",
+    "en_us": "Local control disabled · external redstone active",
+    "pt_br": "Controle local desativado · redstone externa ativa"
+  },
+  "engineeringlogbook.ui.f8157484": {
+    "es_es": "Velas: heredan el plano · R/G manual",
+    "en_us": "Sails inherit the plane · R/G manual",
+    "pt_br": "Velas herdam o plano · R/G manual"
+  },
+  "engineeringlogbook.ui.c97f546a": {
+    "es_es": "Plano de vela ocupado · G para manual",
+    "en_us": "Sail plane occupied · G for manual",
+    "pt_br": "Plano da vela ocupado · G para modo manual"
+  },
+  "engineeringlogbook.ui.4aaab63b": {
+    "es_es": "Inspección cinética (Q) · clic fija lectura",
+    "en_us": "Kinetic inspection (Q) · click to pin",
+    "pt_br": "Inspeção cinética (Q) · clique para fixar"
+  },
+  "engineeringlogbook.ui.66f91bbb": {
+    "es_es": "Inspección cinética · clic fija lectura",
+    "en_us": "Kinetic inspection · click to pin",
+    "pt_br": "Inspeção cinética · clique para fixar"
+  },
+  "engineeringlogbook.ui.1c0abbd3": {
+    "es_es": "Interactuar con bloque virtual (Ctrl+E / E)",
+    "en_us": "Interact with virtual block (Ctrl+E / E)",
+    "pt_br": "Interagir com bloco virtual (Ctrl+E / E)"
+  },
+  "engineeringlogbook.ui.4db00955": {
+    "es_es": "Interactuar con bloque virtual",
+    "en_us": "Interact with virtual block",
+    "pt_br": "Interagir com bloco virtual"
+  },
+  "engineeringlogbook.ui.b11b8834": {
+    "es_es": "Progreso virtual",
+    "en_us": "Virtual progress",
+    "pt_br": "Progresso virtual"
+  },
+  "engineeringlogbook.ui.583a4ff7": {
+    "es_es": "Recuperar carga",
+    "en_us": "Recover cargo",
+    "pt_br": "Recuperar carga"
+  },
+  "engineeringlogbook.ui.0ff1297c": {
+    "es_es": "Inventario virtual",
+    "en_us": "Virtual inventory",
+    "pt_br": "Inventário virtual"
+  },
+  "engineeringlogbook.ui.3ccd1de0": {
+    "es_es": "Aplicar filtro",
+    "en_us": "Apply filter",
+    "pt_br": "Aplicar filtro"
+  },
+  "engineeringlogbook.ui.f772b170": {
+    "es_es": "Sin filtro",
+    "en_us": "No filter",
+    "pt_br": "Sem filtro"
+  },
+  "engineeringlogbook.ui.297bc330": {
+    "es_es": "Cargar lote",
+    "en_us": "Load batch",
+    "pt_br": "Carregar lote"
+  },
+  "engineeringlogbook.ui.2d614718": {
+    "es_es": "Transporte físico virtual",
+    "en_us": "Virtual physical transport",
+    "pt_br": "Transporte físico virtual"
+  },
+  "engineeringlogbook.ui.253ed8e0": {
+    "es_es": "Carga recuperable",
+    "en_us": "Recoverable cargo",
+    "pt_br": "Carga recuperável"
+  },
+  "engineeringlogbook.ui.579c091e": {
+    "es_es": "Una estación por paso; retorno virtual entre ciclos.",
+    "en_us": "One station per step; virtual return between cycles.",
+    "pt_br": "Uma estação por etapa; retorno virtual entre ciclos."
+  },
+  "engineeringlogbook.ui.2d176575": {
+    "es_es": "Buscar objeto",
+    "en_us": "Search item",
+    "pt_br": "Buscar item"
+  },
+  "engineeringlogbook.ui.10467474": {
+    "es_es": "Selecciona un objeto",
+    "en_us": "Select an item",
+    "pt_br": "Selecione um item"
+  },
+  "engineeringlogbook.ui.071ebc67": {
+    "es_es": "Invertir embudo",
+    "en_us": "Reverse funnel",
+    "pt_br": "Inverter funil"
+  },
+  "engineeringlogbook.ui.03e927c7": {
+    "es_es": "Extraer objetos",
+    "en_us": "Extract items",
+    "pt_br": "Extrair itens"
+  },
+  "engineeringlogbook.ui.93769ef4": {
+    "es_es": "Insertar objetos",
+    "en_us": "Insert items",
+    "pt_br": "Inserir itens"
+  },
+  "engineeringlogbook.ui.2f84cc57": {
+    "es_es": "Modo automático",
+    "en_us": "Automatic mode",
+    "pt_br": "Modo automático"
+  },
+  "engineeringlogbook.ui.8074e407": {
+    "es_es": "Cinta en sentido contrario",
+    "en_us": "Belt moving in reverse",
+    "pt_br": "Esteira em sentido contrário"
+  },
+  "engineeringlogbook.ui.b006b2f0": {
+    "es_es": "Entregando resultado",
+    "en_us": "Delivering result",
+    "pt_br": "Entregando resultado"
+  },
+  "engineeringlogbook.ui.663b67dc": {
+    "es_es": "Abrir bitácora (J)",
+    "en_us": "Open logbook (J)",
+    "pt_br": "Abrir diário (J)"
+  },
+  "engineeringlogbook.ui.fec19a58": {
+    "es_es": "Elaboración mecánica",
+    "en_us": "Mechanical crafting",
+    "pt_br": "Fabricação mecânica"
+  },
+  "engineeringlogbook.ui.2024d44a": {
+    "es_es": "Tiempo aproximado; estructura de elaboradores; no simula el ensamblado físico.",
+    "en_us": "Estimated duration; mechanical crafter structure; physical assembly is not simulated.",
+    "pt_br": "Duração estimada; estrutura de fabricadores; montagem física não simulada."
   }
 }

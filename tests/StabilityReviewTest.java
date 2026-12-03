@@ -1,0 +1,22 @@
+import io.github.engineeringlogbook.core.*;
+import io.github.engineeringlogbook.core.PhysicalTransport.*;
+import io.github.engineeringlogbook.core.PhysicalTransport.Stack;
+import io.github.engineeringlogbook.core.WorkshopDesign.Cell;
+import java.util.*;
+public class StabilityReviewTest {
+ static int checks;static void check(boolean b){checks++;if(!b)throw new AssertionError("check "+checks);}
+ static Cell c(int x){return new Cell(x,0,0);}
+ public static void main(String[] args){
+  Random random=new Random(763);var store=new Store(1728);Map<String,Integer> expected=new HashMap<>();int total=0;
+  for(int i=0;i<10000;i++){String k="item"+random.nextInt(80);int amount=random.nextInt(100);if(random.nextBoolean()){int n=Math.min(amount,1728-total);check(store.add(k,amount)==n);if(n>0)expected.merge(k,n,Integer::sum);total+=n;}else{int n=Math.min(amount,expected.getOrDefault(k,0));check(store.take(k,amount)==n);if(n>0)expected.compute(k,(key,v)->v==n?null:v-n);total-=n;}check(store.total()==total);check(store.items().values().stream().mapToLong(Long::longValue).sum()==total);check(store.items().size()==expected.size());var stack=store.peek(k);check((stack==null?0:stack.count())==Math.min(64,expected.getOrDefault(k,0)));}
+  var transport=new PhysicalTransport();transport.archive(store);check(store.total()==0);check(transport.recovered().values().stream().mapToLong(Long::longValue).sum()==total);transport.archive(store);check(transport.recovered().values().stream().mapToLong(Long::longValue).sum()==total);
+  var m=new MachineInventory();var method=new Planner.Method("test","out",1,List.of(new Planner.Input(List.of("in"),1)),"Molino",20,4,true,1,"");m.select(MachineInventory.Recipe.of(method));m.supply("in",20);m.toggle();m.tick(1,64);check(m.outputs().get("out")==1);transport.archive(m);check(m.inputs().isEmpty()&&m.outputs().isEmpty()&&!m.enabled());check(transport.recovered().get("in")==19&&transport.recovered().get("out")==1);transport.archive(m);check(transport.recovered().get("in")==19);check(transport.recover("in",store)==19);
+  var design=new WorkshopDesign<String>(s->s.equals("motor")?32:null);design.put(c(0),"motor");var old=design.motorSettings();check(old==design.motorSettings());design.setMotor(c(0),64);check(old.get(c(0))==32&&design.motorSettings().get(c(0))==64);design.undo();check(design.motorSettings().get(c(0))==32);design.redo();check(design.motorSettings().get(c(0))==64);design.replace(Map.of());check(design.motorSettings().isEmpty());
+  // At global packet limit, a transfer must not require an extra packet slot.
+  var lanes=new ArrayList<Lane>();var t=new PhysicalTransport();var first=new Lane(List.of(c(0),c(1)),1);var next=new Lane(List.of(c(2),c(3)),1);lanes.add(first);lanes.add(next);
+  for(int i=0;i<8191;i++){int x=10+i*3;lanes.add(new Lane(List.of(c(x),c(x+1)),1));}t.sync(lanes);check(t.inject(first,new Stack("test",1)));for(int i=2;i<lanes.size();i++)check(t.inject(lanes.get(i),new Stack("dummy",1)));check(t.packetCount()==8192);t.tick(lanes,p->null,p->null);check(t.packetCount()==8192&&t.lanePackets(c(2)).size()==1&&t.lanePackets(c(0)).isEmpty());
+  // Compare the optimized assembly search against the original exhaustive geometry rule.
+  for(int trial=0;trial<160;trial++){int steps=1+random.nextInt(14);var ingredient=new Planner.Input(List.of("a"),1);var plan=new AssemblyPlan("sequence",ingredient,5,Collections.nCopies(steps,new AssemblyPlan.Step("create:deployer",List.of(ingredient),100,4)),List.of(new AssemblyPlan.Reward("result",1,1)));Set<Cell> occupied=new HashSet<>();int blocks=trial%4==0?0:trial%4==1?100:trial%4==2?1000:3500;for(int j=0;j<blocks;j++)occupied.add(new Cell(random.nextInt(32),random.nextInt(32),random.nextInt(32)));Cell expectedStart=null;search:for(int y=0;y<=28;y++)for(int z=1;z<31;z++)for(int x=1;x+2*steps+1<32;x++){boolean free=true;for(int dx=-1;dx<=2*steps+1&&free;dx++)for(int dy=0;dy<=3&&free;dy++)for(int dz=-1;dz<=1;dz++)if(occupied.contains(new Cell(x+dx,y+dy,z+dz))){free=false;break;}if(free){expectedStart=new Cell(x,y,z);break search;}}var found=plan.findSpace(occupied);check(found.isPresent()==(expectedStart!=null));if(found.isPresent()){check(found.get().belt().equals(expectedStart));check(Collections.disjoint(found.get().parts().keySet(),occupied));}}
+  System.out.println("StabilityReviewTest: "+checks+" checks passed (randomized storage, idempotent recovery, machine recovery, snapshot undo/redo, saturated lane handoff, assembly search equivalence)");
+ }
+}

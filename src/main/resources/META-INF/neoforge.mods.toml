@@ -4,11 +4,19 @@ license="All Rights Reserved"
 issueTrackerURL="https://github.com/Roiyariti/bitacora-del-ingeniero/issues"
 [[mods]]
 modId="engineeringlogbook"
-version="0.7.0"
+version="0.7.9"
 displayName="Bitácora del Ingeniero"
 logoFile="logo.png"
 displayURL="https://github.com/Roiyariti/bitacora-del-ingeniero"
-description='''Plan, design and test Create machinery in a virtual engineering workshop. Interactive production trees, material requirements, kinetic network and stress estimates, assisted windmill assembly, blueprint import and export, intelligent recipe selection, alternative process comparison, and optional EMI integration with local preview fallback. Includes a searchable schematic library with recoverable trash, inventory-aware planning, material comparisons and an experimental sequential batch laboratory. Includes English, Spanish and Portuguese localization. Experimental alpha; no physical item transport simulation.'''
+description='''BITÁCORA DEL INGENIERO | Foundation Final Polish
+
+PLAN — Design production trees, compare recipes and estimate materials, RPM and stress.
+BUILD — Assemble Create mechanisms in a virtual 3D workshop; import and export schematics.
+TEST — Inspect kinetic networks, virtual inventories, belt logistics and sequential assemblies.
+GUIDE — Export a manufacturing route to a logbook sheet and follow its stages.
+
+Optional EMI and Curios integration. English, Spanish and Portuguese.
+Experimental alpha: calculations are estimates; not all machines or physical processes are simulated.'''
 [[dependencies.engineeringlogbook]]
 modId="neoforge"
 type="required"
@@ -33,6 +41,13 @@ type="optional"
 versionRange="[1.1,)"
 ordering="AFTER"
 side="CLIENT"
+
+[[dependencies.engineeringlogbook]]
+modId="curios"
+type="optional"
+versionRange="[9.5.1,10)"
+ordering="AFTER"
+side="BOTH"
 
 [[mixins]]
 config="engineeringlogbook.mixins.json"
